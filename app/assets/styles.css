@@ -1,0 +1,78 @@
+.block-container {
+    max-width: 1500px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+[data-testid="stSidebar"] {
+    background-color: #102238;
+}
+
+[data-testid="stSidebar"] * {
+    color: #F1F5F9;
+}
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE5EE;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(16, 34, 56, 0.05);
+}
+
+[data-testid="stMetricValue"] {
+    color: #102238;
+    font-weight: 700;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748B;
+}
+
+.hero {
+    background: linear-gradient(120deg, #102238, #164E63);
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 34px;
+    margin: 0;
+}
+
+.hero p {
+    color: #CBD5E1;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.brand-label {
+    color: #2DD4BF;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.footer {
+    color: #64748B;
+    font-size: 12px;
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #DCE5EE;
+    margin-top: 30px;
+}
+
+[data-testid="stSidebar"] [data-testid="stAlert"] * {
+    color: #102238 !important;
+}
+
+[data-testid="stSidebar"] a {
+    color: #5EEAD4 !important;
+}
+
+.block-container {
+    max-width: 1800px;
+}

@@ -1,0 +1,61 @@
+SMARTRECRUIT AI - AUDITORIA FINAL DEL TFM
+========================================
+
+Fecha: 05/12/2026
+Autor: Cesar Rodriguez Pablos
+
+1. VALIDACION INTEGRAL
+
+Pruebas de datos y Machine Learning: 30/30
+Pruebas del frontal: 41/41
+Total: 71/71
+Tiempo: 10.94 segundos
+Resultado: SUPERADO
+
+2. VALIDACION DOCUMENTAL
+
+Documentos revisados: 7
+Referencias locales comprobadas: 101
+Referencias incorrectas: 0
+Resultado: SUPERADO
+
+3. AUDITORIA DE ARCHIVOS
+
+Archivos revisados: 108
+Archivos restringidos detectados: 0
+Archivos superiores a 10 MB: 0
+Archivos ausentes: 0
+Resultado: SUPERADO
+
+4. VALIDACION DESDE COPIA LIMPIA
+
+Archivos copiados: 108
+Archivos CSV en data: 0
+Archivos Parquet: 0
+Modelos Joblib: 0
+Base MLflow presente: False
+Entorno virtual presente en la copia: False
+
+Pruebas del frontal: 41/41
+Tiempo: 12.76 segundos
+Resultado: SUPERADO
+
+La validacion utilizo las dependencias del entorno
+virtual original, sin instalar un entorno nuevo.
+
+5. LIMITACIONES DE LA AUDITORIA
+
+La comprobacion documental verifica enlaces locales.
+La auditoria de archivos verifica nombres, formatos
+y tamanos, no todo el contenido ni el historial Git.
+No constituye una auditoria integral de seguridad.
+
+6. CONCLUSION
+
+El MVP funciona sin acceso a los datos originales
+ni a los modelos entrenados.
+
+GO para investigacion academica.
+NO-GO para produccion y contratacion.
+
+RESULTADO DE LAS COMPROBACIONES: SATISFACTORIO

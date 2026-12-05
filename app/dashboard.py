@@ -1,0 +1,99 @@
+"""SmartRecruit AI - Streamlit application."""
+
+import sys
+from pathlib import Path
+
+import streamlit as st
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from app.data_loader import load_all_reports, ASSETS_DIR
+from app.components import overview, data_analysis, machine_learning, interpretability, responsible_ai
+
+
+st.set_page_config(
+    page_title="SmartRecruit AI",
+    page_icon="SR",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
+
+def main():
+    css_path = ASSETS_DIR / "styles.css"
+
+    if css_path.is_file():
+        css = css_path.read_text(encoding="utf-8-sig")
+        st.markdown(
+            f"<style>{css}</style>",
+            unsafe_allow_html=True,
+        )
+
+    try:
+        reports = load_all_reports()
+    except (OSError, ValueError) as error:
+        st.error(f"No se pudieron cargar los informes: {error}")
+        st.stop()
+
+    with st.sidebar:
+        st.title("SmartRecruit AI")
+        st.caption("RESEARCH ANALYTICS")
+
+        st.divider()
+
+        page = st.radio(
+            "Navegacion",
+            [
+                "Vision general",
+                "Analisis de datos",
+                "Machine Learning",
+                "Interpretabilidad",
+                "IA responsable",
+            ],
+        )
+
+        st.divider()
+
+        st.markdown("**Proyecto academico**")
+        st.caption("Master en Data Science & AI")
+        st.caption("TFM 2026")
+
+        st.info("Uso exclusivo de investigacion.")
+
+        st.markdown(
+            "[Repositorio GitHub]"
+            "(https://github.com/cesarrodriguezpablos-23/"
+            "master-data-science-project-tfm)"
+        )
+
+    if page == "Vision general":
+        overview.render(reports)
+    elif page == "Analisis de datos":
+        data_analysis.render(reports)
+    elif page == "Machine Learning":
+        machine_learning.render(reports)
+    elif page == "Interpretabilidad":
+        interpretability.render(reports)
+    elif page == "IA responsable":
+        responsible_ai.render(reports)
+    else:
+        st.title(page)
+        st.info("Modulo en desarrollo.")
+
+    st.markdown(
+        """
+        <div class="footer">
+            SmartRecruit AI | TFM Data Science &amp; AI |
+            2026 | Prototipo de investigacion academica
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+if __name__ == "__main__":
+    main()
