@@ -1,0 +1,48 @@
+======================================================================
+SMARTRECRUIT AI - CAPA GOLD
+======================================================================
+{
+    "layer": "gold",
+    "population": "development",
+    "original_processes": 12302,
+    "unknown_outcomes": 7149,
+    "excluded_missing_initial_date": 3,
+    "excluded_invalid_event_order": 0,
+    "negative_job_age_values": 0,
+    "final_rows": 5150,
+    "positive": 809,
+    "negative": 4341,
+    "positive_rate_percent": 15.71,
+    "missing_label_available_date": 0,
+    "feature_count": 8,
+    "features": [
+        "required_skills_count",
+        "required_hard_skills_count",
+        "required_programming_count",
+        "required_tools_count",
+        "required_experience_years",
+        "contract_type",
+        "expertise_count",
+        "job_age_days"
+    ],
+    "missing_percent": {
+        "required_skills_count": 0.04,
+        "required_hard_skills_count": 0.0,
+        "required_programming_count": 1.48,
+        "required_tools_count": 2.23,
+        "required_experience_years": 0.0,
+        "contract_type": 0.0,
+        "expertise_count": 0.0,
+        "job_age_days": 0.0
+    },
+    "date_min": "2018-03-28 00:00:00",
+    "date_max": "2025-04-21 00:00:00",
+    "size_bytes": 124976
+}
+
+[OK] Dataset Gold generado
+Archivo: C:\Users\HP\Downloads\master-data-science-project-tfm\data\gold\development_processes.parquet
+
+======================================================================
+CAPA GOLD COMPLETADA
+======================================================================

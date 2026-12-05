@@ -1,0 +1,39 @@
+{
+    "dataset": "JTH - Job Tracking History",
+    "record_id": "21390581",
+    "source": "https://zenodo.org/records/21390581",
+    "license": "cc-by-nc-4.0",
+    "downloaded_at": "2026-12-05T15:33:16.277958+00:00",
+    "files": [
+        {
+            "filename": "dataset_card.md",
+            "size_bytes": 18095,
+            "md5": "5b54471b4d0d5775f1f282d1871a01ee",
+            "verified": true
+        },
+        {
+            "filename": "candidates.csv",
+            "size_bytes": 19880295,
+            "md5": "277c43a8f683726764a76dea1704be67",
+            "verified": true
+        },
+        {
+            "filename": "jobs.csv",
+            "size_bytes": 2394286,
+            "md5": "3c586b3e87b95ed4efac3bcce1a68140",
+            "verified": true
+        },
+        {
+            "filename": "README.md",
+            "size_bytes": 14,
+            "md5": "cd9028e2c36483376d8b899c7770e355",
+            "verified": true
+        },
+        {
+            "filename": "history.csv",
+            "size_bytes": 2749081,
+            "md5": "c2e0b7626f1c010d3eeb12567a7e37f2",
+            "verified": true
+        }
+    ]
+}

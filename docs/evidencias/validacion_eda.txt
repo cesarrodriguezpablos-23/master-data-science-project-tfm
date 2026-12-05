@@ -1,0 +1,43 @@
+======================================================================
+SMARTRECRUIT AI - ANALISIS EXPLORATORIO
+======================================================================
+[OK] 01_distribucion_resultados.png
+[OK] 02_variable_objetivo.png
+[OK] 03_nulos_candidatos.png
+[OK] 04_nulos_ofertas.png
+[OK] 05_etapas_seleccion.png
+[OK] 06_evolucion_temporal.png
+[OK] 07_tasa_positiva_anual.png
+[OK] 08_areas_profesionales.png
+
+RESUMEN DEL ANALISIS
+{
+    "population": "development",
+    "development_jobs": 1513,
+    "total_processes": 12302,
+    "unique_candidates": 8566,
+    "positive": 812,
+    "negative": 4341,
+    "unknown": 7149,
+    "labelled_processes": 5153,
+    "positive_rate_percent": 15.76,
+    "labelled_coverage_percent": 41.89,
+    "majority_baseline_accuracy": 0.8424,
+    "repeated_candidate_job_pairs": 494,
+    "missing_initial_date": 3,
+    "annual_positive_rate_percent": {
+        "2018": 78.95,
+        "2019": 67.09,
+        "2020": 49.35,
+        "2021": 81.89,
+        "2022": 80.79,
+        "2023": 35.36,
+        "2024": 7.29,
+        "2025": 8.37
+    },
+    "figures_generated": 8
+}
+
+======================================================================
+ANALISIS EXPLORATORIO COMPLETADO
+======================================================================

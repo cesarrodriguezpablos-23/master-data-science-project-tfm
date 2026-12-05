@@ -1,0 +1,174 @@
+======================================================================
+SMARTRECRUIT AI - AUDITORIA DE CALIDAD
+======================================================================
+
+1. CLAVES PRIMARIAS
+
+Tabla: Candidates
+Registros: 37554
+IDs nulos: 0
+IDs duplicados: 0
+
+Tabla: Jobs
+Registros: 6011
+IDs nulos: 0
+IDs duplicados: 0
+
+Tabla: History
+Registros: 42288
+IDs nulos: 0
+IDs duplicados: 0
+
+2. INTEGRIDAD REFERENCIAL
+Candidatos sin correspondencia: 0
+Ofertas sin correspondencia: 0
+Pares candidato-oferta repetidos: 980
+
+3. ETAPAS DEL PROCESO DE SELECCION
+last_stage_reached
+Qualification       17107
+Shortlist           14697
+Resume Sent          4140
+Application Made     3210
+1st Interview        1700
+Offer Accepted        857
+2nd Interview         416
+3rd Interview          98
+Offer Received         43
+4th Interview          20
+
+4. ENTREVISTAS Y FINALIZACION
+Fecha de fin registrada  False   True    All
+Entrevista registrada
+False                    29416  10059  39475
+True                      1824    989   2813
+All                      31240  11048  42288
+
+Etapas posteriores sin primera entrevista: 321
+
+5. CALIDAD DE LAS FECHAS
+spontaneous_application_date: invalidas=0, min=2018-03-31 00:00:00, max=2025-04-21 00:00:00
+shortlist_date: invalidas=0, min=2018-03-09 00:00:00, max=2025-04-13 00:00:00
+qualification_date: invalidas=0, min=2018-03-15 00:00:00, max=2025-04-06 00:00:00
+resume_sent_to_company_date: invalidas=0, min=2018-03-10 00:00:00, max=2025-04-06 00:00:00
+1st_interview_date: invalidas=0, min=2018-03-19 00:00:00, max=2025-04-09 00:00:00
+2nd_interview_date: invalidas=0, min=2018-03-24 00:00:00, max=2025-04-14 00:00:00
+3rd_interview_date: invalidas=0, min=2018-05-11 00:00:00, max=2025-04-11 00:00:00
+4th_interview_date: invalidas=0, min=2018-07-09 00:00:00, max=2025-04-10 00:00:00
+job_offer_proposed_date: invalidas=0, min=2018-03-20 00:00:00, max=2025-04-10 00:00:00
+job_offer_accepted_date: invalidas=0, min=2018-03-20 00:00:00, max=2025-04-10 00:00:00
+end_of_process_date: invalidas=0, min=2018-03-24 00:00:00, max=2025-05-03 00:00:00
+
+6. AREAS PROFESIONALES DE LAS OFERTAS
+
+Variable: expertise_area
+expertise_area
+development                  1513
+cloud & infrastructure        665
+functional                    558
+electronics                   476
+mobile                        466
+data                          258
+product & design              179
+management                     98
+sales & digital marketing      92
+qa                             82
+_rare_expertise_area_          19
+
+Variable: job_category
+job_category
+backend developer             256
+_rare_job_category_           249
+full stack developer          158
+frontend developer             95
+devops engineer                75
+technical lead                 65
+embedded system engineer       62
+moa project manager            61
+system administrator           60
+system engineer                60
+product owner                  59
+mobile developer               44
+hardware engineer              39
+embedded systems developer     37
+business analyst               27
+technical support              26
+software engineer              24
+product manager                23
+production engineer            22
+asic engineer                  20
+fpga engineer                  20
+soc engineer                   20
+engineering manager            20
+it architect                   19
+data engineer                  19
+project manager                15
+electronics engineer           12
+
+Variable: llm_expertise_area
+llm_expertise_area
+development                  5330
+cloud & infrastructure       2405
+management                   1481
+mobile                        744
+product & design              625
+data                          573
+electronics                   435
+sales & digital marketing     201
+qa                             81
+training                       60
+functional                     54
+recruitment                    40
+
+Variable: llm_job_category
+llm_job_category
+software engineer             3734
+backend developer             1011
+full stack developer           850
+technical lead                 708
+frontend developer             500
+mobile developer               499
+system administrator           413
+digital project manager        413
+devops engineer                310
+_rare_job_category_            248
+technical project manager      223
+network administrator          218
+project manager                181
+lead qa                        180
+embedded systems developer     145
+product owner                  114
+infrastructure architect       105
+data analyst                   102
+product manager                 98
+cybersecurity specialist        96
+business analyst                95
+digital design                  95
+data engineer                   82
+ux ui designer                  74
+qa tester                       71
+technical support               64
+integrator (html/css)           64
+sales                           56
+cto                             48
+database administrator          48
+
+7. EXPERIENCIA PROFESIONAL
+
+Candidatos:
+years_experience
+NaN          31356
++6 years      2940
+3-6 years     2240
+0-2 years     1018
+
+Ofertas:
+years_experience
+NaN          5342
+3-6 years     380
++6 years      271
+0-2 years      18
+
+======================================================================
+AUDITORIA COMPLETADA
+======================================================================

@@ -1,0 +1,150 @@
+
+================================================================================
+ARCHIVO: candidates.csv
+================================================================================
+Filas: 37,554
+Columnas: 54
+Duplicados completos: 0
+Memoria: 24.75 MB
+
+DICCIONARIO TECNICO DE VARIABLES:
+                                           tipo  nulos  nulos_pct  valores_unicos
+candidate_id                              int64      0       0.00           37554
+create_date                                 str   2788       7.42            2582
+skills                                      str   4270      11.37           19149
+expertise_area                              str   2987       7.95             165
+job_category                                str  10082      26.85            2993
+years_experience                            str  31356      83.50               3
+actual_salary                           float64  35257      93.88            2258
+actual_daily_salary                     float64  36701      97.73             354
+contract_type                               str   5583      14.87               7
+zipcode                                 float64  15605      41.55              84
+source                                  float64   5368      14.29              23
+llm_sex                                     str      0       0.00               2
+llm_nationality                             str   3020       8.04              41
+llm_languages_spoken                        str   4559      12.14             309
+llm_highest_diploma                         str      0       0.00               5
+llm_from_top_university                    bool      0       0.00               2
+llm_multiple_degrees                       bool      0       0.00               2
+llm_ongoing_education                      bool      0       0.00               2
+llm_years_of_work_experience                str      0       0.00               7
+llm_number_of_previous_positions          int64      0       0.00              22
+llm_number_of_unique_employers            int64      0       0.00              19
+llm_management_experience                  bool      0       0.00               2
+llm_years_of_management_roles               str      0       0.00               7
+llm_industry_domains                        str   4012      10.68            8857
+llm_entrepreneurial_experience             bool      0       0.00               2
+llm_startup_experience                     bool      0       0.00               2
+llm_large_company_experience               bool      0       0.00               2
+llm_freelance_experience                   bool      0       0.00               2
+llm_contract_experience                    bool      0       0.00               2
+llm_international_work_experience          bool      0       0.00               2
+llm_remote_work_experience                 bool      0       0.00               2
+llm_average_job_duration_months             str      0       0.00               6
+llm_number_of_career_gaps                 int64      0       0.00               3
+llm_leadership_experience                  bool      0       0.00               2
+llm_hard_skills                             str   4527      12.05           21293
+llm_soft_skills                             str   5270      14.03            3400
+llm_programming_languages                   str  11177      29.76            5831
+llm_tools_technologies                      str   5656      15.06           18576
+llm_certifications                          str  29054      77.37             198
+llm_volunteer_experience                   bool      0       0.00               2
+llm_has_publications                      int64      0       0.00               2
+llm_has_patents                           int64      0       0.00               2
+llm_has_portfolio_or_github_or_website     bool      0       0.00               2
+llm_has_linkedin                           bool      0       0.00               2
+llm_participated_in_competitions           bool      0       0.00               2
+llm_hobbies                                 str  19556      52.07            6053
+llm_expertise_area                          str   4607      12.27             211
+llm_job_category                            str   4208      11.21            1608
+llm_estimated_salary_eur_per_year         int64      0       0.00           25308
+llm_client_facing_role                     bool      0       0.00               2
+llm_values                                  str  10241      27.27             356
+llm_seniority_level                         str      0       0.00               4
+llm_age_bucket                              str  29050      77.36               6
+llm_graduation_recency                      str      0       0.00               7
+
+COLUMNAS DISPONIBLES:
+['candidate_id', 'create_date', 'skills', 'expertise_area', 'job_category', 'years_experience', 'actual_salary', 'actual_daily_salary', 'contract_type', 'zipcode', 'source', 'llm_sex', 'llm_nationality', 'llm_languages_spoken', 'llm_highest_diploma', 'llm_from_top_university', 'llm_multiple_degrees', 'llm_ongoing_education', 'llm_years_of_work_experience', 'llm_number_of_previous_positions', 'llm_number_of_unique_employers', 'llm_management_experience', 'llm_years_of_management_roles', 'llm_industry_domains', 'llm_entrepreneurial_experience', 'llm_startup_experience', 'llm_large_company_experience', 'llm_freelance_experience', 'llm_contract_experience', 'llm_international_work_experience', 'llm_remote_work_experience', 'llm_average_job_duration_months', 'llm_number_of_career_gaps', 'llm_leadership_experience', 'llm_hard_skills', 'llm_soft_skills', 'llm_programming_languages', 'llm_tools_technologies', 'llm_certifications', 'llm_volunteer_experience', 'llm_has_publications', 'llm_has_patents', 'llm_has_portfolio_or_github_or_website', 'llm_has_linkedin', 'llm_participated_in_competitions', 'llm_hobbies', 'llm_expertise_area', 'llm_job_category', 'llm_estimated_salary_eur_per_year', 'llm_client_facing_role', 'llm_values', 'llm_seniority_level', 'llm_age_bucket', 'llm_graduation_recency']
+
+================================================================================
+ARCHIVO: jobs.csv
+================================================================================
+Filas: 6,011
+Columnas: 34
+Duplicados completos: 0
+Memoria: 2.95 MB
+
+DICCIONARIO TECNICO DE VARIABLES:
+                                               tipo  nulos  nulos_pct  valores_unicos
+job_id                                        int64      0       0.00            6011
+create_date                                     str      0       0.00            2200
+job_category                                    str   4722      78.56              91
+skills                                          str    132       2.20             971
+contract_type                                   str      0       0.00               3
+expertise_area                                  str   1838      30.58              59
+years_experience                                str   5342      88.87               3
+zipcode                                         str    128       2.13              26
+salary                                      float64   2054      34.17            3808
+daily_rate                                  float64   4090      68.04             430
+source                                      float64   5379      89.49              10
+llm_remote_possible                            bool      0       0.00               2
+llm_industry_domains                            str      2       0.03             278
+llm_company_values                              str    703      11.70             515
+llm_seniority_level                             str      0       0.00               4
+llm_salary_estimation_eur_per_year            int64      0       0.00            5098
+llm_required_languages_spoken                   str      0       0.00               4
+llm_required_lowest_diploma                     str      0       0.00               4
+llm_required_years_of_work_experience         int64      0       0.00              12
+llm_required_management_experience             bool      0       0.00               2
+llm_is_startup                                 bool      0       0.00               2
+llm_is_large_company                           bool      0       0.00               2
+llm_required_freelance_experience              bool      0       0.00               2
+llm_required_contract_experience               bool      0       0.00               2
+llm_required_international_work_experience     bool      0       0.00               2
+llm_required_leadership_experience             bool      0       0.00               2
+llm_hard_skills                                 str     17       0.28            3010
+llm_soft_skills                                 str    260       4.33             958
+llm_programming_languages                       str   1233      20.51             433
+llm_tools_technologies                          str    282       4.69            2419
+llm_certifications                              str   5903      98.20               1
+llm_expertise_area                              str      4       0.07              87
+llm_job_category                                str      4       0.07             398
+llm_client_facing_role                         bool      0       0.00               2
+
+COLUMNAS DISPONIBLES:
+['job_id', 'create_date', 'job_category', 'skills', 'contract_type', 'expertise_area', 'years_experience', 'zipcode', 'salary', 'daily_rate', 'source', 'llm_remote_possible', 'llm_industry_domains', 'llm_company_values', 'llm_seniority_level', 'llm_salary_estimation_eur_per_year', 'llm_required_languages_spoken', 'llm_required_lowest_diploma', 'llm_required_years_of_work_experience', 'llm_required_management_experience', 'llm_is_startup', 'llm_is_large_company', 'llm_required_freelance_experience', 'llm_required_contract_experience', 'llm_required_international_work_experience', 'llm_required_leadership_experience', 'llm_hard_skills', 'llm_soft_skills', 'llm_programming_languages', 'llm_tools_technologies', 'llm_certifications', 'llm_expertise_area', 'llm_job_category', 'llm_client_facing_role']
+
+================================================================================
+ARCHIVO: history.csv
+================================================================================
+Filas: 42,288
+Columnas: 16
+Duplicados completos: 0
+Memoria: 6.67 MB
+
+DICCIONARIO TECNICO DE VARIABLES:
+                               tipo  nulos  nulos_pct  valores_unicos
+application_id                int64      0       0.00           42288
+candidate_id                  int64      0       0.00           26101
+job_id                        int64      0       0.00            4116
+spontaneous_application_date    str  38871      91.92             489
+shortlist_date                  str   4554      10.77            2489
+qualification_date              str  18053      42.69            2466
+resume_sent_to_company_date     str  35170      83.17            2299
+1st_interview_date              str  39475      93.35            1550
+2nd_interview_date              str  41463      98.05             686
+3rd_interview_date              str  42059      99.46             211
+4th_interview_date              str  42220      99.84              65
+job_offer_proposed_date         str  41389      97.87             729
+job_offer_accepted_date         str  41431      97.97             695
+end_of_process_date             str  31240      73.87            1682
+last_stage_reached              str      0       0.00              10
+application_source              str  32216      76.18              15
+
+COLUMNAS DISPONIBLES:
+['application_id', 'candidate_id', 'job_id', 'spontaneous_application_date', 'shortlist_date', 'qualification_date', 'resume_sent_to_company_date', '1st_interview_date', '2nd_interview_date', '3rd_interview_date', '4th_interview_date', 'job_offer_proposed_date', 'job_offer_accepted_date', 'end_of_process_date', 'last_stage_reached', 'application_source']
+
+================================================================================
+INSPECCION COMPLETADA
+================================================================================

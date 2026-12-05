@@ -1,0 +1,61 @@
+======================================================================
+SMARTRECRUIT AI - VALIDACION DE LA POBLACION
+======================================================================
+
+1. POBLACION DE ESTUDIO
+Ofertas de desarrollo: 1513
+Procesos asociados: 12302
+Candidatos unicos: 8566
+Ofertas con procesos: 1071
+
+2. DEFINICION DE LA VARIABLE OBJETIVO
+Positivos: 812
+Negativos: 4341
+Indeterminados: 7149
+
+Procesos etiquetados: 5153
+
+Distribucion absoluta:
+target
+0    4341
+1     812
+
+Distribucion porcentual:
+target
+0    84.24
+1    15.76
+
+3. ETAPAS DE SELECCION
+last_stage_reached
+Shortlist           4727
+Qualification       3434
+Application Made    2028
+Resume Sent         1301
+1st Interview        442
+Offer Accepted       198
+2nd Interview        121
+3rd Interview         33
+Offer Received        14
+4th Interview          4
+
+4. COBERTURA TEMPORAL
+Procesos sin fecha previa a entrevista registrada: 3
+
+Procesos por anio y resultado:
+target     0    1
+year
+2018.0     4   15
+2019.0    26   53
+2020.0    78   76
+2021.0    23  104
+2022.0    34  143
+2023.0   170   93
+2024.0  3218  253
+2025.0   788   72
+
+5. PARES REPETIDOS
+Pares candidato-oferta repetidos: 494
+
+======================================================================
+VALIDACION DE LA POBLACION COMPLETADA
+======================================================================

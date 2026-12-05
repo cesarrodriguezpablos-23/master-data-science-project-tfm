@@ -1,0 +1,27 @@
+======================================================================
+SMARTRECRUIT AI - CAPA SILVER
+======================================================================
+
+[OK] candidates.parquet
+Filas: 37554
+Columnas: 11
+Tamano: 1.87 MB
+
+[OK] jobs.parquet
+Filas: 6011
+Columnas: 11
+Tamano: 0.19 MB
+
+[OK] history.parquet
+Filas: 42288
+Columnas: 15
+Tamano: 0.75 MB
+
+Integridad referencial: OK
+Claves primarias: OK
+Atributos personales no necesarios: excluidos
+Informe de calidad: C:\Users\HP\Downloads\master-data-science-project-tfm\reports\metrics\silver_quality.json
+
+======================================================================
+CAPA SILVER COMPLETADA
+======================================================================

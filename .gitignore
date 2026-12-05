@@ -1,0 +1,30 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos
+data/bronze/*
+data/silver/*
+data/gold/*
+!data/**/.gitkeep
+
+# Modelos y experimentos
+models/*
+!models/.gitkeep
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Seguridad
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE y sistema
+.vscode/
+.DS_Store
+Thumbs.db
