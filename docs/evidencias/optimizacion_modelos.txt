@@ -1,0 +1,105 @@
+======================================================================
+SMARTRECRUIT AI - OPTIMIZACION
+======================================================================
+Configuraciones totales: 50
+Entrenamiento: 2280
+Validacion: 1339
+Test 2025 reservado
+
+MODELO: logistic_regression
+[1/50] AP=0.0771 | ROC-AUC=0.5065
+[2/50] AP=0.0770 | ROC-AUC=0.5110
+[3/50] AP=0.0746 | ROC-AUC=0.5111
+[4/50] AP=0.0752 | ROC-AUC=0.5151
+[5/50] AP=0.0742 | ROC-AUC=0.5114
+[6/50] AP=0.0746 | ROC-AUC=0.5152
+[7/50] AP=0.0750 | ROC-AUC=0.5136
+[8/50] AP=0.0746 | ROC-AUC=0.5152
+
+Mejor AP: 0.0771
+{
+    "model__C": 0.01,
+    "model__class_weight": null
+}
+[OK] Guardado: B_logistic_regression_tuned.joblib
+
+MODELO: random_forest
+[9/50] AP=0.0870 | ROC-AUC=0.5239
+[10/50] AP=0.0829 | ROC-AUC=0.5263
+[11/50] AP=0.0845 | ROC-AUC=0.5311
+[12/50] AP=0.0840 | ROC-AUC=0.5175
+[13/50] AP=0.0884 | ROC-AUC=0.5279
+[14/50] AP=0.0764 | ROC-AUC=0.5280
+[15/50] AP=0.0768 | ROC-AUC=0.5145
+[16/50] AP=0.0788 | ROC-AUC=0.5219
+[17/50] AP=0.0678 | ROC-AUC=0.5202
+[18/50] AP=0.0859 | ROC-AUC=0.5219
+[19/50] AP=0.0816 | ROC-AUC=0.5247
+[20/50] AP=0.0851 | ROC-AUC=0.5277
+[21/50] AP=0.0856 | ROC-AUC=0.5253
+[22/50] AP=0.0847 | ROC-AUC=0.5252
+[23/50] AP=0.0792 | ROC-AUC=0.5262
+[24/50] AP=0.0747 | ROC-AUC=0.5136
+[25/50] AP=0.0780 | ROC-AUC=0.5226
+[26/50] AP=0.0711 | ROC-AUC=0.5230
+
+Mejor AP: 0.0884
+{
+    "model__class_weight": null,
+    "model__max_depth": 5,
+    "model__min_samples_leaf": 25,
+    "model__n_estimators": 200
+}
+[OK] Guardado: B_random_forest_tuned.joblib
+
+MODELO: xgboost
+[27/50] AP=0.0820 | ROC-AUC=0.5193
+[28/50] AP=0.0833 | ROC-AUC=0.5165
+[29/50] AP=0.0871 | ROC-AUC=0.5249
+[30/50] AP=0.0883 | ROC-AUC=0.5259
+[31/50] AP=0.0836 | ROC-AUC=0.5208
+[32/50] AP=0.0834 | ROC-AUC=0.5153
+[33/50] AP=0.0852 | ROC-AUC=0.5346
+[34/50] AP=0.0836 | ROC-AUC=0.5375
+[35/50] AP=0.0799 | ROC-AUC=0.5277
+[36/50] AP=0.0795 | ROC-AUC=0.5224
+[37/50] AP=0.0812 | ROC-AUC=0.5317
+[38/50] AP=0.0808 | ROC-AUC=0.5365
+[39/50] AP=0.0822 | ROC-AUC=0.5107
+[40/50] AP=0.0818 | ROC-AUC=0.5132
+[41/50] AP=0.0848 | ROC-AUC=0.5332
+[42/50] AP=0.0822 | ROC-AUC=0.5373
+[43/50] AP=0.0846 | ROC-AUC=0.5162
+[44/50] AP=0.0785 | ROC-AUC=0.5140
+[45/50] AP=0.0804 | ROC-AUC=0.5359
+[46/50] AP=0.0811 | ROC-AUC=0.5391
+[47/50] AP=0.0707 | ROC-AUC=0.5104
+[48/50] AP=0.0691 | ROC-AUC=0.5166
+[49/50] AP=0.0799 | ROC-AUC=0.5355
+[50/50] AP=0.0783 | ROC-AUC=0.5408
+
+Mejor AP: 0.0883
+{
+    "model__learning_rate": 0.03,
+    "model__max_depth": 2,
+    "model__min_child_weight": 15,
+    "model__n_estimators": 200
+}
+[OK] Guardado: B_xgboost_tuned.joblib
+
+======================================================================
+RESULTADOS DE OPTIMIZACION
+======================================================================
+              model  accuracy  precision  recall     f1  roc_auc  average_precision  brier_score
+      random_forest    0.8103     0.0657  0.1585 0.0929   0.5279             0.0884       0.1499
+            xgboost    0.8088     0.0777  0.1951 0.1111   0.5259             0.0883       0.1496
+logistic_regression    0.8992     0.1045  0.0854 0.0940   0.5065             0.0771       0.1294
+
+[OK] Configuraciones evaluadas: 50
+[OK] Tres modelos optimizados
+[OK] Informe JSON generado
+[OK] Test 2025 no evaluado
+
+======================================================================
+OPTIMIZACION COMPLETADA
+======================================================================

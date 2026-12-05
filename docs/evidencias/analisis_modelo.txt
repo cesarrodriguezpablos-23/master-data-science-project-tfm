@@ -1,0 +1,66 @@
+======================================================================
+SMARTRECRUIT AI - INTERPRETABILIDAD
+======================================================================
+
+1. IMPORTANCIA INTERNA
+                             feature  importance
+ numeric__required_hard_skills_count      0.2295
+       numeric__required_tools_count      0.1931
+               numeric__job_age_days      0.1651
+  numeric__required_experience_years      0.1090
+ numeric__required_programming_count      0.0819
+categorical__contract_type_permanent      0.0686
+categorical__contract_type_freelance      0.0629
+      numeric__required_skills_count      0.0555
+            numeric__expertise_count      0.0344
+[OK] Grafico: 13_importancia_variables.png
+
+2. PERMUTATION IMPORTANCE
+                   feature  importance_mean  importance_std
+      required_tools_count          0.02597         0.00457
+required_hard_skills_count          0.00940         0.00474
+required_programming_count          0.00861         0.00422
+           expertise_count          0.00082         0.00155
+             contract_type         -0.00084         0.00262
+              job_age_days         -0.00508         0.00769
+ required_experience_years         -0.00620         0.00355
+     required_skills_count         -0.00873         0.00210
+[OK] Grafico: 14_permutation_importance.png
+
+3. ANALISIS POR TIPO DE CONTRATO
+contract_type  rows  positive_rate  accuracy  recall  roc_auc  average_precision
+   fixed-term    85         0.0235    0.6706  0.0000   0.3675             0.0272
+    freelance   358         0.0670    0.9078  0.0000   0.4261             0.0601
+    permanent   417         0.1103    0.7986  0.1957   0.6136             0.1546
+[OK] Grafico: 15_rendimiento_por_contrato.png
+
+4. BOOTSTRAP AGRUPADO POR OFERTA
+{
+    "method": "job_cluster_bootstrap",
+    "requested_iterations": 1000,
+    "valid_iterations": 1000,
+    "unique_jobs": 67,
+    "average_precision": {
+        "lower_95": 0.05582555622370843,
+        "upper_95": 0.16922591726842978
+    },
+    "roc_auc": {
+        "lower_95": 0.42028342324163054,
+        "upper_95": 0.6517995886118532
+    },
+    "ap_improvement_vs_baseline": {
+        "lower_95": -0.010938371982885718,
+        "upper_95": 0.06652446477535244
+    }
+}
+
+[OK] Importancia interna calculada
+[OK] Permutation Importance calculada
+[OK] Analisis agregado por contrato
+[OK] Bootstrap agrupado completado
+[OK] Informe JSON generado
+[OK] Modelo original sin modificaciones
+
+======================================================================
+ANALISIS DEL MODELO COMPLETADO
+======================================================================

@@ -1,0 +1,102 @@
+======================================================================
+SMARTRECRUIT AI - AUDITORIA PRE-MODELLING
+======================================================================
+
+1. DIMENSIONES
+(5150, 14)
+
+2. TIPOS DE VARIABLES
+application_id                         string
+candidate_id                           string
+job_id                                 string
+first_observed_date            datetime64[us]
+label_available_date           datetime64[us]
+required_skills_count         double[pyarrow]
+required_hard_skills_count     int64[pyarrow]
+required_programming_count    double[pyarrow]
+required_tools_count          double[pyarrow]
+required_experience_years               int64
+contract_type                          string
+expertise_count                int64[pyarrow]
+job_age_days                          float64
+target                                  int64
+
+3. DISTRIBUCION TEMPORAL
+target                  0    1  total  positive_rate
+first_observed_date
+2018                    4   15     19          78.95
+2019                   26   53     79          67.09
+2020                   78   76    154          49.35
+2021                   23  104    127          81.89
+2022                   34  143    177          80.79
+2023                  170   93    263          35.36
+2024                 3218  253   3471           7.29
+2025                  788   72    860           8.37
+
+4. PARTICIONES PROPUESTAS
+
+Particion: train
+Registros: 746
+Positivos: 481
+Negativos: 265
+Tasa positiva: 64.48%
+Candidatos unicos: 652
+Ofertas unicas: 341
+
+Particion: validation
+Registros: 3247
+Positivos: 242
+Negativos: 3005
+Tasa positiva: 7.45%
+Candidatos unicos: 2553
+Ofertas unicas: 247
+
+Particion: test
+Registros: 860
+Positivos: 72
+Negativos: 788
+Tasa positiva: 8.37%
+Candidatos unicos: 671
+Ofertas unicas: 67
+
+5. REGISTROS EXCLUIDOS POR CORTE TEMPORAL
+297
+
+6. SOLAPAMIENTO ENTRE PARTICIONES
+
+train vs validation
+Candidatos compartidos: 47
+Ofertas compartidas: 3
+Pares compartidos: 0
+
+train vs test
+Candidatos compartidos: 12
+Ofertas compartidas: 0
+Pares compartidos: 0
+
+validation vs test
+Candidatos compartidos: 81
+Ofertas compartidas: 20
+Pares compartidos: 2
+
+7. ESTADISTICAS DE VARIABLES NUMERICAS
+       required_skills_count  required_hard_skills_count  required_programming_count  required_tools_count  required_experience_years  expertise_count  job_age_days
+count                 5148.0                      5150.0                      5074.0                5035.0                    5150.00           5150.0       5150.00
+mean                    2.24                        4.31                        1.84                  3.07                       4.25             1.19         41.28
+std                     1.24                         2.3                        0.82                  2.08                       1.65             0.47         46.71
+min                      0.0                         0.0                         0.0                   0.0                       1.00              1.0          1.00
+25%                      1.0                         3.0                         1.0                   2.0                       3.00              1.0         13.00
+50%                      2.0                         4.0                         2.0                   3.0                       4.00              1.0         25.00
+75%                      3.0                         5.0                         2.0                   4.0                       5.00              1.0         52.00
+max                      8.0                        14.0                         6.0                  12.0                      10.00              4.0        459.00
+
+8. TIPOS DE CONTRATO
+contract_type
+permanent     3836
+freelance     1172
+fixed-term     142
+Name: count, dtype: int64[pyarrow]
+
+======================================================================
+AUDITORIA PRE-MODELLING COMPLETADA
+======================================================================

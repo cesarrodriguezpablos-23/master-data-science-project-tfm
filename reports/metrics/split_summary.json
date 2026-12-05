@@ -1,0 +1,158 @@
+{
+    "total_rows": 5150,
+    "features": [
+        "required_skills_count",
+        "required_hard_skills_count",
+        "required_programming_count",
+        "required_tools_count",
+        "required_experience_years",
+        "contract_type",
+        "expertise_count",
+        "job_age_days"
+    ],
+    "test_start": "2025-01-01",
+    "experiments": {
+        "A": {
+            "validation_start": "2024-01-01",
+            "train": {
+                "rows": 746,
+                "positive": 481,
+                "negative": 265,
+                "positive_rate_percent": 64.48,
+                "unique_candidates": 652,
+                "unique_jobs": 341,
+                "date_min": "2018-03-28 00:00:00",
+                "date_max": "2023-12-20 00:00:00"
+            },
+            "validation": {
+                "rows": 3247,
+                "positive": 242,
+                "negative": 3005,
+                "positive_rate_percent": 7.45,
+                "unique_candidates": 2553,
+                "unique_jobs": 247,
+                "date_min": "2024-01-02 00:00:00",
+                "date_max": "2024-12-31 00:00:00"
+            },
+            "test": {
+                "rows": 860,
+                "positive": 72,
+                "negative": 788,
+                "positive_rate_percent": 8.37,
+                "unique_candidates": 671,
+                "unique_jobs": 67,
+                "date_min": "2025-01-01 00:00:00",
+                "date_max": "2025-04-21 00:00:00"
+            },
+            "excluded_by_cutoff": 297,
+            "overlap": {
+                "train_validation": {
+                    "shared_candidates": 47,
+                    "shared_jobs": 3,
+                    "shared_pairs": 0
+                },
+                "train_test": {
+                    "shared_candidates": 12,
+                    "shared_jobs": 0,
+                    "shared_pairs": 0
+                },
+                "validation_test": {
+                    "shared_candidates": 81,
+                    "shared_jobs": 20,
+                    "shared_pairs": 2
+                }
+            },
+            "validation_unseen_jobs": {
+                "rows": 3244,
+                "positive": 242,
+                "negative": 3002,
+                "positive_rate_percent": 7.46,
+                "unique_candidates": 2551,
+                "unique_jobs": 244,
+                "date_min": "2024-01-02 00:00:00",
+                "date_max": "2024-12-31 00:00:00"
+            },
+            "test_unseen_jobs": {
+                "rows": 642,
+                "positive": 65,
+                "negative": 577,
+                "positive_rate_percent": 10.12,
+                "unique_candidates": 531,
+                "unique_jobs": 47,
+                "date_min": "2025-01-01 00:00:00",
+                "date_max": "2025-04-13 00:00:00"
+            }
+        },
+        "B": {
+            "validation_start": "2024-07-01",
+            "train": {
+                "rows": 2280,
+                "positive": 637,
+                "negative": 1643,
+                "positive_rate_percent": 27.94,
+                "unique_candidates": 1916,
+                "unique_jobs": 489,
+                "date_min": "2018-03-28 00:00:00",
+                "date_max": "2024-06-30 00:00:00"
+            },
+            "validation": {
+                "rows": 1339,
+                "positive": 82,
+                "negative": 1257,
+                "positive_rate_percent": 6.12,
+                "unique_candidates": 1058,
+                "unique_jobs": 131,
+                "date_min": "2024-07-01 00:00:00",
+                "date_max": "2024-12-31 00:00:00"
+            },
+            "test": {
+                "rows": 860,
+                "positive": 72,
+                "negative": 788,
+                "positive_rate_percent": 8.37,
+                "unique_candidates": 671,
+                "unique_jobs": 67,
+                "date_min": "2025-01-01 00:00:00",
+                "date_max": "2025-04-21 00:00:00"
+            },
+            "excluded_by_cutoff": 671,
+            "overlap": {
+                "train_validation": {
+                    "shared_candidates": 101,
+                    "shared_jobs": 35,
+                    "shared_pairs": 3
+                },
+                "train_test": {
+                    "shared_candidates": 42,
+                    "shared_jobs": 2,
+                    "shared_pairs": 0
+                },
+                "validation_test": {
+                    "shared_candidates": 49,
+                    "shared_jobs": 20,
+                    "shared_pairs": 2
+                }
+            },
+            "validation_unseen_jobs": {
+                "rows": 1014,
+                "positive": 68,
+                "negative": 946,
+                "positive_rate_percent": 6.71,
+                "unique_candidates": 869,
+                "unique_jobs": 96,
+                "date_min": "2024-07-01 00:00:00",
+                "date_max": "2024-12-31 00:00:00"
+            },
+            "test_unseen_jobs": {
+                "rows": 642,
+                "positive": 65,
+                "negative": 577,
+                "positive_rate_percent": 10.12,
+                "unique_candidates": 531,
+                "unique_jobs": 47,
+                "date_min": "2025-01-01 00:00:00",
+                "date_max": "2025-04-13 00:00:00"
+            }
+        }
+    }
+}

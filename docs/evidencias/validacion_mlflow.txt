@@ -1,0 +1,90 @@
+======================================================================
+SMARTRECRUIT AI - MLFLOW TRACKING
+======================================================================
+Experimento: SmartRecruit_AI_TFM
+Experiment ID: 1
+[OK] initial_A_dummy
+[OK] initial_A_logistic_regression
+[OK] initial_A_random_forest
+[OK] initial_A_xgboost
+[OK] initial_B_dummy
+[OK] initial_B_logistic_regression
+[OK] initial_B_random_forest
+[OK] initial_B_xgboost
+[OK] tuning_logistic_regression_001
+[OK] tuning_logistic_regression_002
+[OK] tuning_logistic_regression_003
+[OK] tuning_logistic_regression_004
+[OK] tuning_logistic_regression_005
+[OK] tuning_logistic_regression_006
+[OK] tuning_logistic_regression_007
+[OK] tuning_logistic_regression_008
+[OK] tuning_random_forest_009
+[OK] tuning_random_forest_010
+[OK] tuning_random_forest_011
+[OK] tuning_random_forest_012
+[OK] tuning_random_forest_013
+[OK] tuning_random_forest_014
+[OK] tuning_random_forest_015
+[OK] tuning_random_forest_016
+[OK] tuning_random_forest_017
+[OK] tuning_random_forest_018
+[OK] tuning_random_forest_019
+[OK] tuning_random_forest_020
+[OK] tuning_random_forest_021
+[OK] tuning_random_forest_022
+[OK] tuning_random_forest_023
+[OK] tuning_random_forest_024
+[OK] tuning_random_forest_025
+[OK] tuning_random_forest_026
+[OK] tuning_xgboost_027
+[OK] tuning_xgboost_028
+[OK] tuning_xgboost_029
+[OK] tuning_xgboost_030
+[OK] tuning_xgboost_031
+[OK] tuning_xgboost_032
+[OK] tuning_xgboost_033
+[OK] tuning_xgboost_034
+[OK] tuning_xgboost_035
+[OK] tuning_xgboost_036
+[OK] tuning_xgboost_037
+[OK] tuning_xgboost_038
+[OK] tuning_xgboost_039
+[OK] tuning_xgboost_040
+[OK] tuning_xgboost_041
+[OK] tuning_xgboost_042
+[OK] tuning_xgboost_043
+[OK] tuning_xgboost_044
+[OK] tuning_xgboost_045
+[OK] tuning_xgboost_046
+[OK] tuning_xgboost_047
+[OK] tuning_xgboost_048
+[OK] tuning_xgboost_049
+[OK] tuning_xgboost_050
+
+RESUMEN MLFLOW
+{
+    "experiment_name": "SmartRecruit_AI_TFM",
+    "experiment_id": "1",
+    "registration_type": "retrospective",
+    "initial_training_runs": 8,
+    "hyperparameter_tuning_runs": 50,
+    "final_evaluation_runs": 1,
+    "total_runs": 59,
+    "finished_runs": 59,
+    "final_run_id": "d33e4a55962b4a138e944ae1b6d8130a",
+    "deployment_approved": false,
+    "raw_data_logged": false,
+    "individual_predictions_logged": false
+}
+
+[OK] Ocho entrenamientos iniciales
+[OK] Cincuenta pruebas de optimizacion
+[OK] Evaluacion final registrada
+[OK] 59 ejecuciones finalizadas
+[OK] Metricas y artefactos registrados
+[OK] Informe reproducible generado
+
+======================================================================
+MLFLOW TRACKING COMPLETADO
+======================================================================

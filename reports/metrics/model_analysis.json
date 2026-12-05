@@ -1,0 +1,178 @@
+{
+    "model": "random_forest",
+    "dataset": "test_2025",
+    "purpose": "Retrospective academic analysis",
+    "random_state": 42,
+    "impurity_importance": [
+        {
+            "feature": "numeric__required_hard_skills_count",
+            "importance": 0.22948705857849577
+        },
+        {
+            "feature": "numeric__required_tools_count",
+            "importance": 0.1931498154367545
+        },
+        {
+            "feature": "numeric__job_age_days",
+            "importance": 0.165097473618359
+        },
+        {
+            "feature": "numeric__required_experience_years",
+            "importance": 0.10895405292809235
+        },
+        {
+            "feature": "numeric__required_programming_count",
+            "importance": 0.08187677619474439
+        },
+        {
+            "feature": "categorical__contract_type_permanent",
+            "importance": 0.06862498566384839
+        },
+        {
+            "feature": "categorical__contract_type_freelance",
+            "importance": 0.06292512376408795
+        },
+        {
+            "feature": "numeric__required_skills_count",
+            "importance": 0.05550686705057949
+        },
+        {
+            "feature": "numeric__expertise_count",
+            "importance": 0.03437784676503829
+        }
+    ],
+    "permutation_importance": [
+        {
+            "feature": "required_tools_count",
+            "importance_mean": 0.025974734933912322,
+            "importance_std": 0.004567589856392172
+        },
+        {
+            "feature": "required_hard_skills_count",
+            "importance_mean": 0.009401966628258648,
+            "importance_std": 0.00473569977712767
+        },
+        {
+            "feature": "required_programming_count",
+            "importance_mean": 0.008609942720510045,
+            "importance_std": 0.004220652050787491
+        },
+        {
+            "feature": "expertise_count",
+            "importance_mean": 0.0008225337896187216,
+            "importance_std": 0.0015509304968217906
+        },
+        {
+            "feature": "contract_type",
+            "importance_mean": -0.0008366071852731564,
+            "importance_std": 0.002616467161944903
+        },
+        {
+            "feature": "job_age_days",
+            "importance_mean": -0.005076522560309669,
+            "importance_std": 0.007690204829102782
+        },
+        {
+            "feature": "required_experience_years",
+            "importance_mean": -0.006199326134871813,
+            "importance_std": 0.0035528971196282363
+        },
+        {
+            "feature": "required_skills_count",
+            "importance_mean": -0.008730447487243997,
+            "importance_std": 0.002103219035139845
+        }
+    ],
+    "contract_analysis": [
+        {
+            "contract_type": "fixed-term",
+            "rows": 85,
+            "positive_rate": 0.023529411764705882,
+            "threshold": 0.5,
+            "accuracy": 0.6705882352941176,
+            "balanced_accuracy": 0.3433734939759036,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "roc_auc": 0.3674698795180723,
+            "average_precision": 0.02724137931034483,
+            "brier_score": 0.19902828041941464,
+            "log_loss": 0.5839418384089224,
+            "confusion_matrix": {
+                "tn": 57,
+                "fp": 26,
+                "fn": 2,
+                "tp": 0
+            }
+        },
+        {
+            "contract_type": "freelance",
+            "rows": 358,
+            "positive_rate": 0.0670391061452514,
+            "threshold": 0.5,
+            "accuracy": 0.9078212290502793,
+            "balanced_accuracy": 0.4865269461077844,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "roc_auc": 0.4260853293413174,
+            "average_precision": 0.06009079356646345,
+            "brier_score": 0.17891980564059257,
+            "log_loss": 0.5480881987448669,
+            "confusion_matrix": {
+                "tn": 325,
+                "fp": 9,
+                "fn": 24,
+                "tp": 0
+            }
+        },
+        {
+            "contract_type": "permanent",
+            "rows": 417,
+            "positive_rate": 0.11031175059952038,
+            "threshold": 0.5,
+            "accuracy": 0.7985611510791367,
+            "balanced_accuracy": 0.5344837688972226,
+            "precision": 0.16071428571428573,
+            "recall": 0.1956521739130435,
+            "f1": 0.17647058823529413,
+            "roc_auc": 0.6135884214227117,
+            "average_precision": 0.15463021104484453,
+            "brier_score": 0.15841476306790717,
+            "log_loss": 0.49653074369962036,
+            "confusion_matrix": {
+                "tn": 324,
+                "fp": 47,
+                "fn": 37,
+                "tp": 9
+            }
+        }
+    ],
+    "bootstrap": {
+        "method": "job_cluster_bootstrap",
+        "requested_iterations": 1000,
+        "valid_iterations": 1000,
+        "unique_jobs": 67,
+        "average_precision": {
+            "lower_95": 0.05582555622370843,
+            "upper_95": 0.16922591726842978
+        },
+        "roc_auc": {
+            "lower_95": 0.42028342324163054,
+            "upper_95": 0.6517995886118532
+        },
+        "ap_improvement_vs_baseline": {
+            "lower_95": -0.010938371982885718,
+            "upper_95": 0.06652446477535244
+        }
+    },
+    "limitations": [
+        "Feature importance is not causality",
+        "Permutation can disrupt correlated features",
+        "Contract analysis is not a fairness audit",
+        "Bootstrap assumes independent job clusters",
+        "Repeated candidates can create dependence",
+        "Historical outcomes are not candidate quality",
+        "Not suitable for individual hiring decisions"
+    ]
+}
