@@ -12,7 +12,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from app.data_loader import load_all_reports, ASSETS_DIR
-from app.components import overview, data_analysis, machine_learning, interpretability, responsible_ai, recruitment_assistant, talent_pool, recruitment_copilot
+from app.components import overview, data_analysis, machine_learning, interpretability, responsible_ai, talent_pool, recruitment_copilot
 
 
 st.set_page_config(

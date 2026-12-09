@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 .venv/
 __pycache__/
 *.pyc
@@ -31,3 +31,13 @@ Thumbs.db
 
 # Recruitment database
 data/recruitment/
+
+# CI/CD and quality reports
+.coverage
+.coverage.*
+coverage.xml
+pytest-results.xml
+ci-results.xml
+htmlcov/
+ci-artifacts/
+.ruff_cache/
