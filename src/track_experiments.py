@@ -1,3 +1,4 @@
+import argparse
 import json
 from pathlib import Path
 
@@ -50,7 +51,7 @@ def log_metrics(metrics, prefix):
                     )
 
 
-def main():
+def main(report_path=None):
 
     mlflow.set_tracking_uri(TRACKING_URI)
 
@@ -306,9 +307,11 @@ def main():
         "individual_predictions_logged": False,
     }
 
-    report_path = (
-        METRICS_DIR / "mlflow_summary.json"
-    )
+    if report_path is None:
+        report_path = METRICS_DIR / "mlflow_summary.json"
+
+    report_path = Path(report_path)
+    report_path.parent.mkdir(parents=True, exist_ok=True)
 
     report_path.write_text(
         json.dumps(
@@ -339,4 +342,17 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(
+        description="Register retrospective MLflow experiments."
+    )
+
+    parser.add_argument(
+        "--report-path",
+        type=Path,
+        default=None,
+        help="Optional output path for the tracking summary.",
+    )
+
+    args = parser.parse_args()
+
+    main(report_path=args.report_path)

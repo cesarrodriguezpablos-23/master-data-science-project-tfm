@@ -1,0 +1,14 @@
+{
+    "experiment_name": "SmartRecruit_AI_TFM",
+    "experiment_id": "1",
+    "registration_type": "retrospective",
+    "initial_training_runs": 8,
+    "hyperparameter_tuning_runs": 50,
+    "final_evaluation_runs": 1,
+    "total_runs": 59,
+    "finished_runs": 59,
+    "final_run_id": "b22e821812b74fa1b2c63dbb3e6335b6",
+    "deployment_approved": false,
+    "raw_data_logged": false,
+    "individual_predictions_logged": false
+}

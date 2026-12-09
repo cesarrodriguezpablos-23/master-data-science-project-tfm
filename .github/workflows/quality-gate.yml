@@ -52,6 +52,8 @@ jobs:
         run: |
           test ! -f .env
           test ! -f data/gold/development_processes.parquet
+          test ! -f mlflow.db
+          test ! -f models/B_random_forest_tuned.joblib
 
       - name: Static code analysis
         run: python -m ruff check src app tests
@@ -66,6 +68,9 @@ jobs:
             tests/test_frontend.py \
             tests/test_llm_client.py \
             tests/test_recruitment.py \
+            tests/test_model_quality_gate.py \
+            tests/test_model_registry.py \
+            tests/test_registry_integration.py \
             -q \
             --cov=src \
             --cov=app \
@@ -142,6 +147,9 @@ jobs:
             tests/test_frontend.py \
             tests/test_llm_client.py \
             tests/test_recruitment.py \
+            tests/test_model_quality_gate.py \
+            tests/test_model_registry.py \
+            tests/test_registry_integration.py \
             -q
 
       - name: Collect Docker evidence

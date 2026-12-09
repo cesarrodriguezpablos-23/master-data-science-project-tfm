@@ -1,0 +1,55 @@
+{
+    "registered_model": "SmartRecruit_AI_RandomForest",
+    "version": "1",
+    "status": "READY",
+    "alias": "academic_reference",
+    "model_sha256": "a34b785a29fbf41d091685d689a8b917f555400bd3969b53449d5a1ff3abdcd4",
+    "original_run_id": "d33e4a55962b4a138e944ae1b6d8130a",
+    "source_run_id": "b22e821812b74fa1b2c63dbb3e6335b6",
+    "logged_model_id": "m-95128dbe8c314e7bbad763060fc7624a",
+    "feature_count": 8,
+    "features": [
+        "required_skills_count",
+        "required_hard_skills_count",
+        "required_programming_count",
+        "required_tools_count",
+        "required_experience_years",
+        "contract_type",
+        "expertise_count",
+        "job_age_days"
+    ],
+    "synthetic_prediction_parity": true,
+    "raw_data_logged": false,
+    "individual_predictions_logged": false,
+    "quality_gate": {
+        "policy_version": "1.0.0",
+        "purpose": "academic_research",
+        "checks": {
+            "average_precision_above_baseline": true,
+            "statistically_positive_improvement": false,
+            "roc_auc_above_random": true,
+            "brier_not_worse_than_baseline": false
+        },
+        "metrics": {
+            "average_precision": 0.09657757208882597,
+            "baseline_average_precision": 0.08372093023255814,
+            "absolute_ap_improvement": 0.012856641856267836,
+            "ap_improvement_lower_95": -0.010938371982885718,
+            "ap_improvement_upper_95": 0.06652446477535244,
+            "roc_auc": 0.5454385222786238,
+            "brier_score": 0.17096470983058099,
+            "baseline_brier_score": 0.11499654186977029
+        },
+        "scientific_gate_passed": false,
+        "failed_checks": [
+            "statistically_positive_improvement",
+            "brier_not_worse_than_baseline"
+        ],
+        "deployment_approved": false,
+        "deployment_decision": "NO-GO",
+        "human_review_required": true,
+        "production_promotion_allowed": false
+    },
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO"
+}

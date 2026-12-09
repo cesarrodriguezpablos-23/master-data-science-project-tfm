@@ -1,0 +1,99 @@
+SMARTRECRUIT AI - MLOPS PHASE 05
+MODEL REGISTRY VALIDATION
+Date: 2026-12-10 00:51:42
+
+PYTHON VERSION
+Python 3.12.10
+
+DEPENDENCIES
+No broken requirements found.
+
+REGISTRY AUDIT
+{
+    "audit_status": "PASS",
+    "mlflow_version": "3.18.0",
+    "registered_model": "SmartRecruit_AI_RandomForest",
+    "model_version": "1",
+    "registry_status": "READY",
+    "aliases": {
+        "academic_reference": "1"
+    },
+    "registered_versions": 1,
+    "historical_runs": 59,
+    "sqlite_integrity": "ok",
+    "source_run_id": "b22e821812b74fa1b2c63dbb3e6335b6",
+    "model_sha256": "a34b785a29fbf41d091685d689a8b917f555400bd3969b53449d5a1ff3abdcd4",
+    "original_artifact_integrity": true,
+    "recovery_by_version": true,
+    "recovery_by_alias": true,
+    "synthetic_prediction_parity": true,
+    "synthetic_probability_parity": true,
+    "synthetic_samples": 2,
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO",
+    "production_promotion_allowed": false,
+    "human_review_required": true
+}
+MODEL REGISTRY AUDIT: PASS
+
+FULL PROJECT TESTS
+........................................................................ [ 38%]
+........................................................................ [ 76%]
+............................................                             [100%]
+============================== warnings summary ===============================
+tests/test_registry_integration.py::test_academic_registry_end_to_end
+  <USER_HOME>\Desktop\SmartRecruit-AI-V2\.venv\Lib\site-packages\mlflow\store\tracking\sqlalchemy_store.py:356: SADeprecationWarning: The ``noload`` loader strategy is deprecated and will be removed in a future release.  This option produces incorrect results by returning ``None`` for related items. (deprecated since: 2.1)
+    sqlalchemy.orm.configure_mappers()
+
+tests/test_registry_integration.py::test_academic_registry_end_to_end
+  <USER_HOME>\Desktop\SmartRecruit-AI-V2\.venv\Lib\site-packages\mlflow\models\utils.py:211: Pandas4Warning: Operation with range is deprecated. In a future version these will be treated as scalar-like. To retain the old behavior, explicitly wrap in a Series instead.
+    if all(df.columns == range(len(df.columns))):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+188 passed, 2 warnings in 20.62s
+
+REGISTRY COVERAGE
+......................                                                   [100%]
+============================== warnings summary ===============================
+tests/test_registry_integration.py::test_academic_registry_end_to_end
+  <USER_HOME>\Desktop\SmartRecruit-AI-V2\.venv\Lib\site-packages\mlflow\store\tracking\sqlalchemy_store.py:356: SADeprecationWarning: The ``noload`` loader strategy is deprecated and will be removed in a future release.  This option produces incorrect results by returning ``None`` for related items. (deprecated since: 2.1)
+    sqlalchemy.orm.configure_mappers()
+
+tests/test_registry_integration.py::test_academic_registry_end_to_end
+  <USER_HOME>\Desktop\SmartRecruit-AI-V2\.venv\Lib\site-packages\mlflow\models\utils.py:211: Pandas4Warning: Operation with range is deprecated. In a future version these will be treated as scalar-like. To retain the old behavior, explicitly wrap in a Series instead.
+    if all(df.columns == range(len(df.columns))):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=============================== tests coverage ================================
+______________ coverage: platform win32, python 3.12.10-final-0 _______________
+
+Name                    Stmts   Miss  Cover   Missing
+-----------------------------------------------------
+src\audit_registry.py      63      3    95%   214-224
+src\model_registry.py     122     15    88%   187, 190, 193, 237, 294, 324, 361-386, 390
+-----------------------------------------------------
+TOTAL                     185     18    90%
+22 passed, 2 warnings in 14.59s
+
+DOCKER VALIDATION
+NAME              IMAGE                   COMMAND                  SERVICE        CREATED         STATUS                   PORTS
+smartrecruit-ai   smartrecruit-ai:mlops   "python -m streamlitÔÇª"   smartrecruit   3 minutes ago   Up 3 minutes (healthy)   127.0.0.1:8510->8510/tcp
+uid=10001(smartrecruit) gid=10001(smartrecruit) groups=10001(smartrecruit)
+No broken requirements found.
+........................................................................ [ 45%]
+........................................................................ [ 91%]
+..............                                                           [100%]
+=============================== warnings summary ===============================
+tests/test_registry_integration.py::test_academic_registry_end_to_end
+  /opt/venv/lib/python3.12/site-packages/mlflow/store/tracking/sqlalchemy_store.py:356: SADeprecationWarning: The ``noload`` loader strategy is deprecated and will be removed in a future release.  This option produces incorrect results by returning ``None`` for related items. (deprecated since: 2.1)
+    sqlalchemy.orm.configure_mappers()
+
+tests/test_registry_integration.py::test_academic_registry_end_to_end
+  /opt/venv/lib/python3.12/site-packages/mlflow/models/utils.py:211: Pandas4Warning: Operation with range is deprecated. In a future version these will be treated as scalar-like. To retain the old behavior, explicitly wrap in a Series instead.
+    if all(df.columns == range(len(df.columns))):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+158 passed, 2 warnings in 19.46s
+
+HTTP HEALTHCHECK
+ok
