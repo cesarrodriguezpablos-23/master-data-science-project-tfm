@@ -1,13 +1,15 @@
-# SmartRecruit AI
+# SmartRecruit AI V2
 
-### Research Analytics | Data Science & Artificial Intelligence
+### Research Analytics | Generative AI | Recruitment Copilot
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E)
 ![MLflow](https://img.shields.io/badge/MLflow-59%20runs-0194E2)
-![Tests](https://img.shields.io/badge/Tests-71%20passed-success)
+![Tests](https://img.shields.io/badge/Tests-124%20passed-success)
 ![Status](https://img.shields.io/badge/Status-Academic%20MVP-0D9488)
+![Gemini](https://img.shields.io/badge/Generative%20AI-Gemini-4285F4)
+![SQLite](https://img.shields.io/badge/Database-SQLite-003B57)
 ![Production](https://img.shields.io/badge/Production-NO--GO-red)
 
 **Autor:** Cesar Rodriguez Pablos
@@ -18,33 +20,55 @@
 
 **Ano:** 2026
 
-**Version:** 1.0.0-academic
+**Version:** 2.0.0-academic
 
 ---
 
 ## 1. Presentacion del proyecto
 
-SmartRecruit AI es un prototipo funcional de Ciencia de Datos
-e Inteligencia Artificial orientado al analisis retrospectivo
-de procesos historicos de seleccion en el sector tecnologico.
+SmartRecruit AI V2 es un prototipo academico de Ciencia
+de Datos e Inteligencia Artificial aplicado al ambito
+de la seleccion de perfiles tecnologicos.
 
-El proyecto integra ingenieria de datos, analisis exploratorio,
-Machine Learning, interpretabilidad, trazabilidad experimental
-y una aplicacion web interactiva.
+El proyecto integra dos lineas complementarias:
 
-Su finalidad es estudiar si las caracteristicas disponibles
-de las ofertas de empleo permiten identificar patrones
-asociados al avance historico de los procesos de seleccion.
+### Research Analytics
 
-El producto esta destinado a analistas, investigadores y
-evaluadores tecnicos.
+- Ingenieria y preparacion de datos.
+- Analisis exploratorio.
+- Machine Learning supervisado.
+- Evaluacion temporal.
+- Interpretabilidad e incertidumbre.
+- Trazabilidad experimental con MLflow.
 
-No constituye un sistema de seleccion automatizada de personal.
+### Recruitment Copilot
 
-> Uso exclusivo de investigacion academica.
-> El modelo no esta aprobado para decisiones de contratacion.
+- Analisis inteligente de ofertas de empleo.
+- Explicacion de requisitos y tecnologias.
+- Base de talento persistente en SQLite.
+- Incorporacion de curriculums PDF ficticios.
+- Busqueda de evidencias documentales.
+- Cobertura documental configurable.
+- Comparativa de perfiles ficticios.
+- Resumen ejecutivo avanzado con Gemini.
+- Preparacion de entrevistas personalizadas.
+- Generacion de informes PDF.
+- Gestion de vacantes.
+
+Ambas lineas se integran en una aplicacion web
+desarrollada con Streamlit.
+
+El modelo predictivo historico no se utiliza para
+clasificar candidatos ni generar recomendaciones
+individuales de contratacion.
+
+> Uso exclusivo de investigacion y demostracion academica.
+> El asistente utiliza perfiles ficticios.
+> El producto no esta aprobado para contratacion real.
 
 ![SmartRecruit AI](docs/evidencias/frontal/01_vision_general.png)
+
+[Consultar documentacion del asistente V2](docs/entregas/05_asistente_seleccion_ia.md)
 
 ---
 
@@ -66,10 +90,12 @@ No constituye un sistema de seleccion automatizada de personal.
 | Registros MLflow | 59 |
 | Procesos de evaluacion final | 860 |
 | Iteraciones bootstrap | 1000 |
-| Pruebas automatizadas superadas | 71 |
-| Modulos del frontal | 5 |
+| Pruebas automatizadas superadas | 124 |
+| Modulos del frontal | 7 |
+| Pruebas especificas del asistente | 51 |
+| Perfiles ficticios de demostracion | 3 |
 | Figuras analiticas | 15 |
-| Capturas del frontal | 14 |
+| Capturas del frontal original | 14 |
 
 ---
 
@@ -86,6 +112,9 @@ mediante cuatro entregas academicas.
 | 04 | Frontal y experiencia de usuario | [Consultar entrega](docs/entregas/04_frontal_ux.md) |
 
 ### Documentacion complementaria
+
+- [Ampliacion V2 - Asistente inteligente de seleccion](docs/entregas/05_asistente_seleccion_ia.md)
+- [Artefactos de demostracion](docs/demo/)
 
 - [Flujo de navegacion](docs/mockups/flujo_navegacion.md)
 - [Mockups y diseno UX](docs/mockups/diseno_ux.md)
@@ -110,12 +139,19 @@ para establecer un problema medible y evaluable.
 La propuesta inicial contemplaba diferentes funcionalidades
 de apoyo a la seleccion de personal.
 
-El proyecto definitivo se centra exclusivamente en el
-analisis retrospectivo de procesos de seleccion asociados
-a ofertas del area de desarrollo tecnologico.
+La primera version se centro en el analisis retrospectivo
+de procesos de seleccion asociados a ofertas del area
+de desarrollo tecnologico.
 
 Esta delimitacion permite profundizar en la metodologia,
 la evaluacion temporal y las limitaciones del modelo.
+
+SmartRecruit AI V2 incorpora posteriormente una capa
+independiente de asistencia documental con IA generativa.
+
+La ampliacion conserva las conclusiones cientificas
+originales y recupera parte de la propuesta funcional
+mediante una demostracion con perfiles ficticios.
 
 ---
 
@@ -428,6 +464,8 @@ El MVP se ha desarrollado mediante Streamlit y Plotly.
 | Machine Learning | Comparacion, optimizacion y evaluacion |
 | Interpretabilidad | Variables, contratos e incertidumbre |
 | IA responsable | Gobernanza, riesgos y Model Card |
+| Asistente de seleccion | Analisis documental e IA generativa |
+| Talent Pool | Gestion de documentos ficticios |
 
 ### Analisis de datos
 
@@ -447,6 +485,80 @@ El MVP se ha desarrollado mediante Streamlit y Plotly.
 
 ---
 
+### Asistente inteligente de seleccion
+
+El asistente concentra cinco etapas de trabajo:
+
+| Etapa | Funcionalidad |
+|---|---|
+| Job Description | Analisis estructurado de ofertas |
+| Talent Discovery | Incorporacion y busqueda de documentos |
+| Comparativa | Revision simultanea de evidencias |
+| Interview Copilot | Resumen avanzado y entrevista |
+| Gestion de vacantes | Persistencia y seguimiento documental |
+
+### Arquitectura del asistente
+
+    Oferta de empleo
+            |
+            v
+    Analisis estructurado con Gemini
+            |
+            v
+    Requisitos y terminos de busqueda
+            |
+            v
+    Talent Pool SQLite
+            |
+            v
+    Evidencias documentales por pagina
+            |
+            v
+    Filtro de cobertura configurable
+            |
+            v
+    Revision y comparativa humana
+            |
+            v
+    Resumen avanzado y entrevista
+            |
+            v
+    Informe PDF
+
+### Cobertura documental
+
+El umbral inicial es del 70%, configurable entre 0 y 100.
+
+La cobertura representa la proporcion de requisitos
+seleccionados para los que se localizan referencias
+textuales en un documento.
+
+No constituye una puntuacion de idoneidad,
+probabilidad de exito ni recomendacion de contratacion.
+
+### Talent Pool
+
+La base de talento utiliza SQLite para conservar
+metadatos y textos extraidos de documentos ficticios.
+
+La deteccion de archivos duplicados utiliza SHA-256.
+
+El lector admite documentos PDF de hasta 10 MB
+y un maximo de 20 paginas.
+
+### Informes profesionales
+
+Los informes PDF pueden incluir resumen ejecutivo,
+referencias documentales, requisitos pendientes,
+entrevista personalizada y advertencias de uso.
+
+La exportacion no requiere una llamada adicional
+a Gemini.
+
+[Documentacion tecnica completa](docs/entregas/05_asistente_seleccion_ia.md)
+
+---
+
 ## 14. Tecnologias utilizadas
 
 | Categoria | Tecnologias |
@@ -461,6 +573,11 @@ El MVP se ha desarrollado mediante Streamlit y Plotly.
 | Persistencia local | Parquet, JSON, Joblib, SQLite |
 | Testing | Pytest, Streamlit AppTest |
 | Control de versiones | Git, GitHub |
+| IA generativa | Google Gemini, Google Gen AI SDK |
+| Procesamiento documental | pypdf |
+| Generacion de informes | ReportLab |
+| Configuracion segura | python-dotenv |
+| Deteccion de duplicados | SHA-256 |
 
 Las versiones concretas de las dependencias se
 encuentran en requirements-lock.txt.
@@ -481,20 +598,25 @@ encuentran en requirements-lock.txt.
             bronze/
             silver/
             gold/
+            recruitment/ (generado localmente)
         docs/
             entregas/
             evidencias/
             mockups/
+            demo/
         models/
         notebooks/
         reports/
             figures/
             metrics/
         src/
+            recruitment/
         tests/
             test_project.py
             test_frontend.py
+            test_recruitment.py
         .gitignore
+        .env.example
         requirements.txt
         requirements-lock.txt
         README.md
@@ -537,6 +659,32 @@ se encuentran disponibles en el repositorio.
     python -m pip install --upgrade pip
 
     python -m pip install -r requirements-lock.txt
+
+### Configurar Gemini
+
+Para utilizar las funcionalidades generativas,
+crear una configuracion local desde la plantilla.
+
+En Windows PowerShell:
+
+    if (-not (Test-Path .env)) {
+        Copy-Item .env.example .env
+    }
+
+Configurar dentro del archivo .env:
+
+    GEMINI_API_KEY=TU_CLAVE_PRIVADA
+    GEMINI_MODEL=gemini-2.5-flash
+
+El archivo .env esta excluido del control de versiones.
+
+No publicar claves reales ni introducir datos
+personales en el entorno de demostracion.
+
+Las funcionalidades generativas requieren conexion
+a Internet y acceso valido al proveedor.
+
+El dashboard analitico original no necesita Gemini.
 
 ### Ejecutar el dashboard
 
@@ -610,44 +758,59 @@ el hardware y el entorno utilizado.
 
 ## 18. Pruebas automatizadas
 
-El proyecto dispone de 71 pruebas automatizadas.
+SmartRecruit AI V2 dispone de 124 pruebas automatizadas.
 
 | Suite | Pruebas superadas |
 |---|---:|
-| Datos y Machine Learning | 30 |
-| Frontal y funcionalidad | 41 |
-| Total | 71 |
+| Datos, Machine Learning y frontal | 73 |
+| Funcionalidades del asistente | 29 |
+| Integracion SQLite y Gemini simulado | 10 |
+| Validacion del contenido PDF | 6 |
+| Validacion del lector PDF | 6 |
+| Total | 124 |
 
 Resultado observado en la validacion local:
 
-    71 passed in 10.94s
+    124 passed in 12.03s
 
-Las pruebas verifican:
+Suite especifica del asistente:
 
-- Calidad y estructura de los datos.
-- Definicion de la variable objetivo.
+    51 passed in 1.41s
+
+Las pruebas cubren, entre otros aspectos:
+
+- Calidad y estructura de datos.
 - Particiones temporales.
-- Disponibilidad temporal de etiquetas.
 - Prevencion de determinadas fugas de informacion.
-- Funcionamiento de los pipelines.
 - Consistencia de metricas.
-- Reproduccion de resultados del modelo.
 - Navegacion del dashboard.
-- Renderizado de los cinco modulos.
-- Interacciones y filtros.
 - Restricciones de acceso a informes.
-- Comunicacion de incertidumbre y limitaciones.
+- Cobertura documental.
+- Persistencia SQLite.
+- Deteccion de documentos duplicados.
+- Busqueda y recuperacion de documentos.
+- Validacion de respuestas generativas.
+- Gestion de respuestas incorrectas.
+- Generacion y contenido de informes PDF.
+- Restricciones del lector de documentos.
 
-### Ejecutar solo las pruebas del frontal
+### Ejecutar las pruebas del asistente
+
+    python -m pytest tests/test_recruitment.py -v
+
+### Ejecutar las pruebas del frontal
 
     python -m pytest tests/test_frontend.py -v
 
 ### Ejecutar todas las pruebas
 
-    python -m pytest tests -v
+    python -m pytest -q
 
 La suite completa requiere generar previamente
-los datos y modelos locales.
+los datos y modelos locales de las fases anteriores.
+
+Las pruebas de integracion generativa utilizan
+respuestas simuladas y no requieren una API key.
 
 ### Comprobaciones adicionales
 
@@ -655,7 +818,13 @@ los datos y modelos locales.
 
     python -m compileall -q src app tests
 
-[Evidencia completa de validacion](docs/evidencias/validacion_integral.txt)
+Superar todas las pruebas ejecutadas no implica
+una cobertura completa del codigo ni una
+certificacion integral de seguridad.
+
+[Validacion de la version original](docs/evidencias/validacion_integral.txt)
+
+[Documentacion de validacion V2](docs/entregas/05_asistente_seleccion_ia.md)
 
 ---
 
@@ -665,11 +834,17 @@ El proyecto aplica las siguientes restricciones:
 
 - No utiliza atributos individuales como predictores.
 - No publica datos originales de candidatos.
-- No muestra perfiles individuales.
+- El dashboard analitico no muestra perfiles individuales reales.
+- El asistente utiliza exclusivamente perfiles ficticios.
 - No genera rankings de candidatos.
 - No automatiza decisiones de contratacion.
 - No registra predicciones individuales en MLflow.
 - No publica credenciales ni entornos virtuales.
+- Excluye la base de talento local del control de versiones.
+- Requiere confirmacion de uso ficticio para generar entrevistas.
+- Utiliza referencias documentales verificables por el usuario.
+- Mantiene la supervision humana.
+- No interpreta la cobertura documental como idoneidad.
 - Comunica expresamente la incertidumbre del modelo.
 
 Estas medidas reducen riesgos, pero no garantizan
@@ -679,6 +854,25 @@ legal, de seguridad o de equidad.
 ![Matriz de riesgos](docs/evidencias/frontal/11_matriz_riesgos.png)
 
 ![Model Card](docs/evidencias/frontal/12_model_card.png)
+
+---
+
+### Revision inicial de seguridad
+
+Se analizaron 84 archivos textuales mediante patrones
+habituales de credenciales.
+
+No se detectaron coincidencias con los patrones
+analizados.
+
+Se verificaron las reglas de exclusion de archivos
+de configuracion y bases de datos locales.
+
+Se inspeccionaron los tres curriculums ficticios
+y un fragmento del informe PDF de demostracion.
+
+Estas comprobaciones no sustituyen una auditoria
+integral de seguridad, privacidad o equidad.
 
 ---
 
@@ -695,6 +889,12 @@ legal, de seguridad o de equidad.
 - Ausencia de auditoria formal de equidad.
 - Ausencia de estudios de usabilidad externos.
 - Ausencia de auditoria formal de accesibilidad.
+- Posibles errores en respuestas generativas.
+- Dependencia de la disponibilidad de Gemini.
+- Ausencia de OCR.
+- Busqueda basada en coincidencias textuales.
+- Ausencia de evaluacion generativa externa.
+- Restriccion a perfiles ficticios.
 
 La ausencia de atributos individuales en el modelo
 no garantiza que las decisiones historicas esten
@@ -711,7 +911,11 @@ libres de sesgos.
 | Evaluacion temporal | Completada |
 | Trazabilidad experimental | Implementada |
 | Frontal interactivo | Implementado |
-| Pruebas automatizadas | 71 superadas |
+| Pruebas automatizadas | 124 superadas |
+| Asistente generativo | Implementado |
+| Talent Pool SQLite | Implementado |
+| Informes PDF | Implementados |
+| Demostracion con perfiles ficticios | GO |
 | Validacion externa | Pendiente |
 | Uso operativo en contratacion | NO-GO |
 | Despliegue en produccion | No aprobado |
@@ -736,6 +940,10 @@ ampliaciones de la investigacion:
 7. Realizar validaciones externas.
 8. Evaluar formalmente equidad y privacidad.
 9. Realizar estudios de usabilidad y accesibilidad.
+10. Evaluar sistematicamente las respuestas generativas.
+11. Medir precision y exhaustividad documental.
+12. Investigar resistencia a prompt injection.
+13. Incorporar OCR y mejorar la recuperacion documental.
 
 Estas actuaciones no forman parte de las
 funcionalidades actualmente validadas.
@@ -744,7 +952,7 @@ funcionalidades actualmente validadas.
 
 ## 23. Conclusion
 
-SmartRecruit AI demuestra el desarrollo integral
+SmartRecruit AI V2 demuestra el desarrollo integral
 de un proyecto de Ciencia de Datos e IA, desde
 la definicion del problema hasta la construccion
 de un prototipo web funcional.
@@ -762,6 +970,11 @@ El proyecto integra:
 - Desarrollo de interfaces.
 - Pruebas automatizadas.
 - Gobernanza de IA.
+- Inteligencia artificial generativa.
+- Procesamiento documental.
+- Persistencia SQLite.
+- Entrevistas personalizadas.
+- Generacion de informes PDF.
 
 El principal resultado cientifico es que las
 caracteristicas disponibles ofrecen una senal
@@ -771,6 +984,16 @@ de los procesos de seleccion.
 El valor del proyecto reside en la metodologia,
 la reproducibilidad, la transparencia y la capacidad
 de comunicar tanto los resultados como sus limites.
+
+La segunda version complementa la investigacion
+mediante un asistente documental funcional.
+
+La ampliacion no demuestra una mejora de la capacidad
+predictiva del modelo original.
+
+La decision final es GO para demostracion academica
+con perfiles ficticios y NO-GO para contratacion real
+o despliegue en produccion.
 
 ---
 
@@ -804,7 +1027,7 @@ Master en Data Science e Inteligencia Artificial
 
 ---
 
-**SmartRecruit AI | TFM 2026**
+**SmartRecruit AI V2 | TFM 2026**
 
 Proyecto academico de Ciencia de Datos e Inteligencia Artificial.
 

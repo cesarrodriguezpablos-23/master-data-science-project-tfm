@@ -1,0 +1,165 @@
+{
+  "title": "Senior Data Engineer - AWS & Big Data",
+  "executive_summary": "Oferta para un rol Senior de Ingeniería de Datos centrado en el diseño, desarrollo, optimización y mantenimiento de pipelines ETL sobre arquitecturas distribuidas en la nube de Amazon Web Services (AWS), haciendo uso de tecnologías como PySpark y Apache Airflow.",
+  "plain_explanation": "Un Data Engineer es similar a un diseñador de tuberías de datos. Su trabajo consiste en crear y mantener los caminos digitales automáticos para extraer datos de diferentes fuentes, limpiarlos, transformarlos y almacenarlos de forma ordenada para que los analistas y la empresa puedan tomar decisiones basadas en información precisa.",
+  "responsibilities": [
+    "Diseñar pipelines de procesamiento de datos con PySpark.",
+    "Orquestar procesos de datos mediante Apache Airflow.",
+    "Implementar soluciones de almacenamiento e integración con AWS S3 y AWS Glue.",
+    "Automatizar despliegues de software y configuraciones mediante metodologías CI/CD.",
+    "Optimizar consultas SQL y el rendimiento general de los procesos de procesamiento de datos."
+  ],
+  "requirements": [
+    {
+      "name": "Experiencia con Python",
+      "priority": "obligatorio",
+      "explanation": "Uso fluido del lenguaje de programación estándar en el análisis e ingeniería de datos.",
+      "source_quote": "Experiencia con Python, SQL y PySpark.",
+      "search_terms": [
+        "Python",
+        "Python Developer",
+        "Data Scripting"
+      ]
+    },
+    {
+      "name": "Experiencia con SQL",
+      "priority": "obligatorio",
+      "explanation": "Dominio del lenguaje de consulta estructurado para manipular y consultar bases de datos relacionales.",
+      "source_quote": "Experiencia con Python, SQL y PySpark.",
+      "search_terms": [
+        "SQL",
+        "Consultas SQL",
+        "Bases de datos"
+      ]
+    },
+    {
+      "name": "Experiencia con PySpark",
+      "priority": "obligatorio",
+      "explanation": "Manejo del framework de procesamiento distribuido para grandes volúmenes de datos usando Python.",
+      "source_quote": "Experiencia con Python, SQL y PySpark.",
+      "search_terms": [
+        "PySpark",
+        "Apache Spark",
+        "Big Data Processing"
+      ]
+    },
+    {
+      "name": "Conocimientos de AWS",
+      "priority": "obligatorio",
+      "explanation": "Experiencia utilizando los servicios en la nube de Amazon Web Services para arquitecturas de datos.",
+      "source_quote": "Conocimientos de AWS.",
+      "search_terms": [
+        "AWS",
+        "Amazon Web Services",
+        "Cloud Computing"
+      ]
+    },
+    {
+      "name": "Experiencia con Apache Airflow",
+      "priority": "obligatorio",
+      "explanation": "Uso de la herramienta de orquestación para programar y monitorear flujos de trabajo de datos.",
+      "source_quote": "Experiencia con Apache Airflow.",
+      "search_terms": [
+        "Apache Airflow",
+        "Airflow",
+        "Workflow Orchestration"
+      ]
+    },
+    {
+      "name": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+      "priority": "obligatorio",
+      "explanation": "Trayectoria mínima demostrable trabajando específicamente en el rol de Data Engineer.",
+      "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+      "search_terms": [
+        "Data Engineer",
+        "Ingeniero de Datos",
+        "3+ años experiencia"
+      ]
+    },
+    {
+      "name": "Conocimientos de Docker y Kubernetes",
+      "priority": "deseable",
+      "explanation": "Manejo de herramientas para empaquetar aplicaciones en contenedores y gestionarlos a gran escala.",
+      "source_quote": "Docker y Kubernetes.",
+      "search_terms": [
+        "Docker",
+        "Kubernetes",
+        "K8s",
+        "Contenedores"
+      ]
+    },
+    {
+      "name": "Experiencia con Terraform",
+      "priority": "deseable",
+      "explanation": "Uso de infraestructura como código para crear y administrar recursos en la nube mediante código.",
+      "source_quote": "Terraform.",
+      "search_terms": [
+        "Terraform",
+        "IaC",
+        "Infraestructura como código"
+      ]
+    },
+    {
+      "name": "Conocimiento de Metodologías Agile",
+      "priority": "deseable",
+      "explanation": "Familiaridad con marcos de trabajo flexibles de desarrollo como Scrum o Kanban.",
+      "source_quote": "Metodologias Agile.",
+      "search_terms": [
+        "Agile",
+        "Scrum",
+        "Kanban",
+        "Metodologías Ágiles"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Pipeline ETL",
+      "definition": "Proceso que Extrae datos de diversas fuentes, los Transforma (limpia/organiza) y los Carga en un destino final.",
+      "example": "Tomar datos de ventas de varias tiendas, unificarlos en un solo formato y guardarlos en la base de datos central.",
+      "purpose": "Automatizar la ingesta y preparación de información para el análisis."
+    },
+    {
+      "term": "PySpark",
+      "definition": "La librería de Python para Apache Spark, un motor de procesamiento masivo en paralelo.",
+      "example": "Procesar terabytes de registros de transacciones en minutos distribuyendo el trabajo en múltiples ordenadores.",
+      "purpose": "Diseñar pipelines de transformación de datos a gran escala (Big Data)."
+    },
+    {
+      "term": "Apache Airflow",
+      "definition": "Plataforma para programar, coordinar y supervisar flujos de trabajo de datos complejos.",
+      "example": "Configurar una rutina para que a las 2:00 AM se ejecute la extracción de datos, luego la transformación y finalmente el envío del reporte.",
+      "purpose": "Orquestar las tareas que componen las tuberías de datos en el orden adecuado."
+    },
+    {
+      "term": "AWS S3",
+      "definition": "Servicio de almacenamiento de objetos en la nube de Amazon Web Services, altamente escalable y seguro.",
+      "example": "Guardar archivos de texto, imágenes o tablas masivas en carpetas accesibles desde la nube.",
+      "purpose": "Almacenar datos crudos o procesados de manera económica y centralizada."
+    },
+    {
+      "term": "AWS Glue",
+      "definition": "Servicio completamente administrado por AWS para integración de datos e innovación ETL.",
+      "example": "Catalogar datos automáticamente y ejecutar código de transformación sin gestionar servidores.",
+      "purpose": "Implementar soluciones serverless para preparar y cargar datos."
+    },
+    {
+      "term": "CI/CD",
+      "definition": "Integración Continua y Despliegue Continuo; prácticas para automatizar la comprobación y publicación de cambios de software.",
+      "example": "Subir una mejora de código a GitHub y que automáticamente se pruebe y reemplace en producción.",
+      "purpose": "Automatizar los despliegues de infraestructura o código de datos minimizando fallos manuales."
+    },
+    {
+      "term": "Terraform",
+      "definition": "Herramienta de infraestructura como código que permite definir y crear recursos en la nube mediante archivos de configuración.",
+      "example": "Crear un servidor AWS S3 y una base de datos ejecutando un comando en vez de hacer clics en la consola web.",
+      "purpose": "Automatizar y versionar la creación de infraestructura en AWS."
+    }
+  ],
+  "clarification_questions": [
+    "¿Qué volumen o escala aproximada de datos procesará diariamente esta arquitectura?",
+    "¿Cuáles bases de datos relacionales o Data Warehouses (ej. Amazon Redshift, Snowflake, PostgreSQL) utilizan principalmente con SQL?",
+    "¿El conocimiento en AWS requiere certificaciones oficiales o es suficiente con experiencia práctica?",
+    "¿Tienen preferencia por algún marco de trabajo ágil específico (Scrum, Kanban, SAFe)?"
+  ]
+}

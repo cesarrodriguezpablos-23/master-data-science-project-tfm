@@ -1,4 +1,4 @@
-﻿"""Automated frontend tests for SmartRecruit AI."""
+"""Automated frontend tests for SmartRecruit AI."""
 
 import sys
 from pathlib import Path
@@ -28,6 +28,8 @@ PAGES = [
     "Machine Learning",
     "Interpretabilidad",
     "IA responsable",
+    "Asistente de seleccion",
+    "Talent Pool",
 ]
 
 

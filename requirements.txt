@@ -1,4 +1,4 @@
-﻿pandas
+pandas
 numpy
 scipy
 scikit-learn
@@ -14,3 +14,8 @@ jupyter
 ipykernel
 pytest
 mlflow
+
+pypdf
+reportlab
+google-genai
+python-dotenv
