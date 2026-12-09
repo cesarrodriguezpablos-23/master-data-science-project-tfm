@@ -20,7 +20,7 @@ concurrency:
 jobs:
   quality-gate:
     name: Python quality and independent tests
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 20
 
     env:
@@ -30,10 +30,10 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.12.10"
           cache: pip
@@ -75,7 +75,7 @@ jobs:
 
       - name: Upload quality reports
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: quality-gate-reports
           path: ci-artifacts/
@@ -84,13 +84,13 @@ jobs:
 
   docker-validation:
     name: Docker build and runtime validation
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     needs: quality-gate
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Build Docker image
         run: docker build -t smartrecruit-ai:ci .
@@ -154,7 +154,7 @@ jobs:
 
       - name: Upload Docker evidence
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: docker-validation-reports
           path: ci-artifacts/
