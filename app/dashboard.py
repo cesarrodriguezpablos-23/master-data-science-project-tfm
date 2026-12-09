@@ -12,7 +12,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from app.data_loader import load_all_reports, ASSETS_DIR
-from app.components import overview, data_analysis, machine_learning, interpretability, responsible_ai
+from app.components import overview, data_analysis, machine_learning, interpretability, responsible_ai, recruitment_assistant, talent_pool, recruitment_copilot
 
 
 st.set_page_config(
@@ -41,7 +41,7 @@ def main():
 
     with st.sidebar:
         st.title("SmartRecruit AI")
-        st.caption("RESEARCH ANALYTICS")
+        st.caption("RESEARCH & RECRUITMENT")
 
         st.divider()
 
@@ -53,6 +53,8 @@ def main():
                 "Machine Learning",
                 "Interpretabilidad",
                 "IA responsable",
+                "Asistente de seleccion",
+                "Talent Pool",
             ],
         )
 
@@ -80,6 +82,10 @@ def main():
         interpretability.render(reports)
     elif page == "IA responsable":
         responsible_ai.render(reports)
+    elif page == "Asistente de seleccion":
+        recruitment_copilot.render()
+    elif page == "Talent Pool":
+        talent_pool.render()
     else:
         st.title(page)
         st.info("Modulo en desarrollo.")

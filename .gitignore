@@ -28,3 +28,6 @@ mlflow.db
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Recruitment database
+data/recruitment/

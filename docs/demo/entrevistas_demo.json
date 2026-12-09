@@ -1,0 +1,341 @@
+[
+  {
+    "candidate_id": 31,
+    "document_id": 31,
+    "profile": "CV_Perfil_A",
+    "interview": {
+      "documentary_summary": "El candidato presenta evidencia acreditable en desarrollo de pipelines ETL con Python, consultas y optimización SQL, procesamiento de datos con Apache Spark, despliegue de servicios en AWS y uso de contenedores Docker. Sin embargo, en la documentación no se detallan los años exactos de experiencia acumulada como Data Engineer, ni consta el uso de Apache Airflow, Kubernetes, Terraform o metodologías Agile.",
+      "questions": [
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "question": "¿Has utilizado Apache Airflow para orquestar y programar flujos de trabajo de datos en tus proyectos anteriores?",
+          "reason": "Es un requisito obligatorio de la oferta y no aparece reflejado explícitamente en el historial documental.",
+          "document_reference": "Ausencia documental en las referencias analizadas.",
+          "recruiter_explanation": "Airflow es como un reloj o agenda automatizada que activa cada etapa del procesamiento de datos en el momento adecuado. Necesitamos confirmar si el candidato sabe usarlo.",
+          "technical_concepts": [
+            "Apache Airflow",
+            "Orquestación de procesos",
+            "DAGs"
+          ],
+          "follow_up": "¿Cómo gestionabas los fallos o reintentos automáticos dentro de tus pipelines orquestados?"
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "question": "¿Qué experiencia tienes desarrollando pipelines de Big Data especificamente utilizando la librería PySpark sobre Apache Spark?",
+          "reason": "El documento menciona Apache Spark en términos generales, pero la oferta requiere específicamente el uso del entorno PySpark (Python + Spark).",
+          "document_reference": "Página 1: 'Procesamiento de datos mediante Apache Spark.'",
+          "recruiter_explanation": "Apache Spark es el motor de procesamiento masivo, y PySpark es la forma de programarlo usando Python. Se busca validar que haya usado la combinación requerida.",
+          "technical_concepts": [
+            "PySpark",
+            "Apache Spark",
+            "Procesamiento distribuido"
+          ],
+          "follow_up": "¿Qué técnicas has aplicado en PySpark para optimizar el rendimiento de procesos que manejan grandes volúmenes de datos?"
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "question": "¿Qué servicios específicos del ecosistema AWS (como AWS S3, AWS Glue o EMR) has integrado en tus arquitecturas de datos?",
+          "reason": "En los documentos consta despliegue de servicios en AWS, pero es necesario profundizar en los servicios específicos orientados a ingeniería de datos.",
+          "document_reference": "Página 1: 'Despliegue de servicios en AWS.' / Competencias técnicas: 'AWS'.",
+          "recruiter_explanation": "AWS ofrece muchos servicios diferentes. Queremos saber si ha trabajado con los componentes específicos que usamos para guardar y transformar datos en la nube.",
+          "technical_concepts": [
+            "AWS S3",
+            "AWS Glue",
+            "Cloud Computing"
+          ],
+          "follow_up": "¿Cómo estructurabas el almacenamiento de datos en AWS S3 para facilitar las consultas eficientes?"
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "question": "¿Podrías detallar la cronología de tus roles profesionales dedicados exclusivamente a la ingeniería de datos?",
+          "reason": "El perfil menciona la titulación del puesto 'Data Engineer', pero no se especifican las fechas o la duración total acumulada.",
+          "document_reference": "Página 1: 'Perfil_A Data Engineer'.",
+          "recruiter_explanation": "Necesitamos validar que la trayectoria práctica en el rol cumpla con el umbral mínimo de 3 años que exige el puesto.",
+          "technical_concepts": [
+            "Experiencia profesional",
+            "Data Engineering"
+          ],
+          "follow_up": "¿Cuáles eran tus responsabilidades principales en el día a día de tu proyecto más extenso?"
+        },
+        {
+          "requirement": "Experiencia con Python y SQL",
+          "question": "¿Cómo combinabas Python y SQL para el desarrollo y optimización de pipelines ETL en tus experiencias previas?",
+          "reason": "Existe constancia documental de ambas competencias y se busca profundizar en la complejidad técnica de su aplicación conjunta.",
+          "document_reference": "Página 1: 'Desarrollo de pipelines ETL con Python. Consultas SQL y optimizacion de bases de datos.'",
+          "recruiter_explanation": "Python se usa para la lógica de programación y SQL para consultar la base de datos. Queremos ver cómo resuelve problemas prácticos con ambas herramientas.",
+          "technical_concepts": [
+            "Python",
+            "SQL",
+            "ETL",
+            "Optimización de consultas"
+          ],
+          "follow_up": "¿Qué estrategias utilizaste para optimizar consultas SQL que presentaban problemas de lentitud?"
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "question": "En la documentación se menciona el uso de Docker; ¿has trabajado también con Kubernetes para la gestión y orquestación de contenedores?",
+          "reason": "Docker está acreditado en el currículum, pero Kubernetes (parte del requisito deseable) no aparece mencionado.",
+          "document_reference": "Página 1: 'Contenedores Docker para procesos de datos.' Ausencia de mención a Kubernetes.",
+          "recruiter_explanation": "Docker empaqueta la aplicación en una 'caja', y Kubernetes gestiona miles de esas cajas a la vez. Verificamos si conoce la herramienta complementaria.",
+          "technical_concepts": [
+            "Docker",
+            "Kubernetes",
+            "Contenedores"
+          ],
+          "follow_up": "¿Cómo estructurabas los archivos Dockerfile para tus aplicaciones de procesamiento de datos?"
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "question": "¿Has tenido la oportunidad de desplegar infraestructura en la nube utilizando herramientas de Infraestructura como Código como Terraform?",
+          "reason": "Es un requisito deseable que no cuenta con evidencias dentro de la documentación facilitada.",
+          "document_reference": "Ausencia documental en las referencias analizadas.",
+          "recruiter_explanation": "Terraform permite crear servidores y bases de datos escribiendo código en lugar de hacer clics manuales. Indagamos si el candidato ha trabajado con esta metodología.",
+          "technical_concepts": [
+            "Terraform",
+            "Infraestructura como Código (IaC)"
+          ],
+          "follow_up": "¿Qué tipo de recursos en la nube has automatizado mediante scripts de configuración?"
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "question": "¿En qué marcos de trabajo ágiles (como Scrum o Kanban) has participado dentro de tus equipos de datos?",
+          "reason": "Requisito deseable para evaluar la adaptación a la dinámica de trabajo del equipo, no reflejado explícitamente en los documentos.",
+          "document_reference": "Ausencia documental en las referencias analizadas.",
+          "recruiter_explanation": "Las metodologías ágiles son formas de organizar el trabajo en equipo en ciclos cortos para entregar resultados de forma continua.",
+          "technical_concepts": [
+            "Agile",
+            "Scrum",
+            "Kanban"
+          ],
+          "follow_up": "¿Cómo estimaban las tareas complejas de ingeniería de datos en las reuniones de planificación?"
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": 32,
+    "document_id": 32,
+    "profile": "CV_Perfil_B",
+    "interview": {
+      "documentary_summary": "Las referencias documentales del candidato justifican únicamente competencias en el uso de Python y SQL orientados principalmente al análisis de datos comerciales, elaboración de informes (reporting) y creación de cuadros de mando (dashboards). No se localizan referencias documentales sobre el uso de PySpark, infraestructura en la nube AWS (S3, Glue), herramientas de orquestación como Apache Airflow, herramientas de automatización como Terraform, contenedores (Docker/Kubernetes), metodologías Agile o una trayectoria acreditada específicamente en funciones de Ingeniería de Datos por un período de 3 años.",
+      "questions": [
+        {
+          "requirement": "Experiencia con Python",
+          "question": "Hemos visto en tu perfil que has utilizado Python para el análisis de datos comerciales. ¿Podrías explicarnos cómo aplicas Python en la construcción de canalizaciones de datos (pipelines) automatizadas y qué librerías utilizas más allá del análisis exploratorio?",
+          "reason": "La documentación acredita uso de Python enfocado en análisis comercial, por lo que conviene validar si posee experiencia aplicando este lenguaje en ingeniería de software y procesamiento automatizado.",
+          "document_reference": "Mencionado en página 1: 'Análisis de datos comerciales mediante Python' y 'Competencias técnicas: Python'.",
+          "recruiter_explanation": "El candidato sabe usar Python para analizar datos, pero este puesto requiere usarlo para construir tuberías automáticas de procesamiento masivo. Queremos saber si tiene esa vertiente técnica.",
+          "technical_concepts": [
+            "Python",
+            "Data Pipelines",
+            "Automatización"
+          ],
+          "follow_up": "¿Qué buenas prácticas de desarrollo (testing, modularización, control de versiones) aplicas en tus scripts de Python?"
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "question": "En tus experiencias previas has elaborado consultas SQL para reporting. ¿Has tenido oportunidad de diseñar modelos de datos relacionales u optimizar consultas complejas para procesar grandes volúmenes de datos con un mejor rendimiento?",
+          "reason": "El perfil acreditado muestra uso de SQL orientado a informes; la vacante exige optimización avanzada y diseño de procesos de procesamiento masivo.",
+          "document_reference": "Mencionado en página 1: 'Creación de consultas SQL para reporting' y 'Competencias técnicas: SQL'.",
+          "recruiter_explanation": "Consultar datos para un reporte es diferente a optimizar bases de datos gigantes para que no se colapsen. Esta pregunta ayuda a entender la profundidad de sus conocimientos de SQL.",
+          "technical_concepts": [
+            "SQL",
+            "Optimización de consultas",
+            "Modelado de datos"
+          ],
+          "follow_up": "¿Qué técnicas o herramientas utilizas cuando una consulta SQL se ejecuta de forma lenta o ineficiente?"
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "question": "Dado que en la oferta PySpark es una herramienta fundamental para el procesamiento en paralelo de grandes volúmenes de datos, ¿nos podrías detallar proyectos en los que hayas trabajado con este framework?",
+          "reason": "No se encontraron evidencias documentales del manejo de PySpark, siendo un requisito obligatorio para el rol.",
+          "document_reference": "Ausencia documental en las referencias aportadas.",
+          "recruiter_explanation": "PySpark es esencial para manejar volúmenes masivos de datos que un ordenador normal no puede procesar. Necesitamos verificar si el candidato ha trabajado con él o solo conoce la teoría.",
+          "technical_concepts": [
+            "PySpark",
+            "Big Data",
+            "Procesamiento distribuido"
+          ],
+          "follow_up": "¿Cómo gestionas el rendimiento o los cuellos de botella al procesar grandes conjuntos de datos distribuida con PySpark?"
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "question": "La arquitectura del puesto se apoya en servicios como AWS S3 y AWS Glue. ¿Qué experiencia previa tienes configurando e integrando servicios de datos en la nube de Amazon Web Services?",
+          "reason": "Ausencia de referencias documentales respecto al uso de AWS y servicios cloud asociados a la ingeniería de datos.",
+          "document_reference": "Ausencia documental en las referencias aportadas.",
+          "recruiter_explanation": "El trabajo se realizará sobre la nube de Amazon (AWS). Es necesario confirmar si el candidato sabe almacenar e integrar información en este entorno sin servidor.",
+          "technical_concepts": [
+            "AWS",
+            "AWS S3",
+            "AWS Glue"
+          ],
+          "follow_up": "¿Has utilizado servicios serverless o herramientas de migración e integración de datos dentro del ecosistema de AWS?"
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "question": "Para coordinar y programar los flujos de trabajo utilizamos Apache Airflow. ¿Has diseñado y mantenido flujos (DAGs) con Airflow en producción?",
+          "reason": "El puesto exige orquestar tareas con Apache Airflow, pero no consta en la documentación examinada.",
+          "document_reference": "Ausencia documental en las referencias aportadas.",
+          "recruiter_explanation": "Airflow es el 'director de orquesta' que indica cuándo debe ejecutarse cada tarea de datos. Buscamos saber si sabe configurar estas rutinas de trabajo.",
+          "technical_concepts": [
+            "Apache Airflow",
+            "DAGs",
+            "Orquestación de procesos"
+          ],
+          "follow_up": "¿Cómo gestionas las alertas y la recuperación de tareas ante un fallo en un flujo de trabajo de Airflow?"
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "question": "La oferta contempla al menos 3 años de experiencia directa en Ingeniería de Datos. ¿Podrías resumir tu trayectoria profesional explicando cómo evolucionaste hacia tareas puramente de ingeniería y arquitectura de datos?",
+          "reason": "Las referencias existentes apuntan a roles orientados a análisis y reporting, por lo que se requiere precisar el tiempo y funciones específicas en ingeniería de datos.",
+          "document_reference": "Ausencia documental de experiencia explícita como Data Engineer en los extractos analizados.",
+          "recruiter_explanation": "Queremos confirmar que el candidato ha trabajado construyendo la infraestructura subyacente de datos y no solo consumiendo datos para reportes visuales durante ese tiempo.",
+          "technical_concepts": [
+            "Ingeniería de datos",
+            "Arquitectura de datos",
+            "Evolución profesional"
+          ],
+          "follow_up": "¿Cuál consideras que ha sido el reto técnico más complejo al que te has enfrentado como Data Engineer?"
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "question": "Como requisito deseable valoramos el uso de Terraform para la gestión de infraestructura como código. ¿Has tenido la oportunidad de desplegar recursos en la nube mediante esta herramienta?",
+          "reason": "No existen menciones de Infraestructura como Código (IaC) o Terraform en la documentación provista.",
+          "document_reference": "Ausencia documental en las referencias aportadas.",
+          "recruiter_explanation": "Terraform permite crear servidores y bases de datos escribiendo comandos en un archivo. Queremos comprobar si el candidato ha automatizado la creación de entornos en la nube.",
+          "technical_concepts": [
+            "Terraform",
+            "Infraestructura como Código (IaC)"
+          ],
+          "follow_up": "¿Qué ventajas encuentras en gestionar la nube mediante código en lugar de utilizar la consola gráfica?"
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "question": "Dentro de las competencias deseables figura el empaquetado de aplicaciones en contenedores. ¿Tienes experiencia empaquetando pipelines con Docker o gestionando despliegues en Kubernetes?",
+          "reason": "Requisito deseable sin soporte documental en el expediente evaluado.",
+          "document_reference": "Ausencia documental en las referencias aportadas.",
+          "recruiter_explanation": "Docker sirve para empaquetar un programa con todo lo necesario para que funcione en cualquier sitio. Kubernetes administra varios de esos paquetes. Queremos ver su grado de uso en sus proyectos.",
+          "technical_concepts": [
+            "Docker",
+            "Kubernetes",
+            "Contenedores"
+          ],
+          "follow_up": "¿Has creado Dockerfiles para unificar entornos de ejecución de scripts de datos?"
+        }
+      ]
+    }
+  },
+  {
+    "candidate_id": 33,
+    "document_id": 33,
+    "profile": "CV_Perfil_C",
+    "interview": {
+      "documentary_summary": "La documentación presentada por el candidato acredita competencias técnicas y experiencia práctica en administración de infraestructura en la nube de AWS, despliegue de aplicaciones con Docker, orquestación mediante Kubernetes y automatización de infraestructura con Terraform. No se identifican referencias documentales relativas al manejo de Python, SQL, PySpark, Apache Airflow, metodologías Agile ni sobre el cumplimiento del periodo mínimo de 3 años de experiencia en ingeniería de datos.",
+      "questions": [
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "question": "¿Podrías detallar tu trayectoria profesional en roles de ingeniería de datos y especificar los años de experiencia que acumulas en estas funciones?",
+          "reason": "La oferta exige al menos 3 años de experiencia específica como Data Engineer y la documentación actual no aporta un desglose cronológico de las funciones desempeñadas.",
+          "document_reference": "Ausencia de referencias sobre la duración total y cargos en ingeniería de datos.",
+          "recruiter_explanation": "Necesitamos confirmar que el candidato ha trabajado al menos 3 años construyendo y manteniendo estructuras de datos, y no solo en administración de sistemas o infraestructura.",
+          "technical_concepts": [
+            "Ingeniería de datos",
+            "Experiencia profesional"
+          ],
+          "follow_up": "¿Qué proporción de tu tiempo en los últimos años has dedicado a la ingeniería de datos frente a la administración de infraestructura?"
+        },
+        {
+          "requirement": "Experiencia con Python",
+          "question": "¿En qué tipo de proyectos o tareas de ingeniería de datos has utilizado el lenguaje Python y qué librerías has empleado habitualmente?",
+          "reason": "Python es un requisito obligatorio indispensable para el desarrollo de scripts e integración de datos que no aparece mencionado en los extractos adjuntos.",
+          "document_reference": "Pendiente de verificar (sin mención en los documentos del candidato).",
+          "recruiter_explanation": "Python es el lenguaje de programación principal para escribir las instrucciones de procesamiento de datos. Debemos comprobar si lo domina.",
+          "technical_concepts": [
+            "Python",
+            "Scripting de datos"
+          ],
+          "follow_up": "¿Has desarrollado código en Python destinado a ejecutarse en entornos de Big Data?"
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "question": "¿Cómo has utilizado SQL en tus puestos anteriores para la extracción, limpieza o transformación de datos relacionales?",
+          "reason": "SQL es un requisito obligatorio para manipular datos almacenados en bases de datos relacionales.",
+          "document_reference": "Pendiente de verificar (sin referencias documentales).",
+          "recruiter_explanation": "SQL es el lenguaje estándar para consultar y organizar información en bases de datos. Queremos saber si sabe hacer consultas complejas y optimizarlas.",
+          "technical_concepts": [
+            "SQL",
+            "Bases de datos relacionales",
+            "Optimización de consultas"
+          ],
+          "follow_up": "¿Te has enfrentado a problemas de rendimiento en consultas SQL masivas y cómo los solucionaste?"
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "question": "¿Qué experiencia tienes diseñando e implementando tuberías de datos (pipelines) con PySpark para grandes volúmenes de datos?",
+          "reason": "PySpark es la tecnología clave solicitada para el procesamiento distribuido de Big Data y no consta en la documentación.",
+          "document_reference": "Sin referencias en la documentación analizada.",
+          "recruiter_explanation": "PySpark se usa cuando los datos son tan grandes que una sola computadora no puede procesarlos y se necesita repartir el trabajo entre varios servidores.",
+          "technical_concepts": [
+            "PySpark",
+            "Apache Spark",
+            "Big Data",
+            "Pipeline ETL"
+          ],
+          "follow_up": "¿Qué volumen de datos manejaban los procesos procesados con PySpark en tus proyectos previos?"
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "question": "Dado que cuentas con experiencia en administración de infraestructura en AWS, ¿has trabajado con servicios orientados a datos como AWS S3 y AWS Glue?",
+          "reason": "El candidato acredita experiencia en infraestructura AWS, pero es necesario verificar su uso en servicios específicos de ingeniería de datos como S3 y Glue requeridos en el puesto.",
+          "document_reference": "Página 1: 'Administracion de infraestructura en AWS' y 'Competencias tecnicas AWS'.",
+          "recruiter_explanation": "AWS es la nube de Amazon. El candidato ya la conoce, pero queremos saber si la usó para almacenar y transformar datos (S3 y Glue) o solo para servidores web.",
+          "technical_concepts": [
+            "AWS",
+            "AWS S3",
+            "AWS Glue",
+            "Almacenamiento en la nube"
+          ],
+          "follow_up": "¿Has construido procesos serverless (sin servidor dedicado) usando AWS Glue?"
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "question": "¿Has utilizado Apache Airflow para orquestar y programar flujos de trabajo de datos? ¿Podrías dar un ejemplo de un flujo que hayas configurado?",
+          "reason": "Airflow es un requisito obligatorio para la orquestación y monitoreo de los procesos de transformación de datos.",
+          "document_reference": "Pendiente de verificar en el expediente.",
+          "recruiter_explanation": "Airflow funciona como un organizador automático que asegura que cada tarea de datos se ejecute en el momento exacto y en el orden correcto.",
+          "technical_concepts": [
+            "Apache Airflow",
+            "Orquestación de flujos",
+            "DAGs"
+          ],
+          "follow_up": "¿Cómo gestionabas los errores o reintentos automáticos cuando fallaba una tarea en Airflow?"
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "question": "En tu CV mencionas el despliegue con Docker y la orquestación con Kubernetes. ¿Cómo aplicabas estas tecnologías en el ciclo de vida de los servicios de datos?",
+          "reason": "Confirmar el nivel de profundidad técnica en dos requisitos deseables que figuran explícitamente en el expediente del candidato.",
+          "document_reference": "Página 1: 'Despliegue de aplicaciones con Docker' y 'Orquestacion de servicios con Kubernetes'.",
+          "recruiter_explanation": "Docker empaqueta el software para que funcione igual en cualquier sitio y Kubernetes gestiona esos paquetes a gran escala. El candidato indica tener ambas competencias.",
+          "technical_concepts": [
+            "Docker",
+            "Kubernetes",
+            "Contenedores"
+          ],
+          "follow_up": "¿Escribías tú mismo los archivos de configuración para Kubernetes (manifests) o utilizabas alguna plantilla como Helm?"
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "question": "Has realizado automatización de infraestructura con Terraform; ¿qué recursos o entornos creaste en la nube mediante esta herramienta?",
+          "reason": "Validar el alcance de la competencia demostrada en Terraform para la creación de infraestructura como código (IaC).",
+          "document_reference": "Página 1: 'Automatización de infraestructura con Terraform'.",
+          "recruiter_explanation": "Terraform permite definir y crear servidores o almacenamiento escribiendo código en vez de configurarlo manualmente con clics en la web.",
+          "technical_concepts": [
+            "Terraform",
+            "IaC (Infraestructura como código)"
+          ],
+          "follow_up": "¿Integrabas Terraform dentro de procesos de integración continua (CI/CD)?"
+        }
+      ]
+    }
+  }
+]

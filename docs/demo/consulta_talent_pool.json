@@ -1,0 +1,2585 @@
+{
+  "vacancy": "Senior Data Engineer - AWS & Big Data",
+  "documents_consulted": 33,
+  "profiles_consulted": 33,
+  "results": [
+    {
+      "candidate_id": 1,
+      "document_id": 1,
+      "display_name": "Demo 001 - Data Engineer",
+      "professional_area": "Tecnologia",
+      "filename": "CV_Demo_001.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Python",
+              "page": 1,
+              "excerpt": "Competencias profesionales - Python - SQL"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "SQL",
+              "page": 1,
+              "excerpt": "- Python - SQL - PySpark"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "PySpark",
+              "page": 1,
+              "excerpt": "- SQL - PySpark - AWS"
+            }
+          ]
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "AWS",
+              "page": 1,
+              "excerpt": "- PySpark - AWS - ETL"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Data Engineer",
+              "page": 1,
+              "excerpt": "DOCUMENTO FICTICIO - DEMOSTRACION ACADEMICA Data Engineer Area profesional: Tecnologia"
+            }
+          ]
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 2,
+      "document_id": 2,
+      "display_name": "Demo 002 - Java Developer",
+      "professional_area": "Tecnologia",
+      "filename": "CV_Demo_002.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 3,
+      "document_id": 3,
+      "display_name": "Demo 003 - DevOps Engineer",
+      "professional_area": "Tecnologia",
+      "filename": "CV_Demo_003.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Docker",
+              "page": 1,
+              "excerpt": "Competencias profesionales - Docker - Kubernetes"
+            },
+            {
+              "term": "Kubernetes",
+              "page": 1,
+              "excerpt": "- Docker - Kubernetes - Jenkins"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 4,
+      "document_id": 4,
+      "display_name": "Demo 004 - Contable",
+      "professional_area": "Finanzas",
+      "filename": "CV_Demo_004.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 5,
+      "document_id": 5,
+      "display_name": "Demo 005 - Controller",
+      "professional_area": "Finanzas",
+      "filename": "CV_Demo_005.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 6,
+      "document_id": 6,
+      "display_name": "Demo 006 - Analista financiero",
+      "professional_area": "Finanzas",
+      "filename": "CV_Demo_006.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 7,
+      "document_id": 7,
+      "display_name": "Demo 007 - Responsable de almacen",
+      "professional_area": "Logistica",
+      "filename": "CV_Demo_007.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 8,
+      "document_id": 8,
+      "display_name": "Demo 008 - Planificador logistico",
+      "professional_area": "Logistica",
+      "filename": "CV_Demo_008.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 9,
+      "document_id": 9,
+      "display_name": "Demo 009 - Tecnico de compras",
+      "professional_area": "Logistica",
+      "filename": "CV_Demo_009.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 10,
+      "document_id": 10,
+      "display_name": "Demo 010 - Recruiter",
+      "professional_area": "Recursos Humanos",
+      "filename": "CV_Demo_010.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 11,
+      "document_id": 11,
+      "display_name": "Demo 011 - HR Business Partner",
+      "professional_area": "Recursos Humanos",
+      "filename": "CV_Demo_011.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 12,
+      "document_id": 12,
+      "display_name": "Demo 012 - Tecnico de nominas",
+      "professional_area": "Recursos Humanos",
+      "filename": "CV_Demo_012.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 13,
+      "document_id": 13,
+      "display_name": "Demo 013 - Especialista SEO",
+      "professional_area": "Marketing",
+      "filename": "CV_Demo_013.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 14,
+      "document_id": 14,
+      "display_name": "Demo 014 - Community Manager",
+      "professional_area": "Marketing",
+      "filename": "CV_Demo_014.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 15,
+      "document_id": 15,
+      "display_name": "Demo 015 - Marketing Manager",
+      "professional_area": "Marketing",
+      "filename": "CV_Demo_015.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 16,
+      "document_id": 16,
+      "display_name": "Demo 016 - Account Manager",
+      "professional_area": "Comercial",
+      "filename": "CV_Demo_016.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 17,
+      "document_id": 17,
+      "display_name": "Demo 017 - Sales Development",
+      "professional_area": "Comercial",
+      "filename": "CV_Demo_017.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 18,
+      "document_id": 18,
+      "display_name": "Demo 018 - Director comercial",
+      "professional_area": "Comercial",
+      "filename": "CV_Demo_018.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 19,
+      "document_id": 19,
+      "display_name": "Demo 019 - Ingeniero industrial",
+      "professional_area": "Ingenieria",
+      "filename": "CV_Demo_019.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 20,
+      "document_id": 20,
+      "display_name": "Demo 020 - Ingeniero mecanico",
+      "professional_area": "Ingenieria",
+      "filename": "CV_Demo_020.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 21,
+      "document_id": 21,
+      "display_name": "Demo 021 - Ingeniero de calidad",
+      "professional_area": "Ingenieria",
+      "filename": "CV_Demo_021.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 22,
+      "document_id": 22,
+      "display_name": "Demo 022 - Administrativo",
+      "professional_area": "Administracion",
+      "filename": "CV_Demo_022.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 23,
+      "document_id": 23,
+      "display_name": "Demo 023 - Auxiliar administrativo",
+      "professional_area": "Administracion",
+      "filename": "CV_Demo_023.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 24,
+      "document_id": 24,
+      "display_name": "Demo 024 - Office Manager",
+      "professional_area": "Administracion",
+      "filename": "CV_Demo_024.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 25,
+      "document_id": 25,
+      "display_name": "Demo 025 - Customer Success",
+      "professional_area": "Atencion al cliente",
+      "filename": "CV_Demo_025.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 26,
+      "document_id": 26,
+      "display_name": "Demo 026 - Agente de soporte",
+      "professional_area": "Atencion al cliente",
+      "filename": "CV_Demo_026.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 27,
+      "document_id": 27,
+      "display_name": "Demo 027 - Responsable de soporte",
+      "professional_area": "Atencion al cliente",
+      "filename": "CV_Demo_027.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 28,
+      "document_id": 28,
+      "display_name": "Demo 028 - Operations Manager",
+      "professional_area": "Operaciones",
+      "filename": "CV_Demo_028.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 29,
+      "document_id": 29,
+      "display_name": "Demo 029 - Project Manager",
+      "professional_area": "Operaciones",
+      "filename": "CV_Demo_029.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Scrum",
+              "page": 1,
+              "excerpt": "Competencias profesionales - Scrum - Jira"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "candidate_id": 30,
+      "document_id": 30,
+      "display_name": "Demo 030 - Business Analyst",
+      "professional_area": "Operaciones",
+      "filename": "CV_Demo_030.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "SQL",
+              "page": 1,
+              "excerpt": "Competencias profesionales - SQL - Power BI"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 31,
+      "document_id": 31,
+      "display_name": "CV_Perfil_A",
+      "professional_area": "Data",
+      "filename": "CV_Perfil_A.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Python",
+              "page": 1,
+              "excerpt": "Experiencia profesional - Desarrollo de pipelines ETL con Python. - Consultas SQL y optimizacion de bases de datos."
+            },
+            {
+              "term": "Python",
+              "page": 1,
+              "excerpt": "Competencias tecnicas Python, SQL, AWS, Docker, Spark, Git"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "SQL",
+              "page": 1,
+              "excerpt": "- Desarrollo de pipelines ETL con Python. - Consultas SQL y optimizacion de bases de datos. - Procesamiento de datos mediante Apache Spark."
+            },
+            {
+              "term": "SQL",
+              "page": 1,
+              "excerpt": "Competencias tecnicas Python, SQL, AWS, Docker, Spark, Git"
+            },
+            {
+              "term": "Consultas SQL",
+              "page": 1,
+              "excerpt": "- Desarrollo de pipelines ETL con Python. - Consultas SQL y optimizacion de bases de datos. - Procesamiento de datos mediante Apache Spark."
+            },
+            {
+              "term": "Bases de datos",
+              "page": 1,
+              "excerpt": "- Desarrollo de pipelines ETL con Python. - Consultas SQL y optimizacion de bases de datos. - Procesamiento de datos mediante Apache Spark."
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Apache Spark",
+              "page": 1,
+              "excerpt": "- Consultas SQL y optimizacion de bases de datos. - Procesamiento de datos mediante Apache Spark. - Despliegue de servicios en AWS."
+            }
+          ]
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "AWS",
+              "page": 1,
+              "excerpt": "- Procesamiento de datos mediante Apache Spark. - Despliegue de servicios en AWS. - Contenedores Docker para procesos de datos."
+            },
+            {
+              "term": "AWS",
+              "page": 1,
+              "excerpt": "Competencias tecnicas Python, SQL, AWS, Docker, Spark, Git"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Data Engineer",
+              "page": 1,
+              "excerpt": "Perfil_A Data Engineer DOCUMENTO FICTICIO - DEMOSTRACION ACADEMICA"
+            }
+          ]
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Docker",
+              "page": 1,
+              "excerpt": "- Despliegue de servicios en AWS. - Contenedores Docker para procesos de datos. Formacion academica"
+            },
+            {
+              "term": "Docker",
+              "page": 1,
+              "excerpt": "Competencias tecnicas Python, SQL, AWS, Docker, Spark, Git"
+            },
+            {
+              "term": "Contenedores",
+              "page": 1,
+              "excerpt": "- Despliegue de servicios en AWS. - Contenedores Docker para procesos de datos. Formacion academica"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 32,
+      "document_id": 32,
+      "display_name": "CV_Perfil_B",
+      "professional_area": "Data",
+      "filename": "CV_Perfil_B.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Python",
+              "page": 1,
+              "excerpt": "Experiencia profesional - Analisis de datos comerciales mediante Python. - Creacion de consultas SQL para reporting."
+            },
+            {
+              "term": "Python",
+              "page": 1,
+              "excerpt": "Competencias tecnicas Python, SQL, Power BI, Excel, Tableau"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "SQL",
+              "page": 1,
+              "excerpt": "- Analisis de datos comerciales mediante Python. - Creacion de consultas SQL para reporting. - Desarrollo de dashboards con Power BI."
+            },
+            {
+              "term": "SQL",
+              "page": 1,
+              "excerpt": "Competencias tecnicas Python, SQL, Power BI, Excel, Tableau"
+            },
+            {
+              "term": "Consultas SQL",
+              "page": 1,
+              "excerpt": "- Analisis de datos comerciales mediante Python. - Creacion de consultas SQL para reporting. - Desarrollo de dashboards con Power BI."
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    },
+    {
+      "candidate_id": 33,
+      "document_id": 33,
+      "display_name": "CV_Perfil_C",
+      "professional_area": "Data",
+      "filename": "CV_Perfil_C.pdf",
+      "requirements": [
+        {
+          "requirement": "Experiencia con Python",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con SQL",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia con PySpark",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Python, SQL y PySpark.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de AWS",
+          "priority": "obligatorio",
+          "source_quote": "Conocimientos de AWS.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "AWS",
+              "page": 1,
+              "excerpt": "Experiencia profesional - Administracion de infraestructura en AWS. - Despliegue de aplicaciones con Docker."
+            },
+            {
+              "term": "AWS",
+              "page": 1,
+              "excerpt": "Competencias tecnicas AWS, Docker, Kubernetes, Terraform, Linux"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con Apache Airflow",
+          "priority": "obligatorio",
+          "source_quote": "Experiencia con Apache Airflow.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Experiencia profesional en ingeniería de datos (mínimo 3 años)",
+          "priority": "obligatorio",
+          "source_quote": "Al menos 3 anos de experiencia en ingenieria de datos.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        },
+        {
+          "requirement": "Conocimientos de Docker y Kubernetes",
+          "priority": "deseable",
+          "source_quote": "Docker y Kubernetes.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Docker",
+              "page": 1,
+              "excerpt": "- Administracion de infraestructura en AWS. - Despliegue de aplicaciones con Docker. - Orquestacion de servicios con Kubernetes."
+            },
+            {
+              "term": "Docker",
+              "page": 1,
+              "excerpt": "Competencias tecnicas AWS, Docker, Kubernetes, Terraform, Linux"
+            },
+            {
+              "term": "Kubernetes",
+              "page": 1,
+              "excerpt": "- Despliegue de aplicaciones con Docker. - Orquestacion de servicios con Kubernetes. - Automatizacion de infraestructura con Terraform."
+            },
+            {
+              "term": "Kubernetes",
+              "page": 1,
+              "excerpt": "Competencias tecnicas AWS, Docker, Kubernetes, Terraform, Linux"
+            }
+          ]
+        },
+        {
+          "requirement": "Experiencia con Terraform",
+          "priority": "deseable",
+          "source_quote": "Terraform.",
+          "status": "referencias_localizadas",
+          "references": [
+            {
+              "term": "Terraform",
+              "page": 1,
+              "excerpt": "- Orquestacion de servicios con Kubernetes. - Automatizacion de infraestructura con Terraform. Formacion academica"
+            },
+            {
+              "term": "Terraform",
+              "page": 1,
+              "excerpt": "Competencias tecnicas AWS, Docker, Kubernetes, Terraform, Linux"
+            }
+          ]
+        },
+        {
+          "requirement": "Conocimiento de Metodologías Agile",
+          "priority": "deseable",
+          "source_quote": "Metodologias Agile.",
+          "status": "pendiente_de_verificar",
+          "references": []
+        }
+      ]
+    }
+  ],
+  "method": "documentary_evidence",
+  "limitations": [
+    "Una mencion textual no acredita una competencia.",
+    "La ausencia de menciones no demuestra falta de experiencia.",
+    "Los sinonimos requieren revision humana.",
+    "No se realizan puntuaciones de idoneidad.",
+    "La valoracion corresponde al reclutador."
+  ]
+}
