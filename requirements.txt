@@ -19,3 +19,4 @@ pypdf
 reportlab
 google-genai
 python-dotenv
+httpx

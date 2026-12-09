@@ -1,9 +1,14 @@
-﻿import json
+import json
 import os
 
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
+
+from src.recruitment.llm_client import (
+    build_http_options,
+    generate_content,
+)
 
 from src.recruitment.job_description import (
     JobDescription,
@@ -34,11 +39,14 @@ def extract_gemini(
     if not key:
         raise ValueError("No hay una API key configurada.")
 
-    client = genai.Client(api_key=key)
+    client = genai.Client(
+        api_key=key,
+        http_options=build_http_options(),
+    )
 
     model = os.getenv(
         "GEMINI_MODEL",
-        "gemini-2.5-flash",
+        "gemini-3.5-flash",
     )
 
     instructions = """
@@ -72,7 +80,9 @@ def extract_gemini(
     Devuelve un maximo de 20 requisitos.
     """
 
-    response = client.models.generate_content(
+    response = generate_content(
+        client,
+        operation="extract_job_description",
         model=model,
         contents=description,
         config=types.GenerateContentConfig(

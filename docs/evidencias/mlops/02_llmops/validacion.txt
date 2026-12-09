@@ -1,0 +1,82 @@
+SMARTRECRUIT AI V2 - VALIDACION LLMOPS
+Fecha: 2026-12-09 23:47:29
+Rama: feature/mlops
+
+=== PRUEBAS ESPECIFICAS LLMOPS ===
+============================= test session starts =============================
+
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\HP\Desktop\SmartRecruit-AI-V2\.venv\Scripts\python.exe
+
+cachedir: .pytest_cache
+
+rootdir: C:\Users\HP\Desktop\SmartRecruit-AI-V2
+
+plugins: anyio-4.16.0, platformdirs-4.14.9
+
+collecting ... collected 25 items
+
+
+
+tests/test_llm_client.py::test_primary_success PASSED                    [  4%]
+
+tests/test_llm_client.py::test_retry_recovers_from_503 PASSED            [  8%]
+
+tests/test_llm_client.py::test_fallback_after_503 PASSED                 [ 12%]
+
+tests/test_llm_client.py::test_fallback_after_404 PASSED                 [ 16%]
+
+tests/test_llm_client.py::test_permanent_error_is_not_retried[400] PASSED [ 20%]
+
+tests/test_llm_client.py::test_permanent_error_is_not_retried[401] PASSED [ 24%]
+
+tests/test_llm_client.py::test_permanent_error_is_not_retried[403] PASSED [ 28%]
+
+tests/test_llm_client.py::test_both_models_unavailable PASSED            [ 32%]
+
+tests/test_llm_client.py::test_duplicate_models_are_not_repeated PASSED  [ 36%]
+
+tests/test_llm_client.py::test_exponential_backoff PASSED                [ 40%]
+
+tests/test_llm_client.py::test_structured_logging_preserves_privacy PASSED [ 44%]
+
+tests/test_llm_client.py::test_invalid_configuration[options0] PASSED    [ 48%]
+
+tests/test_llm_client.py::test_invalid_configuration[options1] PASSED    [ 52%]
+
+tests/test_llm_client.py::test_sdk_http_configuration PASSED             [ 56%]
+
+tests/test_llm_client.py::test_request_budget_limit PASSED               [ 60%]
+
+tests/test_llm_client.py::test_request_budget_shared_between_calls PASSED [ 64%]
+
+tests/test_llm_client.py::test_invalid_request_budget PASSED             [ 68%]
+
+tests/test_llm_client.py::test_transport_error_recovery[timeout] PASSED  [ 72%]
+
+tests/test_llm_client.py::test_transport_error_recovery[connection] PASSED [ 76%]
+
+tests/test_llm_client.py::test_transport_error_fallback PASSED           [ 80%]
+
+tests/test_llm_client.py::test_budget_limits_provider_failures PASSED    [ 84%]
+
+tests/test_llm_client.py::test_logging_does_not_propagate PASSED         [ 88%]
+
+tests/test_llm_client.py::test_transport_logging_preserves_privacy PASSED [ 92%]
+
+tests/test_llm_client.py::test_job_analyzer_global_request_budget PASSED [ 96%]
+
+tests/test_llm_client.py::test_job_analyzer_validation_attempts_are_bounded PASSED [100%]
+
+
+
+============================= 25 passed in 0.74s ==============================
+
+
+=== SUITE COMPLETA ===
+........................................................................ [ 48%]
+
+........................................................................ [ 96%]
+
+.....                                                                    [100%]
+
+149 passed in 12.04s

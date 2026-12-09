@@ -1,0 +1,30 @@
+SMARTRECRUIT AI V2 - VALIDACION DOCKER
+Fecha: 2026-12-09 23:47:10
+Rama: feature/mlops
+
+=== VERSIONES ===
+Docker version 29.9.3, build 5457199
+Docker Compose version v5.7.1
+
+=== ESTADO DEL CONTENEDOR ===
+NAME              IMAGE                   COMMAND                  SERVICE        CREATED         STATUS                   PORTS
+smartrecruit-ai   smartrecruit-ai:mlops   "python -m streamlitÔÇª"   smartrecruit   2 minutes ago   Up 2 minutes (healthy)   127.0.0.1:8510->8510/tcp
+healthy
+
+=== ENTORNO Y SEGURIDAD ===
+Python 3.12.10
+uid=10001(smartrecruit) gid=10001(smartrecruit) groups=10001(smartrecruit)
+No broken requirements found.
+
+=== PRUEBAS AUTOMATIZADAS ===
+........................................................................ [ 48%]
+
+........................................................................ [ 96%]
+
+.....                                                                    [100%]
+
+149 passed in 9.91s
+
+
+=== HEALTHCHECK HTTP ===
+ok

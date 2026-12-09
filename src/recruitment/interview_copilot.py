@@ -6,6 +6,11 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
+from src.recruitment.llm_client import (
+    build_http_options,
+    generate_content,
+)
+
 
 SYSTEM_PROMPT = """
 Eres SmartRecruit AI, un asistente de preparacion
@@ -172,7 +177,10 @@ def generate_interview(
     if not key:
         raise ValueError("No hay API key configurada.")
 
-    client = genai.Client(api_key=key)
+    client = genai.Client(
+        api_key=key,
+        http_options=build_http_options(),
+    )
 
     model = os.getenv(
         "GEMINI_MODEL",
@@ -187,7 +195,9 @@ def generate_interview(
         "documentary_evidence": profile["requirements"],
     }
 
-    response = client.models.generate_content(
+    response = generate_content(
+        client,
+        operation="generate_interview",
         model=model,
         contents=json.dumps(
             payload,

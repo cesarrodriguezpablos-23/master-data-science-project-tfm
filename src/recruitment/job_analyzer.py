@@ -8,6 +8,12 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
+from src.recruitment.llm_client import (
+    RequestBudget,
+    build_http_options,
+    generate_content,
+)
+
 
 SYSTEM_PROMPT = """
 Eres SmartRecruit AI, un asistente especializado
@@ -155,18 +161,26 @@ def analyze_job(description, api_key=None):
     if not key:
         raise ValueError("No hay una API key configurada.")
 
-    client = genai.Client(api_key=key)
+    client = genai.Client(
+        api_key=key,
+        http_options=build_http_options(),
+    )
 
     model = os.getenv(
         "GEMINI_MODEL",
-        "gemini-2.5-flash",
+        "gemini-3.5-flash",
     )
+
+    budget = RequestBudget(limit=6)
 
     feedback = ""
 
     for attempt in range(3):
 
-        response = client.models.generate_content(
+        response = generate_content(
+            client,
+            operation="analyze_job",
+            budget=budget,
             model=model,
             contents=description,
             config=types.GenerateContentConfig(
