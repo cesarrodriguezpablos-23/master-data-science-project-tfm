@@ -89,6 +89,7 @@ jobs:
             -q \
             --cov=src \
             --cov=app \
+            --cov-fail-under=51 \
             --cov-report=term-missing \
             --cov-report=xml:ci-artifacts/coverage.xml \
             --junitxml=ci-artifacts/pytest-results.xml
