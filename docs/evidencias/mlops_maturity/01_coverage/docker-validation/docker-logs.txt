@@ -1,0 +1,7 @@
+2026-12-10 14:27:40.466 Uvicorn server started on 0.0.0.0:8510
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8510
+  Network URL: http://172.17.0.2:8510
+  External URL: http://18.214.123.177:8510

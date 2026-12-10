@@ -1,0 +1,2 @@
+CONTAINER ID   IMAGE                COMMAND                  CREATED          STATUS                    PORTS                      NAMES
+6658970d1d25   smartrecruit-ai:ci   "python -m streamlit…"   32 seconds ago   Up 32 seconds (healthy)   127.0.0.1:8510->8510/tcp   smartrecruit-ci
