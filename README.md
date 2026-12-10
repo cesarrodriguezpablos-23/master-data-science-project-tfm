@@ -1,6 +1,6 @@
 # SmartRecruit AI V2
 
-### Data Engineering | Machine Learning | Generative AI | MLOps
+### Data Engineering | Data Analytics | Machine Learning | UX/UI | Generative AI | MLOps & LLMOps
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B)
@@ -14,7 +14,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Validated-2496ED)
 ![MLOps](https://img.shields.io/badge/MLOps-Implemented-7C3AED)
 ![LLMOps](https://img.shields.io/badge/LLMOps-Resilient-0D9488)
-![CI](https://github.com/cesarrodriguezpablos-23/master-data-science-project-tfm/actions/workflows/quality-gate.yml/badge.svg?branch=feature%2Fmlops)
+![CI](https://github.com/cesarrodriguezpablos-23/master-data-science-project-tfm/actions/workflows/quality-gate.yml/badge.svg?branch=main)
 
 **Autor:** Cesar Rodriguez Pablos
 
@@ -141,7 +141,7 @@ mediante cuatro entregas academicas.
 | 01 | Ideas y propuesta de producto | [Consultar entrega](docs/entregas/01_ideas_producto.md) |
 | 02 | Datos y preparacion | [Consultar entrega](docs/entregas/02_datos_y_preparacion.md) |
 | 03 | Machine Learning | [Consultar entrega](docs/entregas/03_machine_learning.md) |
-| 04 | Frontal y experiencia de usuario | [Consultar entrega](docs/entregas/04_frontal_ux.md) |
+| 04 | Frontal y experiencia de usuario | [Consultar entrega](docs/entregas/04_diseno_frontal_ux.md) |
 
 ### Documentacion complementaria
 

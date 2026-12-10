@@ -963,7 +963,7 @@ independiente de seguridad, equidad o calidad generativa.
 - [Entrega 01 - Ideas de producto](01_ideas_producto.md)
 - [Entrega 02 - Datos y preparacion](02_datos_y_preparacion.md)
 - [Entrega 03 - Machine Learning](03_machine_learning.md)
-- [Entrega 04 - Frontal y UX](04_frontal_ux.md)
+- [Entrega 04 - Frontal y UX](04_diseno_frontal_ux.md)
 - [Documentos de demostracion](../demo/)
 - [Repositorio principal](../../README.md)
 
