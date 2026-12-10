@@ -1,0 +1,128 @@
+{
+  "project": "SmartRecruit AI V2",
+  "package_version": "2.1.0",
+  "block": "03_governance",
+  "generated_at_utc": "2026-12-10T21:52:06.658120+00:00",
+  "branch": "feature/mlops-maturity",
+  "base_commit": "9c5ffe9c361cd637bcf9377346a12718a76b3950",
+  "python_version": "3.12.10",
+  "status": "local_validation_passed",
+  "licensing": {
+    "software_license": "MIT",
+    "standard_license_text": true,
+    "dataset_license": "CC BY-NC 4.0",
+    "third_party_resources_excluded": true,
+    "scientific_artifacts_excluded": true,
+    "legal_certification": false,
+    "copyright_ownership_independently_verified": false
+  },
+  "dataset_provenance": {
+    "title": "JTH - Job Tracking History",
+    "registered_creator": "Julien Romero",
+    "used_record": 21390581,
+    "earlier_record": 20020466,
+    "concept_record": 20020465,
+    "used_record_doi": "10.5281/zenodo.21390581",
+    "earlier_record_doi": "10.5281/zenodo.20020466",
+    "concept_doi": "10.5281/zenodo.20020465",
+    "metadata_verified_on": "2026-12-10",
+    "verification_source": "Official Zenodo REST API",
+    "http_status_both_records": 200,
+    "shared_concept_verified": true,
+    "published_md5_matches": {
+      "candidates.csv": "277c43a8f683726764a76dea1704be67",
+      "jobs.csv": "3c586b3e87b95ed4efac3bcce1a68140",
+      "history.csv": "c2e0b7626f1c010d3eeb12567a7e37f2",
+      "README.md": "cd9028e2c36483376d8b899c7770e355"
+    },
+    "dataset_card_checksum_differs": true,
+    "dataset_redownloaded": false,
+    "original_provenance_preserved": true
+  },
+  "tests": {
+    "total": 630,
+    "passed": 629,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "warnings": 2,
+    "covered_statements": 2156,
+    "total_statements": 3964,
+    "coverage_percentage": 54.39,
+    "coverage_threshold": 51,
+    "coverage_gate_passed": true,
+    "ruff_passed": true,
+    "compilation_passed": true,
+    "pip_check_passed": true
+  },
+  "distribution": {
+    "build_method": "Curated temporary source workspace",
+    "wheel": {
+      "filename": "smartrecruit_ai-2.1.0-py3-none-any.whl",
+      "size_bytes": 130733,
+      "sha256": "02e5542d389d6bfccdf93606b9bed12612f5921a3dc091a203cc4986df510398",
+      "files": 67
+    },
+    "sdist": {
+      "filename": "smartrecruit_ai-2.1.0.tar.gz",
+      "size_bytes": 134111,
+      "sha256": "94039b92148529f91b003e84b933027ef16cd11041d30b477492eb49bc789d6c",
+      "files": 75
+    },
+    "runtime_files_identical": 60,
+    "cli_entry_points_preserved": 5,
+    "metadata_parity": true,
+    "dependency_parity": true,
+    "unexpected_files": 0,
+    "unexpected_changes": 0,
+    "final_packages_independently_reinstalled": false,
+    "published_to_pypi": false
+  },
+  "privacy": {
+    "original_personal_path_matches": 3,
+    "remaining_personal_path_matches": 0,
+    "xml_structure_preserved": true,
+    "test_results_preserved": true
+  },
+  "scientific_governance": {
+    "functional_source_changes_in_block": false,
+    "original_metrics_and_figures_changed": false,
+    "deployment_decision": "NO-GO",
+    "human_oversight_required": true,
+    "automatic_production_promotion_enabled": false,
+    "automatic_retraining_enabled": false
+  },
+  "documents": {
+    "LICENSE": {
+      "size_bytes": 1100,
+      "sha256": "f1bbbf28a86411200183a7918b32110f0f6e1810f60b6c6004fdb05fff44b853"
+    },
+    "NOTICE.md": {
+      "size_bytes": 4114,
+      "sha256": "77d3a66426eb90f70f8182bc75e8952108eebef031baaa9c8ad16bb0a19c6b49"
+    },
+    "CONTRIBUTING.md": {
+      "size_bytes": 7054,
+      "sha256": "e23eeb05ab778493dbb990a8e18eece38c742853eaa964a46901d8ccb5bafca5"
+    },
+    "SECURITY.md": {
+      "size_bytes": 6580,
+      "sha256": "24e1ce471d554e937d920df1da5e78dd4b04ea3af4d60612c53775e95cb3b76b"
+    },
+    "README.md": {
+      "size_bytes": 44391,
+      "sha256": "0a8960b9ff3e62d195a2662a1237e08892716a7361fd2d995f9a16e1dae81c44"
+    },
+    "pyproject.toml": {
+      "size_bytes": 2162,
+      "sha256": "06587d55798f9f641671748a48293f9a7279952c7d02409829f73c0a75b52678"
+    },
+    "MANIFEST.in": {
+      "size_bytes": 910,
+      "sha256": "08a1d429a8c559e40a75f813820ee6fe0c9ada1041921617037cc2ab6c7a21cf"
+    }
+  },
+  "ci": {
+    "status": "pending_post_commit_validation"
+  }
+}

@@ -40,3 +40,8 @@ global-exclude *.log
 global-exclude .coverage
 global-exclude coverage.xml
 global-exclude pytest-results.xml
+
+include LICENSE
+include NOTICE.md
+include CONTRIBUTING.md
+include SECURITY.md

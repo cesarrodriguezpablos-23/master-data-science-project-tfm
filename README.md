@@ -1446,3 +1446,84 @@ configuration and independent installation validation.
 
 See the [Python Packaging technical guide](docs/mlops/python_packaging.md)
 and [validation evidence](docs/evidencias/mlops_maturity/02_packaging/packaging_validation.json).
+
+---
+
+## Licensing, Contribution and Security
+
+SmartRecruit AI V2 maintains a documented governance
+framework covering software licensing, scientific
+integrity, collaboration and security.
+
+### Software licensing
+
+The original software code owned by the project author
+is distributed under the MIT License.
+
+- [MIT License](LICENSE)
+- [Legal notices and third-party attribution](NOTICE.md)
+
+The MIT License does not grant rights over the original
+JTH dataset, derived data, trained models or third-party
+resources.
+
+The JTH dataset remains subject to CC BY-NC 4.0
+and its documented restrictions.
+
+### Contribution guidelines
+
+The project follows a structured development workflow
+based on feature branches, automated testing,
+continuous integration and scientific integrity.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for:
+
+- Development environment configuration.
+- Git and pull request workflow.
+- Automated testing requirements.
+- Minimum test coverage of 51 percent.
+- MLOps and LLMOps governance.
+- Data protection and licensing requirements.
+
+### Security policy
+
+See [SECURITY.md](SECURITY.md) for:
+
+- Responsible vulnerability reporting.
+- Credential management.
+- Data protection.
+- Generative AI security.
+- Model artifact security.
+- Container and dependency security.
+- Incident response procedures.
+
+### Python distribution metadata
+
+The Python package declares MIT using the SPDX
+license identifier in pyproject.toml.
+
+The distribution configuration includes LICENSE
+and NOTICE.md as package license files.
+
+The source distribution configuration also includes
+the contribution guide and security policy.
+
+Restricted datasets, trained model binaries,
+credentials and local databases remain excluded.
+
+### Scientific and operational governance
+
+Software licensing and technical quality validation
+do not imply scientific suitability for production
+recruitment.
+
+The original scientific deployment decision remains
+NO-GO.
+
+Human supervision remains essential.
+
+The original academic results and conclusions
+are preserved.
+
+The project does not authorize autonomous employment
+decisions or automatic production model promotion.
