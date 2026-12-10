@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "branch": "feature/mlops-maturity",
+  "execution_environment": "local_windows",
+  "workflow": ".github/workflows/quality-gate.yml",
+  "independent_test_modules": [
+    "tests/test_paths.py",
+    "tests/test_cli.py",
+    "tests/test_frontend.py",
+    "tests/test_llm_client.py",
+    "tests/test_recruitment.py",
+    "tests/test_model_quality_gate.py",
+    "tests/test_model_registry.py",
+    "tests/test_registry_integration.py",
+    "tests/test_monitoring.py",
+    "tests/test_operational_metrics.py",
+    "tests/test_drift.py",
+    "tests/test_historical_drift.py",
+    "tests/test_alerts.py",
+    "tests/test_monitoring_robustness.py",
+    "tests/test_monitoring_pipeline.py",
+    "tests/test_orchestration_engine.py",
+    "tests/test_orchestration_integrity.py",
+    "tests/test_orchestration_locking.py",
+    "tests/test_orchestration_tasks.py",
+    "tests/test_orchestration_pipeline.py",
+    "tests/test_serving_api.py",
+    "tests/test_serving_metrics.py",
+    "tests/test_serving_model.py",
+    "tests/test_serving_schemas.py",
+    "tests/test_serving_telemetry.py"
+  ],
+  "test_modules_count": 25,
+  "serving_test_modules_count": 5,
+  "tests": {
+    "tests": 854,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 853
+  },
+  "coverage": {
+    "covered_lines": 2497,
+    "executable_lines": 4384,
+    "percentage": 56.9571,
+    "minimum_required_percentage": 51,
+    "status": "PASS"
+  },
+  "docker_serving_validation": {
+    "passed_tests": 254,
+    "failed_tests": 0,
+    "duration_seconds": 4.43,
+    "network_disabled": true,
+    "original_model_available": false,
+    "gold_dataset_available": false,
+    "env_file_available": false,
+    "status": "PASS"
+  },
+  "deployment_decision": "NO-GO",
+  "remote_ci_validated": false,
+  "evidence": [
+    "coverage-independent.xml",
+    "pytest-independent.xml"
+  ]
+}

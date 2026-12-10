@@ -1561,3 +1561,33 @@ results and the NO-GO deployment decision.
 The notebook was validated locally. Automated
 privacy checks and representative visual inspection
 do not constitute an exhaustive privacy assessment.
+
+## Academic Model Serving with FastAPI
+
+SmartRecruit AI V2 includes an independent academic
+REST API for its original Random Forest reference model.
+
+Features:
+
+- FastAPI and typed Pydantic contracts.
+- Single and bounded batch inference.
+- Model SHA256 verification and readiness checks.
+- Swagger UI and OpenAPI documentation.
+- Privacy-preserving telemetry and latency metrics.
+- Optional restricted Docker Compose service.
+- 254 independent serving tests passed in Docker.
+- 99.29% serving statement coverage.
+- 56.96% independent global coverage.
+
+Synthetic benchmark validation processed 10200
+records across 780 measured requests in
+Windows and Docker without measured request failures.
+
+The API is restricted to controlled academic experiments.
+The original scientific deployment decision remains
+**NO-GO** for real recruitment and production use.
+
+See:
+
+- [Model serving documentation](docs/mlops/model_serving.md)
+- [Validation evidence](docs/evidencias/mlops_maturity/05_serving/validacion.md)

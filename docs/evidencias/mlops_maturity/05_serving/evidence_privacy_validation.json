@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "files_inspected": 10,
+  "initial_privacy_audit": {
+    "files_inspected": 10,
+    "files_sanitized": 4,
+    "personal_paths_removed": 6,
+    "unresolved_email_patterns": 2
+  },
+  "email_corrections": [
+    {
+      "file": "pytest-full.xml",
+      "email_patterns_redacted": 1,
+      "attributes_anonymized": 1,
+      "test_results_preserved": true
+    },
+    {
+      "file": "pytest-independent.xml",
+      "email_patterns_redacted": 1,
+      "attributes_anonymized": 1,
+      "test_results_preserved": true
+    }
+  ],
+  "personal_paths_remaining": 0,
+  "unresolved_findings": 0,
+  "xml_test_results_preserved": true,
+  "files": [
+    {
+      "file": "benchmark_docker_9716f8489cc14db98a09074b56b397f1.json",
+      "sha256": "41467e593a4440e2e0a22bc3dc84e15defd150fc24fe85f02db3f07ff7ab37fc",
+      "findings": {}
+    },
+    {
+      "file": "benchmark_windows_43de64a947b149ac9036a1d2a135cfb6.json",
+      "sha256": "eba8b9774fd3216e2482b488ad918231bc1243c8483d5050c9b5bcbf8094dbff",
+      "findings": {}
+    },
+    {
+      "file": "ci_local_validation.json",
+      "sha256": "85017875b722505396c46155108a2081c8aa77ecc3ca8d0887c83b25bb26fe88",
+      "findings": {}
+    },
+    {
+      "file": "comparison_windows_docker_9716f8489cc14db98a09074b56b397f1.json",
+      "sha256": "cc81475364e83fb40a8a28ac1db9d18e2d18a7f6ede340a121bc647ccc0b9b1f",
+      "findings": {}
+    },
+    {
+      "file": "coverage-full.xml",
+      "sha256": "4ef84fb76cb67133e02dea5a13a99875357efcf3cf96578fe1b3f72441e191e5",
+      "findings": {}
+    },
+    {
+      "file": "coverage-independent.xml",
+      "sha256": "9747c5a056e048adb111147324aec9c00d1bea2159db9431a0e707fd7bc2cc91",
+      "findings": {}
+    },
+    {
+      "file": "metrics_docker_9716f8489cc14db98a09074b56b397f1.json",
+      "sha256": "5877b42f8eacdc50501f7372b198a0e9a29901645e821cbb2818df6a5657d996",
+      "findings": {}
+    },
+    {
+      "file": "metrics_windows_43de64a947b149ac9036a1d2a135cfb6.json",
+      "sha256": "dcffba97a0c28d1861cb4fa0e405cc3aac7d35d18034b73787b612413d60c47c",
+      "findings": {}
+    },
+    {
+      "file": "pytest-full.xml",
+      "sha256": "082b8f6b737f457177d46c923c655ba26493238ca52e0b8f59253291574bffd4",
+      "findings": {}
+    },
+    {
+      "file": "pytest-independent.xml",
+      "sha256": "ba927eae86439c41202e2aa60aad22bd9d6dab37f4c57ffd8fca2c69ac648618",
+      "findings": {}
+    }
+  ],
+  "limitations": [
+    "Pattern-based privacy inspection.",
+    "Email patterns anonymized in XML text or attributes.",
+    "Test counts, results and execution times preserved.",
+    "Not a comprehensive security audit."
+  ]
+}

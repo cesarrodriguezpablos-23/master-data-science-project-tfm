@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "status": "PASS",
+  "deployment_decision": "NO-GO",
+  "model_sha256": "a34b785a29fbf41d091685d689a8b917f555400bd3969b53449d5a1ff3abdcd4",
+  "synthetic_data_only": true,
+  "windows_report": "benchmark_windows_43de64a947b149ac9036a1d2a135cfb6.json",
+  "docker_report": "benchmark_docker_9716f8489cc14db98a09074b56b397f1.json",
+  "docker_image_id": "sha256:1a8723ea03ab101ea0af8a4d6c803bfde38530e78a9a9b34c5cb5c33d42b21e9",
+  "docker_server_environment": {
+    "system": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.10",
+    "logical_cpus": 20
+  },
+  "client_environment": {
+    "python": "3.12.10",
+    "system": "Windows",
+    "architecture": "AMD64",
+    "logical_cpus": 20,
+    "dependencies": {
+      "fastapi": "0.165.2",
+      "uvicorn": "0.55.0",
+      "httpx": "0.29.0",
+      "pydantic": "2.14.4",
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "joblib": "1.6.0"
+    }
+  },
+  "scenarios": [
+    {
+      "scenario": "single",
+      "windows_p95_ms": 74.298,
+      "docker_p95_ms": 106.455,
+      "p95_change_percent": 43.281,
+      "windows_records_per_second": 14.849,
+      "docker_records_per_second": 10.709,
+      "throughput_change_percent": -27.881
+    },
+    {
+      "scenario": "batch_10",
+      "windows_p95_ms": 78.539,
+      "docker_p95_ms": 104.59,
+      "p95_change_percent": 33.17,
+      "windows_records_per_second": 143.878,
+      "docker_records_per_second": 108.165,
+      "throughput_change_percent": -24.822
+    },
+    {
+      "scenario": "batch_50",
+      "windows_p95_ms": 75.524,
+      "docker_p95_ms": 110.26,
+      "p95_change_percent": 45.993,
+      "windows_records_per_second": 714.704,
+      "docker_records_per_second": 531.452,
+      "throughput_change_percent": -25.64
+    },
+    {
+      "scenario": "batch_100",
+      "windows_p95_ms": 78.92,
+      "docker_p95_ms": 102.186,
+      "p95_change_percent": 29.48,
+      "windows_records_per_second": 1438.688,
+      "docker_records_per_second": 1082.923,
+      "throughput_change_percent": -24.728
+    },
+    {
+      "scenario": "concurrent_4",
+      "windows_p95_ms": 301.804,
+      "docker_p95_ms": 397.887,
+      "p95_change_percent": 31.836,
+      "windows_records_per_second": 14.492,
+      "docker_records_per_second": 11.057,
+      "throughput_change_percent": -23.703
+    },
+    {
+      "scenario": "concurrent_8",
+      "windows_p95_ms": 583.572,
+      "docker_p95_ms": 768.038,
+      "p95_change_percent": 31.61,
+      "windows_records_per_second": 14.415,
+      "docker_records_per_second": 10.961,
+      "throughput_change_percent": -23.961
+    }
+  ],
+  "limitations": [
+    "Single benchmark run per environment.",
+    "One server worker.",
+    "Repeated synthetic input.",
+    "Docker benchmark client runs on Windows.",
+    "No production capacity certification."
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0.0",
+  "status": "available",
+  "deployment_decision": "NO-GO",
+  "data_quality_ok": true,
+  "data_quality": {
+    "invalid_events": 0,
+    "duplicate_events": 0,
+    "unreadable_files": 0,
+    "files_read": 1
+  },
+  "overall": {
+    "total_requests": 407,
+    "successful_requests": 407,
+    "error_requests": 0,
+    "client_errors": 0,
+    "server_errors": 0,
+    "success_rate": 1.0,
+    "error_rate": 0.0,
+    "status_codes": {
+      "200": 407
+    },
+    "latency_ms": {
+      "mean": 229.172,
+      "min": 0.435,
+      "max": 584.513,
+      "p50": 84.726,
+      "p95": 557.692,
+      "p99": 579.332
+    }
+  },
+  "by_endpoint": {
+    "/health": {
+      "total_requests": 2,
+      "successful_requests": 2,
+      "error_requests": 0,
+      "client_errors": 0,
+      "server_errors": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 2
+      },
+      "latency_ms": {
+        "mean": 0.593,
+        "min": 0.435,
+        "max": 0.75,
+        "p50": 0.593,
+        "p95": 0.734,
+        "p99": 0.747
+      }
+    },
+    "/model/info": {
+      "total_requests": 1,
+      "successful_requests": 1,
+      "error_requests": 0,
+      "client_errors": 0,
+      "server_errors": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 1
+      },
+      "latency_ms": {
+        "mean": 0.61,
+        "min": 0.61,
+        "max": 0.61,
+        "p50": 0.61,
+        "p95": 0.61,
+        "p99": 0.61
+      }
+    },
+    "/predict": {
+      "total_requests": 311,
+      "successful_requests": 311,
+      "error_requests": 0,
+      "client_errors": 0,
+      "server_errors": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 311
+      },
+      "latency_ms": {
+        "mean": 280.118,
+        "min": 52.307,
+        "max": 584.513,
+        "p50": 265.277,
+        "p95": 561.92,
+        "p99": 581.637
+      }
+    },
+    "/predict/batch": {
+      "total_requests": 91,
+      "successful_requests": 91,
+      "error_requests": 0,
+      "client_errors": 0,
+      "server_errors": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 91
+      },
+      "latency_ms": {
+        "mean": 67.602,
+        "min": 52.737,
+        "max": 101.821,
+        "p50": 66.76,
+        "p95": 76.865,
+        "p99": 94.519
+      }
+    },
+    "/ready": {
+      "total_requests": 2,
+      "successful_requests": 2,
+      "error_requests": 0,
+      "client_errors": 0,
+      "server_errors": 0,
+      "success_rate": 1.0,
+      "error_rate": 0.0,
+      "status_codes": {
+        "200": 2
+      },
+      "latency_ms": {
+        "mean": 1.246,
+        "min": 0.48,
+        "max": 2.013,
+        "p50": 1.246,
+        "p95": 1.936,
+        "p99": 1.998
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "schema_version": "1.0.0",
+  "started_utc": "2026-12-10T23:04:20.600266+00:00",
+  "finished_utc": "2026-12-10T23:04:48.558285+00:00",
+  "purpose": "academic_research",
+  "synthetic_data_only": true,
+  "deployment_decision": "NO-GO",
+  "model_sha256": "a34b785a29fbf41d091685d689a8b917f555400bd3969b53449d5a1ff3abdcd4",
+  "environment": {
+    "python": "3.12.10",
+    "system": "Windows",
+    "architecture": "AMD64",
+    "logical_cpus": 20,
+    "dependencies": {
+      "fastapi": "0.165.2",
+      "uvicorn": "0.55.0",
+      "httpx": "0.29.0",
+      "pydantic": "2.14.4",
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "joblib": "1.6.0"
+    }
+  },
+  "warmup_requests": 10,
+  "single_batch_parity": true,
+  "measured_requests": 390,
+  "successful_requests": 390,
+  "failed_requests": 0,
+  "processed_records": 5100,
+  "telemetry_write_failures": 0,
+  "scenarios": [
+    {
+      "scenario": "single",
+      "requests": 100,
+      "batch_size": 1,
+      "concurrency": 1,
+      "successful_requests": 100,
+      "failed_requests": 0,
+      "error_rate": 0.0,
+      "processed_records": 100,
+      "duration_seconds": 6.734441,
+      "requests_per_second": 14.849,
+      "records_per_second": 14.849,
+      "http_latency_ms": {
+        "mean": 67.312,
+        "min": 53.864,
+        "max": 97.696,
+        "p50": 66.362,
+        "p95": 74.298,
+        "p99": 87.253
+      },
+      "inference_latency_ms": {
+        "mean": 64.144,
+        "min": 51.035,
+        "max": 94.978,
+        "p50": 63.295,
+        "p95": 71.242,
+        "p99": 84.527
+      },
+      "error_types": []
+    },
+    {
+      "scenario": "batch_10",
+      "requests": 30,
+      "batch_size": 10,
+      "concurrency": 1,
+      "successful_requests": 30,
+      "failed_requests": 0,
+      "error_rate": 0.0,
+      "processed_records": 300,
+      "duration_seconds": 2.085103,
+      "requests_per_second": 14.388,
+      "records_per_second": 143.878,
+      "http_latency_ms": {
+        "mean": 69.447,
+        "min": 62.305,
+        "max": 103.55,
+        "p50": 68.109,
+        "p95": 78.539,
+        "p99": 96.933
+      },
+      "inference_latency_ms": {
+        "mean": 65.942,
+        "min": 59.563,
+        "max": 100.355,
+        "p50": 64.81,
+        "p95": 73.461,
+        "p99": 93.242
+      },
+      "error_types": []
+    },
+    {
+      "scenario": "batch_50",
+      "requests": 30,
+      "batch_size": 50,
+      "concurrency": 1,
+      "successful_requests": 30,
+      "failed_requests": 0,
+      "error_rate": 0.0,
+      "processed_records": 1500,
+      "duration_seconds": 2.09877,
+      "requests_per_second": 14.294,
+      "records_per_second": 714.704,
+      "http_latency_ms": {
+        "mean": 69.853,
+        "min": 65.69,
+        "max": 86.811,
+        "p50": 69.016,
+        "p95": 75.524,
+        "p99": 84.035
+      },
+      "inference_latency_ms": {
+        "mean": 66.431,
+        "min": 62.616,
+        "max": 82.94,
+        "p50": 65.629,
+        "p95": 71.288,
+        "p99": 79.769
+      },
+      "error_types": []
+    },
+    {
+      "scenario": "batch_100",
+      "requests": 30,
+      "batch_size": 100,
+      "concurrency": 1,
+      "successful_requests": 30,
+      "failed_requests": 0,
+      "error_rate": 0.0,
+      "processed_records": 3000,
+      "duration_seconds": 2.085233,
+      "requests_per_second": 14.387,
+      "records_per_second": 1438.688,
+      "http_latency_ms": {
+        "mean": 69.31,
+        "min": 54.486,
+        "max": 95.245,
+        "p50": 68.892,
+        "p95": 78.92,
+        "p99": 90.602
+      },
+      "inference_latency_ms": {
+        "mean": 65.677,
+        "min": 50.904,
+        "max": 92.33,
+        "p50": 65.649,
+        "p95": 74.825,
+        "p99": 87.254
+      },
+      "error_types": []
+    },
+    {
+      "scenario": "concurrent_4",
+      "requests": 100,
+      "batch_size": 1,
+      "concurrency": 4,
+      "successful_requests": 100,
+      "failed_requests": 0,
+      "error_rate": 0.0,
+      "processed_records": 100,
+      "duration_seconds": 6.900207,
+      "requests_per_second": 14.492,
+      "records_per_second": 14.492,
+      "http_latency_ms": {
+        "mean": 271.852,
+        "min": 73.996,
+        "max": 318.76,
+        "p50": 271.897,
+        "p95": 301.804,
+        "p99": 308.508
+      },
+      "inference_latency_ms": {
+        "mean": 263.704,
+        "min": 67.035,
+        "max": 309.021,
+        "p50": 263.528,
+        "p95": 292.58,
+        "p99": 301.497
+      },
+      "error_types": []
+    },
+    {
+      "scenario": "concurrent_8",
+      "requests": 100,
+      "batch_size": 1,
+      "concurrency": 8,
+      "successful_requests": 100,
+      "failed_requests": 0,
+      "error_rate": 0.0,
+      "processed_records": 100,
+      "duration_seconds": 6.937148,
+      "requests_per_second": 14.415,
+      "records_per_second": 14.415,
+      "http_latency_ms": {
+        "mean": 536.066,
+        "min": 83.478,
+        "max": 589.939,
+        "p50": 550.704,
+        "p95": 583.572,
+        "p99": 587.605
+      },
+      "inference_latency_ms": {
+        "mean": 527.238,
+        "min": 73.144,
+        "max": 582.421,
+        "p50": 542.597,
+        "p95": 575.092,
+        "p99": 581.044
+      },
+      "error_types": []
+    }
+  ],
+  "production_capacity_validated": false,
+  "status": "PASS"
+}

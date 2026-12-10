@@ -88,6 +88,11 @@ jobs:
             tests/test_orchestration_locking.py \
             tests/test_orchestration_tasks.py \
             tests/test_orchestration_pipeline.py \
+            tests/test_serving_api.py \
+            tests/test_serving_metrics.py \
+            tests/test_serving_model.py \
+            tests/test_serving_schemas.py \
+            tests/test_serving_telemetry.py \
             -q \
             --cov=src \
             --cov=app \
@@ -196,6 +201,11 @@ jobs:
             tests/test_orchestration_locking.py \
             tests/test_orchestration_tasks.py \
             tests/test_orchestration_pipeline.py \
+            tests/test_serving_api.py \
+            tests/test_serving_metrics.py \
+            tests/test_serving_model.py \
+            tests/test_serving_schemas.py \
+            tests/test_serving_telemetry.py \
             -q
 
       - name: Collect Docker evidence

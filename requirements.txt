@@ -20,3 +20,6 @@ reportlab
 google-genai
 python-dotenv
 httpx
+fastapi
+uvicorn
+pydantic

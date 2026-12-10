@@ -52,7 +52,10 @@ dependencies = [
     "reportlab",
     "google-genai",
     "python-dotenv",
-    "httpx"
+    "httpx",
+    "fastapi",
+    "uvicorn",
+    "pydantic"
 ]
 
 [project.optional-dependencies]

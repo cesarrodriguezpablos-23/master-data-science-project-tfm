@@ -26,3 +26,52 @@ services:
       - no-new-privileges:true
     cap_drop:
       - ALL
+
+  smartrecruit-api:
+    profiles:
+      - academic-serving
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: smartrecruit-ai:mlops
+    container_name: smartrecruit-api
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      PYTHONUNBUFFERED: "1"
+      SMARTRECRUIT_HOME: "/app"
+      SMARTRECRUIT_ACADEMIC_INFERENCE: "1"
+      SMARTRECRUIT_INFERENCE_LOG: "/app/logs/inference.jsonl"
+    volumes:
+      - ./models/B_random_forest_tuned.joblib:/app/models/B_random_forest_tuned.joblib:ro
+      - ./logs/serving_docker:/app/logs
+    command:
+      - python
+      - -m
+      - uvicorn
+      - src.serving.api:app
+      - --host
+      - "0.0.0.0"
+      - --port
+      - "8000"
+      - --workers
+      - "1"
+      - --no-access-log
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/ready', timeout=5)"
+      interval: 15s
+      timeout: 10s
+      start_period: 60s
+      retries: 3
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
