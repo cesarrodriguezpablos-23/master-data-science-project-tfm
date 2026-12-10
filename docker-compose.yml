@@ -20,6 +20,7 @@ services:
       - ./models:/app/models:ro
       - ./logs:/app/logs
       - ./reports/monitoring:/app/reports/monitoring
+      - ./reports/orchestration:/app/reports/orchestration
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true

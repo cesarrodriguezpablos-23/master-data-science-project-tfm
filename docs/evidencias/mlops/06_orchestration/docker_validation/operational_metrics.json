@@ -1,0 +1,212 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-10T01:36:18.355619+00:00",
+    "metric_scope": "provider_attempts",
+    "data_available": true,
+    "files_read": 1,
+    "invalid_lines": 0,
+    "period_start_utc": "2026-12-10T00:46:40.363350+00:00",
+    "period_end_utc": "2026-12-10T01:34:56.542289+00:00",
+    "overall": {
+        "total_attempts": 96,
+        "successful_attempts": 40,
+        "failed_attempts": 56,
+        "retry_attempts": 30,
+        "fallback_attempts": 16,
+        "success_rate_percent": 41.6667,
+        "error_rate_percent": 58.3333,
+        "retry_rate_percent": 31.25,
+        "fallback_rate_percent": 16.6667,
+        "latency_ms": {
+            "mean": 0.05,
+            "min": 0.0,
+            "max": 0.31,
+            "p50": 0.04,
+            "p95": 0.1,
+            "p99": 0.28
+        },
+        "successful_latency_ms": {
+            "mean": 0.05,
+            "min": 0.0,
+            "max": 0.28,
+            "p50": 0.04,
+            "p95": 0.11,
+            "p99": 0.22
+        },
+        "error_codes": {
+            "400": 2,
+            "401": 2,
+            "403": 2,
+            "404": 2,
+            "408": 4,
+            "503": 44
+        }
+    },
+    "by_model": {
+        "gemini-3.5-flash": {
+            "total_attempts": 80,
+            "successful_attempts": 30,
+            "failed_attempts": 50,
+            "retry_attempts": 28,
+            "fallback_attempts": 0,
+            "success_rate_percent": 37.5,
+            "error_rate_percent": 62.5,
+            "retry_rate_percent": 35.0,
+            "fallback_rate_percent": 0.0,
+            "latency_ms": {
+                "mean": 0.05,
+                "min": 0.0,
+                "max": 0.31,
+                "p50": 0.04,
+                "p95": 0.11,
+                "p99": 0.29
+            },
+            "successful_latency_ms": {
+                "mean": 0.05,
+                "min": 0.0,
+                "max": 0.28,
+                "p50": 0.04,
+                "p95": 0.12,
+                "p99": 0.23
+            },
+            "error_codes": {
+                "400": 2,
+                "401": 2,
+                "403": 2,
+                "404": 2,
+                "408": 4,
+                "503": 38
+            }
+        },
+        "gemini-3.5-flash-lite": {
+            "total_attempts": 16,
+            "successful_attempts": 10,
+            "failed_attempts": 6,
+            "retry_attempts": 2,
+            "fallback_attempts": 16,
+            "success_rate_percent": 62.5,
+            "error_rate_percent": 37.5,
+            "retry_rate_percent": 12.5,
+            "fallback_rate_percent": 100.0,
+            "latency_ms": {
+                "mean": 0.05,
+                "min": 0.03,
+                "max": 0.07,
+                "p50": 0.04,
+                "p95": 0.07,
+                "p99": 0.07
+            },
+            "successful_latency_ms": {
+                "mean": 0.05,
+                "min": 0.03,
+                "max": 0.07,
+                "p50": 0.05,
+                "p95": 0.07,
+                "p99": 0.07
+            },
+            "error_codes": {
+                "503": 6
+            }
+        }
+    },
+    "by_operation": {
+        "analyze_job": {
+            "total_attempts": 18,
+            "successful_attempts": 10,
+            "failed_attempts": 8,
+            "retry_attempts": 4,
+            "fallback_attempts": 4,
+            "success_rate_percent": 55.5556,
+            "error_rate_percent": 44.4444,
+            "retry_rate_percent": 22.2222,
+            "fallback_rate_percent": 22.2222,
+            "latency_ms": {
+                "mean": 0.04,
+                "min": 0.03,
+                "max": 0.06,
+                "p50": 0.04,
+                "p95": 0.06,
+                "p99": 0.06
+            },
+            "successful_latency_ms": {
+                "mean": 0.04,
+                "min": 0.03,
+                "max": 0.06,
+                "p50": 0.04,
+                "p95": 0.06,
+                "p99": 0.06
+            },
+            "error_codes": {
+                "503": 8
+            }
+        },
+        "generate_interview": {
+            "total_attempts": 6,
+            "successful_attempts": 6,
+            "failed_attempts": 0,
+            "retry_attempts": 0,
+            "fallback_attempts": 0,
+            "success_rate_percent": 100.0,
+            "error_rate_percent": 0.0,
+            "retry_rate_percent": 0.0,
+            "fallback_rate_percent": 0.0,
+            "latency_ms": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "p50": 0.0,
+                "p95": 0.0,
+                "p99": 0.0
+            },
+            "successful_latency_ms": {
+                "mean": 0.0,
+                "min": 0.0,
+                "max": 0.0,
+                "p50": 0.0,
+                "p95": 0.0,
+                "p99": 0.0
+            },
+            "error_codes": {}
+        },
+        "other": {
+            "total_attempts": 72,
+            "successful_attempts": 24,
+            "failed_attempts": 48,
+            "retry_attempts": 26,
+            "fallback_attempts": 12,
+            "success_rate_percent": 33.3333,
+            "error_rate_percent": 66.6667,
+            "retry_rate_percent": 36.1111,
+            "fallback_rate_percent": 16.6667,
+            "latency_ms": {
+                "mean": 0.06,
+                "min": 0.03,
+                "max": 0.31,
+                "p50": 0.04,
+                "p95": 0.11,
+                "p99": 0.29
+            },
+            "successful_latency_ms": {
+                "mean": 0.07,
+                "min": 0.03,
+                "max": 0.28,
+                "p50": 0.06,
+                "p95": 0.12,
+                "p99": 0.24
+            },
+            "error_codes": {
+                "400": 2,
+                "401": 2,
+                "403": 2,
+                "404": 2,
+                "408": 4,
+                "503": 36
+            }
+        }
+    },
+    "raw_events_included": false,
+    "personal_data_included": false,
+    "deployment_approved": false,
+    "monitoring_run_id": "e0f7f046916b469bad310bb6e0130894",
+    "synthetic_operational_data": false
+}

@@ -1,0 +1,19 @@
+{
+    "task_name": "SmartRecruit-AI-MLOps",
+    "state": "Ready",
+    "daily_time": "06:00",
+    "last_run_time": "2026-12-10T02:29:19.0000000+01:00",
+    "next_run_time": "2026-12-10T06:00:00.0000000+01:00",
+    "last_task_result": 0,
+    "missed_runs": 0,
+    "execution_time_limit": "PT15M",
+    "multiple_instances": "IgnoreNew",
+    "logon_type": "Interactive",
+    "run_level": "Limited",
+    "orchestration_run_id": "3960d31805f3408faf0d4831d8124b03",
+    "monitoring_run_id": "07026aedfbf2465db139c20f917a8fca",
+    "validation_type": "scheduler_on_demand_execution",
+    "automatic_time_trigger_verified": false,
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO"
+}

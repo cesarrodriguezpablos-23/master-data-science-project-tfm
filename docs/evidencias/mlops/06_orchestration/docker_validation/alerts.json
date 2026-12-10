@@ -1,0 +1,183 @@
+{
+    "schema_version": "1.0.0",
+    "policy_version": "1.0.0",
+    "generated_at_utc": "2026-12-10T01:36:18.500100+00:00",
+    "policy": {
+        "min_attempts": 20,
+        "error_warning": 5.0,
+        "error_critical": 15.0,
+        "latency_warning_ms": 15000.0,
+        "latency_critical_ms": 45000.0,
+        "retry_warning": 10.0,
+        "retry_critical": 30.0,
+        "fallback_warning": 20.0,
+        "fallback_critical": 50.0,
+        "drift_warning": 0.25,
+        "drift_critical": 0.5,
+        "target_warning": 0.1,
+        "target_critical": 0.2
+    },
+    "status": "critical",
+    "data_complete": true,
+    "alert_count": 6,
+    "critical_count": 5,
+    "warning_count": 1,
+    "operational": {
+        "scope": "provider_attempts",
+        "status": "critical",
+        "total_attempts": 96,
+        "data_complete": true,
+        "alerts": [
+            {
+                "code": "LLM_ERROR_RATE",
+                "scope": "provider_attempts",
+                "severity": "critical",
+                "observed_value": 58.3333,
+                "trigger_threshold": 15.0,
+                "unit": "percent",
+                "recommendation": "Review provider errors and availability.",
+                "human_review_required": true
+            },
+            {
+                "code": "LLM_RETRY_RATE",
+                "scope": "provider_attempts",
+                "severity": "critical",
+                "observed_value": 31.25,
+                "trigger_threshold": 30.0,
+                "unit": "percent",
+                "recommendation": "Review retry frequency and transient errors.",
+                "human_review_required": true
+            }
+        ]
+    },
+    "historical": {
+        "train_vs_validation": {
+            "scope": "train_vs_validation",
+            "status": "critical",
+            "data_complete": true,
+            "insufficient_feature_count": 0,
+            "alerts": [
+                {
+                    "code": "FEATURE_DRIFT",
+                    "scope": "train_vs_validation",
+                    "severity": "critical",
+                    "observed_value": 0.5,
+                    "trigger_threshold": 0.5,
+                    "unit": "proportion",
+                    "recommendation": "Review historical feature distributions.",
+                    "human_review_required": true
+                },
+                {
+                    "code": "TARGET_PREVALENCE_SHIFT",
+                    "scope": "train_vs_validation",
+                    "severity": "critical",
+                    "observed_value": 0.21814623376963693,
+                    "trigger_threshold": 0.2,
+                    "unit": "proportion",
+                    "recommendation": "Review historical target prevalence.",
+                    "human_review_required": true
+                }
+            ]
+        },
+        "train_vs_test": {
+            "scope": "train_vs_test",
+            "status": "critical",
+            "data_complete": true,
+            "insufficient_feature_count": 0,
+            "alerts": [
+                {
+                    "code": "FEATURE_DRIFT",
+                    "scope": "train_vs_test",
+                    "severity": "critical",
+                    "observed_value": 0.625,
+                    "trigger_threshold": 0.5,
+                    "unit": "proportion",
+                    "recommendation": "Review historical feature distributions.",
+                    "human_review_required": true
+                },
+                {
+                    "code": "TARGET_PREVALENCE_SHIFT",
+                    "scope": "train_vs_test",
+                    "severity": "warning",
+                    "observed_value": 0.19566503467972254,
+                    "trigger_threshold": 0.1,
+                    "unit": "proportion",
+                    "recommendation": "Review historical target prevalence.",
+                    "human_review_required": true
+                }
+            ]
+        }
+    },
+    "alerts": [
+        {
+            "code": "LLM_ERROR_RATE",
+            "scope": "provider_attempts",
+            "severity": "critical",
+            "observed_value": 58.3333,
+            "trigger_threshold": 15.0,
+            "unit": "percent",
+            "recommendation": "Review provider errors and availability.",
+            "human_review_required": true
+        },
+        {
+            "code": "LLM_RETRY_RATE",
+            "scope": "provider_attempts",
+            "severity": "critical",
+            "observed_value": 31.25,
+            "trigger_threshold": 30.0,
+            "unit": "percent",
+            "recommendation": "Review retry frequency and transient errors.",
+            "human_review_required": true
+        },
+        {
+            "code": "FEATURE_DRIFT",
+            "scope": "train_vs_test",
+            "severity": "critical",
+            "observed_value": 0.625,
+            "trigger_threshold": 0.5,
+            "unit": "proportion",
+            "recommendation": "Review historical feature distributions.",
+            "human_review_required": true
+        },
+        {
+            "code": "FEATURE_DRIFT",
+            "scope": "train_vs_validation",
+            "severity": "critical",
+            "observed_value": 0.5,
+            "trigger_threshold": 0.5,
+            "unit": "proportion",
+            "recommendation": "Review historical feature distributions.",
+            "human_review_required": true
+        },
+        {
+            "code": "TARGET_PREVALENCE_SHIFT",
+            "scope": "train_vs_validation",
+            "severity": "critical",
+            "observed_value": 0.21814623376963693,
+            "trigger_threshold": 0.2,
+            "unit": "proportion",
+            "recommendation": "Review historical target prevalence.",
+            "human_review_required": true
+        },
+        {
+            "code": "TARGET_PREVALENCE_SHIFT",
+            "scope": "train_vs_test",
+            "severity": "warning",
+            "observed_value": 0.19566503467972254,
+            "trigger_threshold": 0.1,
+            "unit": "proportion",
+            "recommendation": "Review historical target prevalence.",
+            "human_review_required": true
+        }
+    ],
+    "historical_alerts_are_live_incidents": false,
+    "raw_data_included": false,
+    "personal_data_included": false,
+    "automatic_retraining_allowed": false,
+    "automatic_promotion_allowed": false,
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO",
+    "human_review_required": true,
+    "monitoring_run_id": "e0f7f046916b469bad310bb6e0130894",
+    "synthetic_operational_data": false
+}

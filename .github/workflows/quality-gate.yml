@@ -55,6 +55,7 @@ jobs:
           test ! -f mlflow.db
           test ! -f logs/operations.jsonl
           test ! -f logs/docker_validation_synthetic.jsonl
+          test ! -f reports/orchestration/.pipeline.lock
           test ! -f models/B_random_forest_tuned.joblib
 
       - name: Static code analysis
@@ -80,6 +81,11 @@ jobs:
             tests/test_alerts.py \
             tests/test_monitoring_robustness.py \
             tests/test_monitoring_pipeline.py \
+            tests/test_orchestration_engine.py \
+            tests/test_orchestration_integrity.py \
+            tests/test_orchestration_locking.py \
+            tests/test_orchestration_tasks.py \
+            tests/test_orchestration_pipeline.py \
             -q \
             --cov=src \
             --cov=app \
@@ -158,6 +164,12 @@ jobs:
           docker exec smartrecruit-ci test ! -f /app/logs/operations.jsonl
           docker exec smartrecruit-ci test ! -f /app/logs/docker_validation_synthetic.jsonl
 
+      - name: Validate orchestration runtime
+        run: |
+          docker exec smartrecruit-ci python -m src.orchestration.pipeline --help
+          docker exec smartrecruit-ci test -w /app/reports/orchestration
+          docker exec smartrecruit-ci test ! -f /app/reports/orchestration/.pipeline.lock
+
       - name: Run independent tests inside Docker
         run: |
           docker exec smartrecruit-ci python -m pytest \
@@ -174,6 +186,11 @@ jobs:
             tests/test_alerts.py \
             tests/test_monitoring_robustness.py \
             tests/test_monitoring_pipeline.py \
+            tests/test_orchestration_engine.py \
+            tests/test_orchestration_integrity.py \
+            tests/test_orchestration_locking.py \
+            tests/test_orchestration_tasks.py \
+            tests/test_orchestration_pipeline.py \
             -q
 
       - name: Collect Docker evidence

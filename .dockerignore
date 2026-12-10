@@ -23,6 +23,7 @@ mlflow.db
 # Monitoring and quality runtime artifacts
 logs/
 reports/monitoring/
+reports/orchestration/
 .coverage
 .coverage.*
 .ruff_cache/

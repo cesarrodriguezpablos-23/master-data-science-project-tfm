@@ -46,3 +46,7 @@ ci-artifacts/
 logs/
 reports/monitoring/*
 !reports/monitoring/.gitkeep
+
+# Orchestration runtime artifacts
+reports/orchestration/*
+!reports/orchestration/.gitkeep

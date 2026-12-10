@@ -1,0 +1,107 @@
+{
+    "schema_version": "1.0.0",
+    "run_id": "0369008f78a64111a271eeed2f3ec83f",
+    "started_at_utc": "2026-12-10T01:36:18.325259+00:00",
+    "finished_at_utc": "2026-12-10T01:36:18.636182+00:00",
+    "duration_seconds": 0.310882,
+    "execution_status": "completed",
+    "execution_order": [
+        "artifact_validation",
+        "monitoring",
+        "quality_gate",
+        "final_verification"
+    ],
+    "task_count": 4,
+    "task_counts": {
+        "pending": 0,
+        "success": 4,
+        "failed": 0,
+        "skipped": 0
+    },
+    "tasks": {
+        "artifact_validation": {
+            "status": "success",
+            "dependencies": [],
+            "blocked_by": [],
+            "started_at_utc": "2026-12-10T01:36:18.325307+00:00",
+            "finished_at_utc": "2026-12-10T01:36:18.346288+00:00",
+            "duration_seconds": 0.020998,
+            "error_code": null
+        },
+        "monitoring": {
+            "status": "success",
+            "dependencies": [
+                "artifact_validation"
+            ],
+            "blocked_by": [],
+            "started_at_utc": "2026-12-10T01:36:18.346322+00:00",
+            "finished_at_utc": "2026-12-10T01:36:18.599907+00:00",
+            "duration_seconds": 0.253606,
+            "error_code": null
+        },
+        "quality_gate": {
+            "status": "success",
+            "dependencies": [
+                "artifact_validation"
+            ],
+            "blocked_by": [],
+            "started_at_utc": "2026-12-10T01:36:18.599944+00:00",
+            "finished_at_utc": "2026-12-10T01:36:18.600442+00:00",
+            "duration_seconds": 0.000504,
+            "error_code": null
+        },
+        "final_verification": {
+            "status": "success",
+            "dependencies": [
+                "monitoring",
+                "quality_gate"
+            ],
+            "blocked_by": [],
+            "started_at_utc": "2026-12-10T01:36:18.600462+00:00",
+            "finished_at_utc": "2026-12-10T01:36:18.636142+00:00",
+            "duration_seconds": 0.03569,
+            "error_code": null
+        }
+    },
+    "raw_task_outputs_included": false,
+    "exception_messages_included": false,
+    "automatic_retraining_allowed": false,
+    "automatic_promotion_allowed": false,
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO",
+    "human_review_required": true,
+    "synthetic_operational_data": false,
+    "integrity": {
+        "initial_verified": true,
+        "final_status": "verified",
+        "verified_artifact_count": 8,
+        "original_artifacts_modified": false
+    },
+    "monitoring": {
+        "run_id": "e0f7f046916b469bad310bb6e0130894",
+        "status": "critical",
+        "operational_status": "critical",
+        "alert_count": 6,
+        "critical_count": 5,
+        "warning_count": 1,
+        "data_complete": true,
+        "files_generated": 4
+    },
+    "quality_gate": {
+        "scientific_gate_passed": false,
+        "checks": {
+            "average_precision_above_baseline": true,
+            "statistically_positive_improvement": false,
+            "roc_auc_above_random": true,
+            "brier_not_worse_than_baseline": false
+        },
+        "failed_checks": [
+            "statistically_positive_improvement",
+            "brier_not_worse_than_baseline"
+        ]
+    },
+    "raw_data_included": false,
+    "personal_data_included": false,
+    "individual_predictions_included": false,
+    "report_path": "reports/orchestration/0369008f78a64111a271eeed2f3ec83f.json"
+}

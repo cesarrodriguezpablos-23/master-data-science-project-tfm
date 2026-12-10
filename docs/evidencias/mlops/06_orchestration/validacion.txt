@@ -1,0 +1,70 @@
+SMARTRECRUIT AI - MLOPS ORCHESTRATION VALIDATION
+================================================
+
+Validation date: 2026-12-10
+
+WINDOWS
+Full suite: 597 passed, 1 skipped
+Orchestration suite: 172 passed, 1 skipped
+Orchestration coverage: 97%
+Scheduler registration: PASS
+Scheduler on-demand execution: PASS
+Scheduler exit code: 0
+Automatic time trigger: NOT YET VERIFIED
+
+DOCKER LINUX
+Full suite: 595 passed, 3 skipped
+Orchestration suite: 170 passed, 3 skipped
+Container health: healthy
+Non-root execution: PASS
+Dependency validation: PASS
+Real pipeline execution: PASS
+Pipeline exit code: 0
+Tasks completed: 4/4
+Original artifacts verified: 8/8
+Persistent reports: 5/5
+Container recreation persistence: PASS
+Concurrent execution exit code: 2
+Lock reacquisition: PASS
+
+CLEAN CI ENVIRONMENT
+Independent test files: 18
+Tests passed: 565
+Tests skipped: 3
+Tests failed: 0
+Duration: 22.65 seconds
+Warnings: 2
+CI exit code: 0
+API credentials absent: PASS
+Original model absent: PASS
+Original Gold dataset absent: PASS
+Clean runtime validation: PASS
+
+FAIL-SAFE VALIDATION
+Missing artifacts exit code: 1
+Failed tasks: 1
+Skipped dependent tasks: 3
+Fail-safe validation: PASS
+
+GOVERNANCE
+Scientific quality gate: 2/4
+Monitoring critical alerts: 5
+Monitoring warnings: 1
+Deployment approved: false
+Deployment decision: NO-GO
+Automatic retraining: disabled
+Automatic promotion: disabled
+Human review required: true
+
+ORIGINAL TFM
+Original artifacts modified: false
+Original main and tag commit:
+9a1f7da2af57f4d5714c58d4df6abc87244218da
+
+Original model SHA256:
+A34B785A29FBF41D091685D689A8B917F555400BD3969B53449D5A1FF3ABDCD4
+
+REMOTE CI
+Pending at documentation time.
+
+LOCAL ORCHESTRATION VALIDATION: PASS
