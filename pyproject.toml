@@ -1,0 +1,92 @@
+[build-system]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smartrecruit-ai"
+version = "2.1.0"
+description = "Academic AI-powered recruitment analytics platform with MLOps and LLMOps capabilities"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+authors = [
+    {name = "Cesar Rodriguez Pablos"}
+]
+
+keywords = [
+    "machine-learning",
+    "data-science",
+    "recruitment",
+    "artificial-intelligence",
+    "mlops",
+    "llmops",
+    "responsible-ai",
+    "streamlit"
+]
+
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+
+dependencies = [
+    "pandas",
+    "numpy",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "plotly",
+    "streamlit",
+    "xgboost",
+    "joblib",
+    "pyarrow",
+    "requests",
+    "mlflow",
+    "pypdf",
+    "reportlab",
+    "google-genai",
+    "python-dotenv",
+    "httpx"
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-cov==7.1.0",
+    "coverage==7.18.0",
+    "ruff==0.17.6",
+    "build==1.6.1"
+]
+
+notebooks = [
+    "jupyter",
+    "ipykernel"
+]
+
+
+[project.scripts]
+smartrecruit = "src.cli:dashboard"
+smartrecruit-monitor = "src.cli:monitor"
+smartrecruit-pipeline = "src.cli:pipeline"
+smartrecruit-drift = "src.cli:drift"
+smartrecruit-registry = "src.cli:registry"
+
+[project.urls]
+Homepage = "https://github.com/cesarrodriguezpablos-23/master-data-science-project-tfm"
+Repository = "https://github.com/cesarrodriguezpablos-23/master-data-science-project-tfm"
+Issues = "https://github.com/cesarrodriguezpablos-23/master-data-science-project-tfm/issues"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src", "src.*", "app", "app.*"]
+namespaces = true
+
+[tool.setuptools.package-data]
+app = ["assets/*.css"]

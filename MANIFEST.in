@@ -1,0 +1,42 @@
+include README.md
+include pyproject.toml
+include MANIFEST.in
+
+recursive-include src *.py
+recursive-include app *.py
+recursive-include app/assets *.css
+
+prune data
+prune models
+prune reports
+prune docs
+prune logs
+prune mlruns
+prune mlartifacts
+prune notebooks
+prune scripts
+prune .venv
+prune .git
+prune .github
+prune .streamlit
+prune .pytest_cache
+prune .ruff_cache
+
+global-exclude .env
+global-exclude .env.*
+global-exclude *.db
+global-exclude *.sqlite
+global-exclude *.sqlite3
+global-exclude *.joblib
+global-exclude *.pkl
+global-exclude *.pickle
+global-exclude *.parquet
+global-exclude *.csv
+global-exclude *.pdf
+global-exclude *.pyc
+global-exclude *.pem
+global-exclude *.key
+global-exclude *.log
+global-exclude .coverage
+global-exclude coverage.xml
+global-exclude pytest-results.xml

@@ -1,4 +1,4 @@
-﻿"""Read-only academic orchestration tasks."""
+"""Read-only academic orchestration tasks."""
 
 import json
 
@@ -15,7 +15,10 @@ from src.monitoring.pipeline import run_monitoring
 from src.model_quality_gate import evaluate_quality_gate
 
 
-ROOT = Path(__file__).resolve().parents[2]
+from src.paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 
 @dataclass

@@ -50,3 +50,8 @@ reports/monitoring/*
 # Orchestration runtime artifacts
 reports/orchestration/*
 !reports/orchestration/.gitkeep
+
+# Python packaging artifacts
+build/
+dist/
+*.egg-info/

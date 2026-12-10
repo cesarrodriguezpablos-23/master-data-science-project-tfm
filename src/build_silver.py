@@ -1,12 +1,17 @@
-﻿"""Construccion de la capa Silver de SmartRecruit AI."""
+"""Construccion de la capa Silver de SmartRecruit AI."""
 
 import json
-from pathlib import Path
 
 import pandas as pd
 
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 BRONZE = ROOT / "data" / "bronze"
 SILVER = ROOT / "data" / "silver"
 METRICS = ROOT / "reports" / "metrics"

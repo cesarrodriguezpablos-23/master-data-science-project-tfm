@@ -1,0 +1,45 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-10T19:56:00.726435+00:00",
+    "metric_scope": "provider_attempts",
+    "data_available": false,
+    "files_read": 0,
+    "invalid_lines": 0,
+    "period_start_utc": null,
+    "period_end_utc": null,
+    "overall": {
+        "total_attempts": 0,
+        "successful_attempts": 0,
+        "failed_attempts": 0,
+        "retry_attempts": 0,
+        "fallback_attempts": 0,
+        "success_rate_percent": null,
+        "error_rate_percent": null,
+        "retry_rate_percent": null,
+        "fallback_rate_percent": null,
+        "latency_ms": {
+            "mean": null,
+            "min": null,
+            "max": null,
+            "p50": null,
+            "p95": null,
+            "p99": null
+        },
+        "successful_latency_ms": {
+            "mean": null,
+            "min": null,
+            "max": null,
+            "p50": null,
+            "p95": null,
+            "p99": null
+        },
+        "error_codes": {}
+    },
+    "by_model": {},
+    "by_operation": {},
+    "raw_events_included": false,
+    "personal_data_included": false,
+    "deployment_approved": false,
+    "monitoring_run_id": "4c090bc0ac9a4a47a2a78fc4c0e6ea1f",
+    "synthetic_operational_data": false
+}

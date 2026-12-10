@@ -68,6 +68,8 @@ jobs:
         run: |
           mkdir -p ci-artifacts
           python -m pytest \
+            tests/test_paths.py \
+            tests/test_cli.py \
             tests/test_frontend.py \
             tests/test_llm_client.py \
             tests/test_recruitment.py \
@@ -174,6 +176,8 @@ jobs:
       - name: Run independent tests inside Docker
         run: |
           docker exec smartrecruit-ci python -m pytest \
+            tests/test_paths.py \
+            tests/test_cli.py \
             tests/test_frontend.py \
             tests/test_llm_client.py \
             tests/test_recruitment.py \

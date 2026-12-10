@@ -1,11 +1,16 @@
-﻿"""Auditoria de calidad e integridad referencial de JTH."""
+"""Auditoria de calidad e integridad referencial de JTH."""
 
-from pathlib import Path
 
 import pandas as pd
 
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 BRONZE = ROOT / "data" / "bronze"
 
 

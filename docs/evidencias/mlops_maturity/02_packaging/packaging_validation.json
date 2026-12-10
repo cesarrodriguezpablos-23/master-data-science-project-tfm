@@ -1,0 +1,112 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-10T20:03:04.643530+00:00",
+    "project": "SmartRecruit AI V2",
+    "package_version": "2.1.0",
+    "branch": "feature/mlops-maturity",
+    "packages": [
+        {
+            "filename": "smartrecruit_ai-2.1.0-py3-none-any.whl",
+            "size_bytes": 126758,
+            "sha256": "ac7e31b993dcffd6fbdfd67b9832d3b00f02b2cc84666babc9f2bb546ce7115b"
+        },
+        {
+            "filename": "smartrecruit_ai-2.1.0.tar.gz",
+            "size_bytes": 123689,
+            "sha256": "0eaee2b53b8d59b550b26b598e0b22331aefda1c1533abf6484db807105cb582"
+        }
+    ],
+    "test_results": {
+        "full": {
+            "tests": 630,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 1,
+            "passed": 629,
+            "coverage_percent": 54.39
+        },
+        "independent": {
+            "tests": 600,
+            "failures": 0,
+            "errors": 0,
+            "skipped": 1,
+            "passed": 599,
+            "coverage_percent": 52.47
+        }
+    },
+    "coverage_threshold_percent": 51,
+    "cli_coverage_percent": 100,
+    "workspace_coverage_percent": 100,
+    "entry_points": [
+        "smartrecruit",
+        "smartrecruit-drift",
+        "smartrecruit-monitor",
+        "smartrecruit-pipeline",
+        "smartrecruit-registry"
+    ],
+    "validation": {
+        "wheel_build": true,
+        "source_distribution_build": true,
+        "archive_allowlist": true,
+        "source_parity": true,
+        "independent_installation": true,
+        "dependency_consistency": true,
+        "historical_drift": true,
+        "monitoring": true,
+        "orchestration": true,
+        "registry_authorization_guard": true,
+        "dashboard_http_status": 200,
+        "dashboard_exceptions": 0,
+        "dashboard_navigation_options": 7,
+        "scientific_reports_loaded": 9,
+        "protected_resources": 26,
+        "scientific_integrity": true
+    },
+    "governance": {
+        "deployment_decision": "NO-GO",
+        "deployment_approved": false,
+        "automatic_retraining_allowed": false,
+        "automatic_promotion_allowed": false
+    },
+    "limitations": [
+        "Local Windows validation.",
+        "Linux CI validation remains pending.",
+        "Package not published to PyPI.",
+        "Distribution license remains pending.",
+        "Source distribution not independently installed.",
+        "Registry authorization tested without new registration.",
+        "Dashboard initial execution tested without all interactions.",
+        "No new live Gemini requests.",
+        "Historical monitoring without live production traffic.",
+        "Secret pattern scanning is not a comprehensive security audit."
+    ],
+    "final_distribution": {
+        "validated_at_utc": "2026-12-10T20:10:54.674065+00:00",
+        "packages": [
+            {
+                "filename": "smartrecruit_ai-2.1.0-py3-none-any.whl",
+                "size_bytes": 127008,
+                "sha256": "043c32cdbb05b283a60ec33d69fb3182cd64e51515ebc70cff2e8e452dc75e89"
+            },
+            {
+                "filename": "smartrecruit_ai-2.1.0.tar.gz",
+                "size_bytes": 124437,
+                "sha256": "9ea9bc31cab52d73285aa26e2f5f6c409860045aee1e0f06b5208087ebc32fe6"
+            }
+        ],
+        "runtime_files_identical": 60,
+        "metadata_headers_identical": true,
+        "dependencies_identical": true,
+        "entry_points_identical": true,
+        "updated_readme_included": true,
+        "secret_pattern_findings": 0,
+        "functional_equivalence": true,
+        "independently_reinstalled": false,
+        "published": false
+    },
+    "evidence_privacy": {
+        "xml_reports_sanitized": 4,
+        "local_path_references_removed": 6,
+        "remaining_detected_references": 0
+    }
+}

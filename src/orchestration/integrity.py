@@ -1,4 +1,4 @@
-﻿"""Integrity verification for protected academic artifacts."""
+"""Integrity verification for protected academic artifacts."""
 
 import hashlib
 
@@ -6,7 +6,10 @@ from pathlib import Path
 from types import MappingProxyType
 
 
-ROOT = Path(__file__).resolve().parents[2]
+from src.paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 EXPECTED_HASHES = MappingProxyType({
     "data/gold/development_processes.parquet":

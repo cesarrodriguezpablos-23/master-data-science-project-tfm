@@ -1,12 +1,17 @@
-﻿"""Construccion del dataset analitico Gold de SmartRecruit AI."""
+"""Construccion del dataset analitico Gold de SmartRecruit AI."""
 
 import json
-from pathlib import Path
 
 import pandas as pd
 
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 SILVER = ROOT / "data" / "silver"
 GOLD = ROOT / "data" / "gold"
 METRICS = ROOT / "reports" / "metrics"

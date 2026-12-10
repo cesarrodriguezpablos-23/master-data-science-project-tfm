@@ -23,7 +23,10 @@ from src.monitoring.alerts import (
 )
 
 
-ROOT = Path(__file__).resolve().parents[2]
+from src.paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 OUTPUT_ROOT = ROOT / "reports" / "monitoring"
 

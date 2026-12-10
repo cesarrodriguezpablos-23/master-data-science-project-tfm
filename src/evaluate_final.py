@@ -1,5 +1,4 @@
 import json
-from pathlib import Path
 
 import joblib
 import numpy as np
@@ -17,17 +16,34 @@ from sklearn.metrics import (
     roc_curve,
 )
 
-from split_data import (
-    load_data,
-    temporal_split,
-    FEATURE_COLUMNS,
-    TARGET,
-)
+if __package__:
+    from .split_data import (
+        load_data,
+        temporal_split,
+        FEATURE_COLUMNS,
+        TARGET,
+    )
+else:
+    from split_data import (
+        load_data,
+        temporal_split,
+        FEATURE_COLUMNS,
+        TARGET,
+    )
 
-from train_models import calculate_metrics
+if __package__:
+    from .train_models import calculate_metrics
+else:
+    from train_models import calculate_metrics
 
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 METRICS_DIR = ROOT / "reports" / "metrics"
 

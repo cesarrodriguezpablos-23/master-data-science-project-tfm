@@ -1,7 +1,6 @@
-﻿"""Analisis exploratorio reproducible de SmartRecruit AI."""
+"""Analisis exploratorio reproducible de SmartRecruit AI."""
 
 import json
-from pathlib import Path
 
 import matplotlib
 
@@ -12,7 +11,13 @@ import pandas as pd
 import seaborn as sns
 
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 SILVER = ROOT / "data" / "silver"
 FIGURES = ROOT / "reports" / "figures"
 METRICS = ROOT / "reports" / "metrics"

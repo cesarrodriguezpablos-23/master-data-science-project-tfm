@@ -1430,3 +1430,19 @@ transparencia y responsabilidad.
 [Consultar la auditoria de seguridad y calidad](docs/evidencias/mlops/07_security/security_audit.md)
 
 [Consultar la validacion integral MLOps](docs/evidencias/mlops/08_final_validation/validation.md)
+
+## Python Packaging and Distribution
+
+SmartRecruit AI V2 includes an installable Python package
+with five console entry points, centralized workspace
+configuration and independent installation validation.
+
+- Package version: 2.1.0.
+- Distribution formats: Wheel and Source Distribution.
+- Full local test suite: 629 passed, 1 skipped.
+- Global local coverage: 54.39%.
+- Independent local coverage: 52.47%.
+- Scientific deployment decision: NO-GO.
+
+See the [Python Packaging technical guide](docs/mlops/python_packaging.md)
+and [validation evidence](docs/evidencias/mlops_maturity/02_packaging/packaging_validation.json).

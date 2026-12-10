@@ -1,11 +1,16 @@
-﻿"""Validacion de la poblacion de estudio de SmartRecruit AI."""
+"""Validacion de la poblacion de estudio de SmartRecruit AI."""
 
-from pathlib import Path
 
 import pandas as pd
 
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 BRONZE = ROOT / "data" / "bronze"
 
 

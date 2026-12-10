@@ -1,14 +1,19 @@
-﻿"""Adquisicion reproducible del dataset JTH para SmartRecruit AI."""
+"""Adquisicion reproducible del dataset JTH para SmartRecruit AI."""
 
 import hashlib
 import json
 from datetime import datetime, timezone
-from pathlib import Path
 
 import requests
 
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 BRONZE = ROOT / "data" / "bronze"
 
 RECORD_ID = "21390581"

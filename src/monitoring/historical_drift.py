@@ -1,4 +1,4 @@
-﻿"""Reproduce historical drift analysis for experiment B."""
+"""Reproduce historical drift analysis for experiment B."""
 
 import argparse
 import hashlib
@@ -19,7 +19,10 @@ from src.monitoring.drift import (
 )
 
 
-ROOT = Path(__file__).resolve().parents[2]
+from src.paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 EXPERIMENT = "B"
 

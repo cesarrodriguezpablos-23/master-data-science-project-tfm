@@ -2,7 +2,6 @@ import json
 import os
 import re
 import unicodedata
-from pathlib import Path
 
 from dotenv import load_dotenv
 from google import genai
@@ -13,6 +12,8 @@ from src.recruitment.llm_client import (
     build_http_options,
     generate_content,
 )
+
+from src.paths import resolve_workspace
 
 
 SYSTEM_PROMPT = """
@@ -148,7 +149,7 @@ def analyze_job(description, api_key=None):
         )
 
     load_dotenv(
-        dotenv_path=Path(__file__).resolve().parents[2] / ".env",
+        dotenv_path=resolve_workspace() / ".env",
         encoding="utf-8-sig",
     )
 

@@ -1,4 +1,4 @@
-﻿"""MLflow registry for the SmartRecruit academic reference model."""
+"""MLflow registry for the SmartRecruit academic reference model."""
 
 import argparse
 import hashlib
@@ -20,7 +20,10 @@ from sklearn.pipeline import Pipeline
 from src.model_quality_gate import evaluate_quality_gate
 
 
-ROOT = Path(__file__).resolve().parents[1]
+from src.paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 MODEL_NAME = "SmartRecruit_AI_RandomForest"
 

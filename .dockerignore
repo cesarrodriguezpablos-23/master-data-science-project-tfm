@@ -29,3 +29,8 @@ reports/orchestration/
 .ruff_cache/
 ci-artifacts/
 htmlcov/
+
+# Python packaging artifacts
+build/
+dist/
+*.egg-info/

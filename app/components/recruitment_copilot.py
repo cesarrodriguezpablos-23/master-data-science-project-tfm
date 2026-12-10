@@ -1,5 +1,5 @@
 import json
-from pathlib import Path
+from src.paths import resolve_workspace
 
 import pandas as pd
 import streamlit as st
@@ -287,7 +287,7 @@ def render():
 
 
         demo_path = (
-            Path(__file__).resolve().parents[2]
+            resolve_workspace()
             / "docs/demo/analisis_oferta_demo.json"
         )
 

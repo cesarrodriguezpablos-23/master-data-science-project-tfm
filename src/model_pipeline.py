@@ -9,10 +9,16 @@ from sklearn.preprocessing import StandardScaler
 
 from xgboost import XGBClassifier
 
-from split_data import (
-    NUMERIC_FEATURES,
-    CATEGORICAL_FEATURES,
-)
+if __package__:
+    from .split_data import (
+        NUMERIC_FEATURES,
+        CATEGORICAL_FEATURES,
+    )
+else:
+    from split_data import (
+        NUMERIC_FEATURES,
+        CATEGORICAL_FEATURES,
+    )
 
 
 RANDOM_STATE = 42

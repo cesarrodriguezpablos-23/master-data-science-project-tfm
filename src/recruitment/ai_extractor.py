@@ -2,6 +2,7 @@ import json
 import os
 
 from dotenv import load_dotenv
+from src.paths import resolve_workspace
 from google import genai
 from google.genai import types
 
@@ -28,7 +29,7 @@ def extract_gemini(
             "La descripcion debe tener entre 30 y 20000 caracteres."
         )
 
-    load_dotenv()
+    load_dotenv(dotenv_path=resolve_workspace() / ".env")
 
     key = (
         api_key

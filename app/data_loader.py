@@ -1,4 +1,4 @@
-﻿"""Load aggregate research reports for SmartRecruit AI."""
+"""Load aggregate research reports for SmartRecruit AI."""
 
 import json
 from pathlib import Path
@@ -6,10 +6,13 @@ from pathlib import Path
 import streamlit as st
 
 
-ROOT = Path(__file__).resolve().parents[1]
+from src.paths import resolve_workspace, resolve_assets
+
+
+ROOT = resolve_workspace()
 METRICS_DIR = ROOT / "reports" / "metrics"
 FIGURES_DIR = ROOT / "reports" / "figures"
-ASSETS_DIR = ROOT / "app" / "assets"
+ASSETS_DIR = resolve_assets()
 
 REQUIRED_REPORTS = (
     "eda_summary.json",

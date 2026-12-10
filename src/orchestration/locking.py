@@ -1,4 +1,4 @@
-﻿"""Cross-platform exclusive orchestration process lock."""
+"""Cross-platform exclusive orchestration process lock."""
 
 import errno
 import os
@@ -7,7 +7,10 @@ from contextlib import contextmanager
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[2]
+from src.paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 DEFAULT_LOCK_PATH = (
     ROOT

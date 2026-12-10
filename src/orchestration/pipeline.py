@@ -1,4 +1,4 @@
-﻿"""Executable academic MLOps orchestration pipeline."""
+"""Executable academic MLOps orchestration pipeline."""
 
 import argparse
 import json
@@ -19,7 +19,10 @@ from src.orchestration.tasks import (
 from src.monitoring.pipeline import write_json
 
 
-ROOT = Path(__file__).resolve().parents[2]
+from src.paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 OUTPUT_ROOT = ROOT / "reports" / "orchestration"
 

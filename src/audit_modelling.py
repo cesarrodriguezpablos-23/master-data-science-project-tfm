@@ -1,8 +1,13 @@
-from pathlib import Path
 
 import pandas as pd
 
-path = Path("data/gold/development_processes.parquet")
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+path = resolve_workspace() / "data/gold/development_processes.parquet"
 
 df = pd.read_parquet(path)
 

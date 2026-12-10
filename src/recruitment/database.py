@@ -1,10 +1,13 @@
-﻿import sqlite3
+import sqlite3
 from pathlib import Path
 from contextlib import contextmanager
 
 
+from src.paths import resolve_workspace
+
+
 DB_PATH = (
-    Path(__file__).resolve().parents[2]
+    resolve_workspace()
     / "data"
     / "recruitment"
     / "talent_pool.db"

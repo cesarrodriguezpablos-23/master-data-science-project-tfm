@@ -1,0 +1,142 @@
+{
+    "schema_version": "1.0.0",
+    "policy_version": "1.0.0",
+    "generated_at_utc": "2026-12-10T19:56:00.837581+00:00",
+    "policy": {
+        "min_attempts": 20,
+        "error_warning": 5.0,
+        "error_critical": 15.0,
+        "latency_warning_ms": 15000.0,
+        "latency_critical_ms": 45000.0,
+        "retry_warning": 10.0,
+        "retry_critical": 30.0,
+        "fallback_warning": 20.0,
+        "fallback_critical": 50.0,
+        "drift_warning": 0.25,
+        "drift_critical": 0.5,
+        "target_warning": 0.1,
+        "target_critical": 0.2
+    },
+    "status": "critical",
+    "data_complete": false,
+    "alert_count": 4,
+    "critical_count": 3,
+    "warning_count": 1,
+    "operational": {
+        "scope": "provider_attempts",
+        "status": "insufficient_data",
+        "total_attempts": 0,
+        "data_complete": false,
+        "alerts": []
+    },
+    "historical": {
+        "train_vs_validation": {
+            "scope": "train_vs_validation",
+            "status": "critical",
+            "data_complete": true,
+            "insufficient_feature_count": 0,
+            "alerts": [
+                {
+                    "code": "FEATURE_DRIFT",
+                    "scope": "train_vs_validation",
+                    "severity": "critical",
+                    "observed_value": 0.5,
+                    "trigger_threshold": 0.5,
+                    "unit": "proportion",
+                    "recommendation": "Review historical feature distributions.",
+                    "human_review_required": true
+                },
+                {
+                    "code": "TARGET_PREVALENCE_SHIFT",
+                    "scope": "train_vs_validation",
+                    "severity": "critical",
+                    "observed_value": 0.21814623376963693,
+                    "trigger_threshold": 0.2,
+                    "unit": "proportion",
+                    "recommendation": "Review historical target prevalence.",
+                    "human_review_required": true
+                }
+            ]
+        },
+        "train_vs_test": {
+            "scope": "train_vs_test",
+            "status": "critical",
+            "data_complete": true,
+            "insufficient_feature_count": 0,
+            "alerts": [
+                {
+                    "code": "FEATURE_DRIFT",
+                    "scope": "train_vs_test",
+                    "severity": "critical",
+                    "observed_value": 0.625,
+                    "trigger_threshold": 0.5,
+                    "unit": "proportion",
+                    "recommendation": "Review historical feature distributions.",
+                    "human_review_required": true
+                },
+                {
+                    "code": "TARGET_PREVALENCE_SHIFT",
+                    "scope": "train_vs_test",
+                    "severity": "warning",
+                    "observed_value": 0.19566503467972254,
+                    "trigger_threshold": 0.1,
+                    "unit": "proportion",
+                    "recommendation": "Review historical target prevalence.",
+                    "human_review_required": true
+                }
+            ]
+        }
+    },
+    "alerts": [
+        {
+            "code": "FEATURE_DRIFT",
+            "scope": "train_vs_test",
+            "severity": "critical",
+            "observed_value": 0.625,
+            "trigger_threshold": 0.5,
+            "unit": "proportion",
+            "recommendation": "Review historical feature distributions.",
+            "human_review_required": true
+        },
+        {
+            "code": "FEATURE_DRIFT",
+            "scope": "train_vs_validation",
+            "severity": "critical",
+            "observed_value": 0.5,
+            "trigger_threshold": 0.5,
+            "unit": "proportion",
+            "recommendation": "Review historical feature distributions.",
+            "human_review_required": true
+        },
+        {
+            "code": "TARGET_PREVALENCE_SHIFT",
+            "scope": "train_vs_validation",
+            "severity": "critical",
+            "observed_value": 0.21814623376963693,
+            "trigger_threshold": 0.2,
+            "unit": "proportion",
+            "recommendation": "Review historical target prevalence.",
+            "human_review_required": true
+        },
+        {
+            "code": "TARGET_PREVALENCE_SHIFT",
+            "scope": "train_vs_test",
+            "severity": "warning",
+            "observed_value": 0.19566503467972254,
+            "trigger_threshold": 0.1,
+            "unit": "proportion",
+            "recommendation": "Review historical target prevalence.",
+            "human_review_required": true
+        }
+    ],
+    "historical_alerts_are_live_incidents": false,
+    "raw_data_included": false,
+    "personal_data_included": false,
+    "automatic_retraining_allowed": false,
+    "automatic_promotion_allowed": false,
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO",
+    "human_review_required": true,
+    "monitoring_run_id": "4c090bc0ac9a4a47a2a78fc4c0e6ea1f",
+    "synthetic_operational_data": false
+}

@@ -1,5 +1,4 @@
 import json
-from pathlib import Path
 from time import perf_counter
 
 import joblib
@@ -19,22 +18,44 @@ from sklearn.metrics import (
     roc_auc_score,
 )
 
-from split_data import (
-    load_data,
-    temporal_split,
-    FEATURE_COLUMNS,
-    EXPERIMENTS,
-    TARGET,
-)
+if __package__:
+    from .split_data import (
+        load_data,
+        temporal_split,
+        FEATURE_COLUMNS,
+        EXPERIMENTS,
+        TARGET,
+    )
+else:
+    from split_data import (
+        load_data,
+        temporal_split,
+        FEATURE_COLUMNS,
+        EXPERIMENTS,
+        TARGET,
+    )
 
-from model_pipeline import (
-    build_models,
-    build_pipeline,
-    RANDOM_STATE,
-)
+if __package__:
+    from .model_pipeline import (
+        build_models,
+        build_pipeline,
+        RANDOM_STATE,
+    )
+else:
+    from model_pipeline import (
+        build_models,
+        build_pipeline,
+        RANDOM_STATE,
+    )
 
 
-ROOT = Path(__file__).resolve().parents[1]
+if __package__:
+    from .paths import resolve_workspace
+else:
+    from paths import resolve_workspace
+
+
+ROOT = resolve_workspace()
 
 METRICS_DIR = ROOT / "reports" / "metrics"
 
