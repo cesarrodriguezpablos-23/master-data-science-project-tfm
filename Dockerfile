@@ -32,7 +32,7 @@ COPY --from=builder /opt/venv /opt/venv
 
 COPY --chown=10001:10001 . .
 
-RUN mkdir -p data/bronze data/silver data/gold data/recruitment models \
+RUN mkdir -p data/bronze data/silver data/gold data/recruitment models logs reports/monitoring \
     && chown -R 10001:10001 /app
 
 USER smartrecruit

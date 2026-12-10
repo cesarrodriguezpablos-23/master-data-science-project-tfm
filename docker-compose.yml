@@ -11,12 +11,15 @@ services:
       - .env
     environment:
       PYTHONUNBUFFERED: "1"
+      SMARTRECRUIT_MONITORING_LOG: "/app/logs/operations.jsonl"
     volumes:
       - ./data/bronze:/app/data/bronze:ro
       - ./data/silver:/app/data/silver:ro
       - ./data/gold:/app/data/gold:ro
       - ./data/recruitment:/app/data/recruitment
       - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./reports/monitoring:/app/reports/monitoring
     restart: unless-stopped
     security_opt:
       - no-new-privileges:true

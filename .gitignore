@@ -41,3 +41,8 @@ ci-results.xml
 htmlcov/
 ci-artifacts/
 .ruff_cache/
+
+# Monitoring runtime artifacts
+logs/
+reports/monitoring/*
+!reports/monitoring/.gitkeep

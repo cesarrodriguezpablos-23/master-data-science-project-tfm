@@ -1,0 +1,165 @@
+{
+    "schema_version": "1.0.0",
+    "generated_at_utc": "2026-12-10T00:45:49.528160+00:00",
+    "metric_scope": "provider_attempts",
+    "data_available": true,
+    "files_read": 1,
+    "invalid_lines": 0,
+    "period_start_utc": "2026-12-10T00:45:33.175546+00:00",
+    "period_end_utc": "2026-12-10T00:45:33.282074+00:00",
+    "overall": {
+        "total_attempts": 100,
+        "successful_attempts": 80,
+        "failed_attempts": 20,
+        "retry_attempts": 15,
+        "fallback_attempts": 30,
+        "success_rate_percent": 80.0,
+        "error_rate_percent": 20.0,
+        "retry_rate_percent": 15.0,
+        "fallback_rate_percent": 30.0,
+        "latency_ms": {
+            "mean": 25750.0,
+            "min": 1000.0,
+            "max": 50500.0,
+            "p50": 25750.0,
+            "p95": 48025.0,
+            "p99": 50005.0
+        },
+        "successful_latency_ms": {
+            "mean": 30750.0,
+            "min": 11000.0,
+            "max": 50500.0,
+            "p50": 30750.0,
+            "p95": 48525.0,
+            "p99": 50105.0
+        },
+        "error_codes": {
+            "503": 20
+        }
+    },
+    "by_model": {
+        "gemini-3.5-flash": {
+            "total_attempts": 70,
+            "successful_attempts": 50,
+            "failed_attempts": 20,
+            "retry_attempts": 15,
+            "fallback_attempts": 0,
+            "success_rate_percent": 71.4286,
+            "error_rate_percent": 28.5714,
+            "retry_rate_percent": 21.4286,
+            "fallback_rate_percent": 0.0,
+            "latency_ms": {
+                "mean": 18250.0,
+                "min": 1000.0,
+                "max": 35500.0,
+                "p50": 18250.0,
+                "p95": 33775.0,
+                "p99": 35155.0
+            },
+            "successful_latency_ms": {
+                "mean": 23250.0,
+                "min": 11000.0,
+                "max": 35500.0,
+                "p50": 23250.0,
+                "p95": 34275.0,
+                "p99": 35255.0
+            },
+            "error_codes": {
+                "503": 20
+            }
+        },
+        "gemini-3.5-flash-lite": {
+            "total_attempts": 30,
+            "successful_attempts": 30,
+            "failed_attempts": 0,
+            "retry_attempts": 0,
+            "fallback_attempts": 30,
+            "success_rate_percent": 100.0,
+            "error_rate_percent": 0.0,
+            "retry_rate_percent": 0.0,
+            "fallback_rate_percent": 100.0,
+            "latency_ms": {
+                "mean": 43250.0,
+                "min": 36000.0,
+                "max": 50500.0,
+                "p50": 43250.0,
+                "p95": 49775.0,
+                "p99": 50355.0
+            },
+            "successful_latency_ms": {
+                "mean": 43250.0,
+                "min": 36000.0,
+                "max": 50500.0,
+                "p50": 43250.0,
+                "p95": 49775.0,
+                "p99": 50355.0
+            },
+            "error_codes": {}
+        }
+    },
+    "by_operation": {
+        "analyze_job": {
+            "total_attempts": 60,
+            "successful_attempts": 40,
+            "failed_attempts": 20,
+            "retry_attempts": 15,
+            "fallback_attempts": 0,
+            "success_rate_percent": 66.6667,
+            "error_rate_percent": 33.3333,
+            "retry_rate_percent": 25.0,
+            "fallback_rate_percent": 0.0,
+            "latency_ms": {
+                "mean": 15750.0,
+                "min": 1000.0,
+                "max": 30500.0,
+                "p50": 15750.0,
+                "p95": 29025.0,
+                "p99": 30205.0
+            },
+            "successful_latency_ms": {
+                "mean": 20750.0,
+                "min": 11000.0,
+                "max": 30500.0,
+                "p50": 20750.0,
+                "p95": 29525.0,
+                "p99": 30305.0
+            },
+            "error_codes": {
+                "503": 20
+            }
+        },
+        "generate_interview": {
+            "total_attempts": 40,
+            "successful_attempts": 40,
+            "failed_attempts": 0,
+            "retry_attempts": 0,
+            "fallback_attempts": 30,
+            "success_rate_percent": 100.0,
+            "error_rate_percent": 0.0,
+            "retry_rate_percent": 0.0,
+            "fallback_rate_percent": 75.0,
+            "latency_ms": {
+                "mean": 40750.0,
+                "min": 31000.0,
+                "max": 50500.0,
+                "p50": 40750.0,
+                "p95": 49525.0,
+                "p99": 50305.0
+            },
+            "successful_latency_ms": {
+                "mean": 40750.0,
+                "min": 31000.0,
+                "max": 50500.0,
+                "p50": 40750.0,
+                "p95": 49525.0,
+                "p99": 50305.0
+            },
+            "error_codes": {}
+        }
+    },
+    "raw_events_included": false,
+    "personal_data_included": false,
+    "deployment_approved": false,
+    "monitoring_run_id": "44adb759da594ab089db5be5f16b9b9c",
+    "synthetic_operational_data": true
+}

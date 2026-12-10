@@ -19,3 +19,12 @@ mlflow.db
 **/*.db
 **/*.sqlite
 **/*.sqlite3
+
+# Monitoring and quality runtime artifacts
+logs/
+reports/monitoring/
+.coverage
+.coverage.*
+.ruff_cache/
+ci-artifacts/
+htmlcov/

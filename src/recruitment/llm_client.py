@@ -9,6 +9,11 @@ import httpx
 
 from google.genai import errors, types
 
+from src.monitoring.event_store import (
+    record_event,
+    sanitize_event,
+)
+
 
 logger = logging.getLogger(__name__)
 logger.setLevel(logging.INFO)
@@ -72,6 +77,7 @@ def _log_event(
     elapsed,
     error_code=None,
     error_type=None,
+    fallback=False,
 ):
     event = {
         "event": "llm_request",
@@ -82,6 +88,7 @@ def _log_event(
         "latency_ms": round(elapsed * 1000, 2),
         "error_code": error_code,
         "error_type": error_type,
+        "fallback": fallback,
     }
 
     level = (
@@ -92,8 +99,15 @@ def _log_event(
 
     logger.log(
         level,
-        json.dumps(event, ensure_ascii=True),
+        json.dumps(sanitize_event(event), ensure_ascii=True),
     )
+
+    try:
+        record_event(event)
+    except Exception:
+        logger.warning(
+            "Operational monitoring write failed."
+        )
 
 
 def generate_content(
@@ -152,6 +166,7 @@ def generate_content(
                     attempt=attempt,
                     status="success",
                     elapsed=time.perf_counter() - started,
+                    fallback=current_model != primary,
                 )
 
                 return response
@@ -178,6 +193,7 @@ def generate_content(
                     elapsed=time.perf_counter() - started,
                     error_code=code,
                     error_type=type(exc).__name__,
+                    fallback=current_model != primary,
                 )
 
                 if code not in FALLBACK_CODES:

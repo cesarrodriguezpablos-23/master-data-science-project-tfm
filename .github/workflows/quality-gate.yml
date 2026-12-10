@@ -53,6 +53,8 @@ jobs:
           test ! -f .env
           test ! -f data/gold/development_processes.parquet
           test ! -f mlflow.db
+          test ! -f logs/operations.jsonl
+          test ! -f logs/docker_validation_synthetic.jsonl
           test ! -f models/B_random_forest_tuned.joblib
 
       - name: Static code analysis
@@ -71,6 +73,13 @@ jobs:
             tests/test_model_quality_gate.py \
             tests/test_model_registry.py \
             tests/test_registry_integration.py \
+            tests/test_monitoring.py \
+            tests/test_operational_metrics.py \
+            tests/test_drift.py \
+            tests/test_historical_drift.py \
+            tests/test_alerts.py \
+            tests/test_monitoring_robustness.py \
+            tests/test_monitoring_pipeline.py \
             -q \
             --cov=src \
             --cov=app \
@@ -141,6 +150,14 @@ jobs:
       - name: Validate container dependencies
         run: docker exec smartrecruit-ci python -m pip check
 
+      - name: Validate monitoring runtime
+        run: |
+          docker exec smartrecruit-ci python -m src.monitoring.pipeline --help
+          docker exec smartrecruit-ci test -w /app/logs
+          docker exec smartrecruit-ci test -w /app/reports/monitoring
+          docker exec smartrecruit-ci test ! -f /app/logs/operations.jsonl
+          docker exec smartrecruit-ci test ! -f /app/logs/docker_validation_synthetic.jsonl
+
       - name: Run independent tests inside Docker
         run: |
           docker exec smartrecruit-ci python -m pytest \
@@ -150,6 +167,13 @@ jobs:
             tests/test_model_quality_gate.py \
             tests/test_model_registry.py \
             tests/test_registry_integration.py \
+            tests/test_monitoring.py \
+            tests/test_operational_metrics.py \
+            tests/test_drift.py \
+            tests/test_historical_drift.py \
+            tests/test_alerts.py \
+            tests/test_monitoring_robustness.py \
+            tests/test_monitoring_pipeline.py \
             -q
 
       - name: Collect Docker evidence
