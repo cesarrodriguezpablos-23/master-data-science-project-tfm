@@ -1,16 +1,20 @@
 # SmartRecruit AI V2
 
-### Research Analytics | Generative AI | Recruitment Copilot
+### Data Engineering | Machine Learning | Generative AI | MLOps
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E)
 ![MLflow](https://img.shields.io/badge/MLflow-59%20runs-0194E2)
-![Tests](https://img.shields.io/badge/Tests-124%20passed-success)
+![Tests](https://img.shields.io/badge/Tests-598%20cases-success)
 ![Status](https://img.shields.io/badge/Status-Academic%20MVP-0D9488)
 ![Gemini](https://img.shields.io/badge/Generative%20AI-Gemini-4285F4)
 ![SQLite](https://img.shields.io/badge/Database-SQLite-003B57)
 ![Production](https://img.shields.io/badge/Production-NO--GO-red)
+![Docker](https://img.shields.io/badge/Docker-Validated-2496ED)
+![MLOps](https://img.shields.io/badge/MLOps-Implemented-7C3AED)
+![LLMOps](https://img.shields.io/badge/LLMOps-Resilient-0D9488)
+![CI](https://github.com/cesarrodriguezpablos-23/master-data-science-project-tfm/actions/workflows/quality-gate.yml/badge.svg?branch=feature%2Fmlops)
 
 **Autor:** Cesar Rodriguez Pablos
 
@@ -20,7 +24,11 @@
 
 **Ano:** 2026
 
-**Version:** 2.0.0-academic
+**Version original:** 2.0.0-academic
+
+**Ampliacion:** Infraestructura MLOps y LLMOps
+
+**Estado:** Prototipo academico validado en Windows y Docker Linux
 
 ---
 
@@ -30,7 +38,7 @@ SmartRecruit AI V2 es un prototipo academico de Ciencia
 de Datos e Inteligencia Artificial aplicado al ambito
 de la seleccion de perfiles tecnologicos.
 
-El proyecto integra dos lineas complementarias:
+El proyecto integra tres lineas complementarias:
 
 ### Research Analytics
 
@@ -55,8 +63,25 @@ El proyecto integra dos lineas complementarias:
 - Generacion de informes PDF.
 - Gestion de vacantes.
 
-Ambas lineas se integran en una aplicacion web
-desarrollada con Streamlit.
+### MLOps y LLMOps
+
+- Contenerizacion mediante Docker y Docker Compose.
+- Integracion continua mediante GitHub Actions.
+- Cliente generativo con reintentos y fallback.
+- Registro y versionado de modelos con MLflow.
+- Quality Gates cientificos y operativos.
+- Monitorizacion de errores, latencias y disponibilidad.
+- Deteccion de drift historico.
+- Politicas de alertas configurables.
+- Orquestacion mediante un DAG ligero.
+- Automatizacion con Windows Task Scheduler.
+- Verificacion de integridad mediante SHA-256.
+- Persistencia de informes y evidencias reproducibles.
+
+Las dos lineas funcionales se integran en una aplicacion
+web desarrollada con Streamlit. La infraestructura MLOps
+proporciona soporte transversal de calidad, trazabilidad,
+monitorizacion y automatizacion.
 
 El modelo predictivo historico no se utiliza para
 clasificar candidatos ni generar recomendaciones
@@ -90,7 +115,14 @@ individuales de contratacion.
 | Registros MLflow | 59 |
 | Procesos de evaluacion final | 860 |
 | Iteraciones bootstrap | 1000 |
-| Pruebas automatizadas superadas | 124 |
+| Casos de prueba automatizados | 598 |
+| Pruebas superadas en Windows | 597 |
+| Pruebas superadas en Docker Linux | 595 |
+| Pruebas independientes superadas en CI local | 565 |
+| Nuevos casos de prueba respecto al TFM original | 474 |
+| Artefactos originales protegidos por SHA-256 | 8 |
+| Cobertura del modulo de orquestacion en Windows | 97% |
+| Modelo registrado en MLflow | 1 version academica |
 | Modulos del frontal | 7 |
 | Pruebas especificas del asistente | 51 |
 | Perfiles ficticios de demostracion | 3 |
@@ -225,6 +257,25 @@ repositorio.
 ---
 
 ## 7. Arquitectura del proyecto
+
+### Arquitectura integral actualizada
+
+[Consultar el diagrama completo de arquitectura MLOps](docs/architecture/architecture.md)
+
+La arquitectura actual incorpora ocho dominios:
+
+| Dominio | Responsabilidad |
+|---|---|
+| Data Engineering | Adquisicion, calidad y capas Bronze, Silver y Gold |
+| Machine Learning | Entrenamiento, evaluacion e incertidumbre |
+| Aplicacion | Dashboard Streamlit y asistencia documental |
+| LLMOps | Resiliencia y control de llamadas generativas |
+| Monitoring | Metricas operativas, drift y alertas |
+| Orquestacion | DAG, integridad y automatizacion |
+| Infraestructura | Docker, GitHub Actions y pruebas |
+| Gobernanza | Restricciones cientificas y supervision humana |
+
+### Arquitectura cientifica original
 
     Fuente JTH - Zenodo
             |
@@ -578,9 +629,25 @@ a Gemini.
 | Generacion de informes | ReportLab |
 | Configuracion segura | python-dotenv |
 | Deteccion de duplicados | SHA-256 |
+| Contenerizacion | Docker, Docker Compose |
+| Integracion continua | GitHub Actions |
+| Calidad de codigo | Ruff, compileall |
+| Cobertura | pytest-cov |
+| Registro de modelos | MLflow Model Registry |
+| Resiliencia generativa | Google Gen AI SDK, httpx |
+| Monitorizacion | JSONL, logging, SciPy |
+| Deteccion de drift | Kolmogorov-Smirnov, Total Variation |
+| Orquestacion | Python DAG, pathlib, dataclasses |
+| Automatizacion | PowerShell, Windows Task Scheduler |
+| Concurrencia | msvcrt, fcntl |
+| Arquitectura documentada | Mermaid |
 
-Las versiones concretas de las dependencias se
-encuentran en requirements-lock.txt.
+Las dependencias se gestionan mediante:
+
+- requirements.txt: dependencias principales.
+- requirements-lock.txt: entorno Windows bloqueado.
+- requirements-docker.txt: entorno Linux del contenedor.
+- requirements-dev.txt: herramientas de calidad y pruebas.
 
 ---
 
@@ -611,10 +678,28 @@ encuentran en requirements-lock.txt.
             metrics/
         src/
             recruitment/
+            monitoring/
+            orchestration/
+            model_quality_gate.py
+            model_registry.py
+            audit_registry.py
         tests/
             test_project.py
             test_frontend.py
             test_recruitment.py
+        scripts/
+            run_mlops_pipeline.ps1
+            register_mlops_task.ps1
+            unregister_mlops_task.ps1
+        .github/
+            workflows/
+                quality-gate.yml
+        Dockerfile
+        docker-compose.yml
+        .dockerignore
+        ruff.toml
+        requirements-docker.txt
+        requirements-dev.txt
         .gitignore
         .env.example
         requirements.txt
@@ -656,9 +741,24 @@ se encuentran disponibles en el repositorio.
 
 ### Instalar dependencias
 
+Actualizar pip:
+
     python -m pip install --upgrade pip
 
+Windows:
+
     python -m pip install -r requirements-lock.txt
+
+Linux, utilizando las dependencias del contenedor:
+
+    python -m pip install -r requirements-docker.txt
+
+Herramientas de desarrollo:
+
+    python -m pip install -r requirements-dev.txt
+
+La instalacion nativa en Linux y macOS no dispone de
+una validacion integral equivalente a Docker Linux.
 
 ### Configurar Gemini
 
@@ -674,7 +774,8 @@ En Windows PowerShell:
 Configurar dentro del archivo .env:
 
     GEMINI_API_KEY=TU_CLAVE_PRIVADA
-    GEMINI_MODEL=gemini-2.5-flash
+    GEMINI_MODEL=gemini-3.5-flash
+    GEMINI_FALLBACK_MODEL=gemini-3.5-flash-lite
 
 El archivo .env esta excluido del control de versiones.
 
@@ -700,8 +801,41 @@ los datos originales ni entrenar los modelos.
 El archivo de dependencias bloqueadas se ha generado
 y validado en Windows con Python 3.12.10.
 
-La compatibilidad completa con otros sistemas operativos
-no se ha verificado experimentalmente.
+La ampliacion MLOps se ha validado en Windows y en
+contenedores Linux con Python 3.12.10.
+
+### Ejecutar mediante Docker
+
+Crear previamente el archivo .env desde .env.example.
+
+Para el entorno completo, disponer de los datos y modelos
+locales generados mediante el pipeline cientifico.
+
+    docker compose config --quiet
+    docker compose build smartrecruit
+    docker compose up -d
+    docker compose ps
+
+Abrir:
+
+http://127.0.0.1:8510
+
+Consultar el estado:
+
+    docker compose logs --tail 50 smartrecruit
+
+Detener el entorno:
+
+    docker compose down
+
+Docker utiliza una imagen multietapa, dependencias
+bloqueadas, usuario no root y comprobacion de salud.
+
+Los datos cientificos y modelos se montan en modo
+de solo lectura. SQLite, registros operativos e
+informes utilizan almacenamiento persistente.
+
+No se incluyen credenciales en la imagen.
 
 ---
 
@@ -709,6 +843,17 @@ no se ha verificado experimentalmente.
 
 Los siguientes comandos permiten reconstruir
 el pipeline desde los datos originales.
+
+IMPORTANTE: realizar la reconstruccion en una copia
+independiente del proyecto. Algunos comandos regeneran
+informes cientificos y modelos.
+
+La orquestacion MLOps protege los ocho artefactos
+originales mediante hashes SHA-256. Una reconstruccion
+puede producir archivos con hashes diferentes.
+
+No ejecutar el entrenamiento como parte de una
+comprobacion operativa periodica.
 
 ### Fase 1 - Adquisicion y preparacion
 
@@ -758,7 +903,38 @@ el hardware y el entorno utilizado.
 
 ## 18. Pruebas automatizadas
 
-SmartRecruit AI V2 dispone de 124 pruebas automatizadas.
+SmartRecruit AI V2 dispone actualmente de 598 casos
+de prueba automatizados.
+
+### Resultados de la ampliacion MLOps
+
+| Entorno | Superadas | Omitidas | Fallidas |
+|---|---:|---:|---:|
+| Windows completo | 597 | 1 | 0 |
+| Docker Linux completo | 595 | 3 | 0 |
+| Docker limpio independiente | 565 | 3 | 0 |
+| Orquestacion Windows | 172 | 1 | 0 |
+| Orquestacion Docker Linux | 170 | 3 | 0 |
+
+Las omisiones corresponden a diferencias de plataforma.
+
+La suite independiente contiene 568 casos de prueba.
+Los otros 30 requieren datos y modelos locales.
+
+GitHub Actions ha validado los dos trabajos del
+workflow actualizado en la ejecucion numero 6.
+
+- Python quality and independent tests: correcto.
+- Docker build and runtime validation: correcto.
+- Duracion total: 3 minutos y 40 segundos.
+- Artefactos generados: 2.
+
+[Consultar GitHub Actions](https://github.com/cesarrodriguezpablos-23/master-data-science-project-tfm/actions)
+
+### Resultados historicos del TFM original
+
+La entrega original disponia de 124 pruebas superadas.
+Se conserva a continuacion su desglose original.
 
 | Suite | Pruebas superadas |
 |---|---:|
@@ -813,6 +989,8 @@ Las pruebas de integracion generativa utilizan
 respuestas simuladas y no requieren una API key.
 
 ### Comprobaciones adicionales
+
+    python -m ruff check .
 
     python -m pip check
 
@@ -911,7 +1089,15 @@ libres de sesgos.
 | Evaluacion temporal | Completada |
 | Trazabilidad experimental | Implementada |
 | Frontal interactivo | Implementado |
-| Pruebas automatizadas | 124 superadas |
+| Pruebas automatizadas | 598 casos |
+| Docker | Validado |
+| Integracion continua | Validada |
+| Model Registry | Version academica registrada |
+| Monitoring y Data Drift | Implementados |
+| Orquestacion | Validada en Windows y Linux |
+| Scheduler bajo demanda | Validado |
+| Disparo horario automatico | Pendiente de observacion |
+| Quality Gate cientifico | 2 de 4 criterios |
 | Asistente generativo | Implementado |
 | Talent Pool SQLite | Implementado |
 | Informes PDF | Implementados |
@@ -988,6 +1174,14 @@ de comunicar tanto los resultados como sus limites.
 La segunda version complementa la investigacion
 mediante un asistente documental funcional.
 
+La ampliacion MLOps incorpora contenerizacion,
+integracion continua, resiliencia generativa, registro
+de modelos, monitorizacion y automatizacion.
+
+El proyecto evoluciona desde un prototipo academico
+hacia una infraestructura experimental reproducible
+con controles operativos y cientificos.
+
 La ampliacion no demuestra una mejora de la capacidad
 predictiva del modelo original.
 
@@ -997,7 +1191,204 @@ o despliegue en produccion.
 
 ---
 
-## 24. Referencias y atribucion
+## 24. Infraestructura MLOps y LLMOps
+
+[Consultar el manual de instalacion y reproduccion](docs/mlops/reproduction_guide.md)
+
+[Consultar la documentacion tecnica completa MLOps](docs/mlops/technical_documentation.md)
+
+### 24.1. Docker y reproducibilidad
+
+La aplicacion dispone de una imagen multietapa basada
+en Python 3.12.10, dependencias bloqueadas, usuario
+no privilegiado y comprobacion de salud.
+
+Se ha validado la persistencia de SQLite y de los
+informes generados por los pipelines.
+
+[Consultar evidencias Docker](docs/evidencias/mlops/01_docker/validacion.txt)
+
+### 24.2. Resiliencia generativa
+
+El cliente LLM centraliza las llamadas a Gemini.
+
+Incluye:
+
+- Modelo principal y modelo alternativo configurable.
+- Reintentos limitados con espera exponencial.
+- Gestion de errores HTTP y de transporte.
+- Presupuesto compartido de llamadas.
+- Registro sanitizado de operaciones.
+- Medicion de latencia por intento.
+
+La resiliencia operativa no garantiza la exactitud
+semantica de las respuestas generativas.
+
+[Consultar validacion LLMOps](docs/evidencias/mlops/02_llmops/validacion.txt)
+
+[Consultar pruebas reales del proveedor](docs/evidencias/mlops/02_llmops/validaciones_reales.md)
+
+### 24.3. Integracion continua
+
+GitHub Actions ejecuta dos trabajos dependientes:
+
+1. Calidad Python, compilacion y pruebas independientes.
+2. Construccion y validacion del contenedor Docker.
+
+La validacion no requiere credenciales, datos Gold,
+modelos entrenados ni bases de datos privadas.
+
+El proyecto no dispone de despliegue automatico
+a un entorno productivo.
+
+[Consultar evidencias CI](docs/evidencias/mlops/03_ci_cd/validacion.md)
+
+### 24.4. MLflow Model Registry
+
+| Propiedad | Valor |
+|---|---|
+| Modelo | SmartRecruit_AI_RandomForest |
+| Version | 1 |
+| Alias | academic_reference |
+| Estado tecnico | READY |
+| Trazabilidad | 59 ejecuciones retrospectivas |
+| Uso autorizado | Investigacion academica |
+| Despliegue productivo | NO-GO |
+
+Se ha comprobado la integridad del modelo y la
+equivalencia de sus predicciones sobre ejemplos
+sinteticos antes y despues del registro.
+
+El estado READY no constituye una autorizacion
+de despliegue productivo.
+
+[Consultar evidencias Model Registry](docs/evidencias/mlops/04_model_registry/validacion.md)
+
+### 24.5. Scientific Quality Gate
+
+| Criterio | Resultado |
+|---|---|
+| Average Precision superior al baseline | Superado |
+| Limite inferior del IC de mejora superior a cero | No superado |
+| ROC-AUC superior a 0.5 | Superado |
+| Brier Score igual o inferior al baseline | No superado |
+
+Resultado: 2 de 4 criterios.
+
+No se autoriza el uso del modelo para decisiones
+reales de contratacion.
+
+### 24.6. Monitoring y Data Drift
+
+La infraestructura registra eventos operativos
+sanitizados y genera indicadores agregados:
+
+- Tasa de errores.
+- Tasa de reintentos.
+- Uso del modelo alternativo.
+- Latencia media y percentiles.
+- Distribucion por modelo y operacion.
+
+El analisis historico utiliza las particiones del
+experimento B como referencia.
+
+| Comparacion | Variables con drift |
+|---|---:|
+| Train frente a validacion | 4 de 8 (50%) |
+| Train frente a test | 5 de 8 (62.5%) |
+
+| Particion | Tasa positiva |
+|---|---:|
+| Entrenamiento | 27.94% |
+| Validacion | 6.12% |
+| Test | 8.37% |
+
+El drift historico no demuestra concept drift
+ni constituye un incidente de produccion.
+
+Las alertas requieren interpretacion humana.
+
+Ejecutar monitorizacion:
+
+    python -m src.monitoring.pipeline
+
+[Consultar evidencias de monitorizacion](docs/evidencias/mlops/05_monitoring/validacion.md)
+
+### 24.7. Orquestacion y automatizacion
+
+El motor DAG ejecuta cuatro tareas:
+
+1. Validacion inicial de integridad.
+2. Monitorizacion.
+3. Scientific Quality Gate.
+4. Verificacion final de integridad.
+
+Las tareas dependientes de una tarea fallida
+se omiten de manera controlada.
+
+Ejecutar en Windows:
+
+    python -m src.orchestration.pipeline
+
+Ejecutar en Docker:
+
+    docker compose exec -T smartrecruit python -m src.orchestration.pipeline
+
+| Codigo de salida | Significado |
+|---|---|
+| 0 | Ejecucion tecnica completada |
+| 1 | Fallo de ejecucion o infraestructura |
+| 2 | Ejecucion bloqueada por concurrencia |
+
+La finalizacion tecnica no implica aprobacion
+cientifica del modelo.
+
+El programador de Windows permite configurar
+una ejecucion diaria a las 06:00, modificable.
+
+    powershell -NoProfile -File scripts/register_mlops_task.ps1
+
+La ejecucion bajo demanda se ha validado.
+El disparo horario automatico no se ha observado.
+
+No ejecutar simultaneamente la orquestacion
+desde Windows y Docker: el bloqueo cruzado
+entre ambos entornos no esta validado.
+
+[Consultar evidencias de orquestacion](docs/evidencias/mlops/06_orchestration/validacion.md)
+
+### 24.8. Proteccion de la entrega original
+
+La entrega original se conserva mediante la etiqueta:
+
+    v2.0-tfm-final
+
+Commit original:
+
+    9a1f7da2af57f4d5714c58d4df6abc87244218da
+
+La ampliacion verifica ocho artefactos mediante SHA-256:
+
+- Dataset Gold.
+- Modelo Random Forest seleccionado.
+- Seis informes cientificos originales.
+
+La ampliacion no modifica las conclusiones
+cientificas ni demuestra una mejora predictiva.
+
+### 24.9. Limitaciones operativas
+
+- No existe despliegue productivo autorizado.
+- No existe servicio distribuido de orquestacion.
+- No existe reentrenamiento automatico.
+- No existe promocion automatica de modelos.
+- No se ha validado el bloqueo cruzado Windows-Linux.
+- El Scheduler depende del equipo y de la sesion.
+- No existe auditoria externa integral de seguridad.
+- No existe evaluacion generativa externa.
+- No existe validacion de carga en produccion.
+
+## 25. Referencias y atribucion
 
 Romero, J., Millet, Y. y Behar, E. (2026).
 
@@ -1033,3 +1424,9 @@ Proyecto academico de Ciencia de Datos e Inteligencia Artificial.
 
 Desarrollado con criterios de reproducibilidad,
 transparencia y responsabilidad.
+
+---
+
+[Consultar la auditoria de seguridad y calidad](docs/evidencias/mlops/07_security/security_audit.md)
+
+[Consultar la validacion integral MLOps](docs/evidencias/mlops/08_final_validation/validation.md)
