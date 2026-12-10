@@ -1,0 +1,61 @@
+{
+  "project": "SmartRecruit AI V2",
+  "block": "04 - Executed exploratory data analysis",
+  "validation_date": "2026-12-10",
+  "branch": "feature/mlops-maturity",
+  "notebook": {
+    "path": "notebooks/01_smartrecruit_eda.ipynb",
+    "sha256": "a327b80bc018261d9e1d0ecdeb15309bf8ad23b638cf4b415c31333a795db357",
+    "size_bytes": 949314,
+    "total_cells": 36,
+    "markdown_cells": 20,
+    "code_cells": 16,
+    "executed_code_cells": 16,
+    "execution_errors": 0,
+    "execution_time_seconds": 6.91,
+    "figures": 13,
+    "html_outputs": 20,
+    "text_streams": 17,
+    "outputs_saved": true,
+    "format_validated": true
+  },
+  "scientific_reproduction": {
+    "development_cohort": "PASS",
+    "target_reconstruction": "PASS",
+    "class_distribution": "PASS",
+    "annual_positive_rate": "PASS",
+    "gold_schema": "PASS",
+    "experiment_a": "PASS",
+    "experiment_b": "PASS",
+    "original_overlap": "PASS",
+    "numerical_reproduction": "PASS",
+    "dataset_integrity": "PASS",
+    "overall_reproducibility": "PASS"
+  },
+  "privacy": {
+    "automated_audit": "PASS",
+    "verified_false_positives": 8,
+    "unresolved_findings": 0,
+    "false_positive_explanation": "Verified SHA256 prefixes truncated by Pandas to 46 characters.",
+    "image_integrity": "PASS",
+    "visual_rendering_sample": "PASS",
+    "exhaustive_visual_review": "NOT VERIFIED",
+    "comprehensive_privacy_certification": false
+  },
+  "integrity": {
+    "original_datasets_verified": 4,
+    "functional_source_changed": false,
+    "original_scientific_reports_changed": false,
+    "model_retrained": false,
+    "production_deployment_decision": "NO-GO"
+  },
+  "limitations": [
+    "Execution performed in the local Windows environment.",
+    "Original datasets must be available locally.",
+    "Automated privacy checks are not exhaustive.",
+    "Visual rendering verified from a representative screenshot.",
+    "Jupyter emitted non-blocking ZMQ and TCP warnings.",
+    "Remote CI validation remains pending."
+  ],
+  "local_validation": "PASS"
+}

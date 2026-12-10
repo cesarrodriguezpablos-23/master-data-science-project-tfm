@@ -1527,3 +1527,37 @@ are preserved.
 
 The project does not authorize autonomous employment
 decisions or automatic production model promotion.
+## Reproducible Exploratory Data Analysis
+
+SmartRecruit AI V2 includes an executed Jupyter
+notebook reproducing the original exploratory data
+analysis and temporal partitioning experiments.
+
+### Notebook and validation evidence
+
+- [Executed EDA notebook](notebooks/01_smartrecruit_eda.ipynb)
+- [Technical validation](docs/evidencias/mlops_maturity/04_eda/validacion.md)
+- [Machine-readable evidence](docs/evidencias/mlops_maturity/04_eda/eda_validation.json)
+
+| Validation indicator | Result |
+|---|---:|
+| Analytical sections | 19 |
+| Executed code cells | 16/16 |
+| Generated figures | 13 |
+| Scientific checks passed | 11/11 |
+| Execution errors | 0 |
+| Verified original datasets | 4/4 |
+| Unresolved automated privacy findings | 0 |
+
+The notebook includes saved outputs for direct
+inspection without requiring local execution.
+
+Re-execution requires the original datasets and
+the project Python environment.
+
+The analysis preserves the original scientific
+results and the NO-GO deployment decision.
+
+The notebook was validated locally. Automated
+privacy checks and representative visual inspection
+do not constitute an exhaustive privacy assessment.
