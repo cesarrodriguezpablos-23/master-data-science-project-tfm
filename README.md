@@ -1591,3 +1591,104 @@ See:
 
 - [Model serving documentation](docs/mlops/model_serving.md)
 - [Validation evidence](docs/evidencias/mlops_maturity/05_serving/validacion.md)
+
+## MLOps Maturity - Model Registry and Lifecycle
+
+This extension strengthens academic model governance,
+historical lineage, scientific model comparison and
+controlled model lifecycle management.
+
+### Registry components
+
+| Component | Responsibility |
+|---|---|
+| Baseline Registry | Retrospective baseline registration |
+| Champion/Challenger | Scientific model comparison |
+| Promotion Policy | Controlled promotion assessment |
+| Registry Lifecycle | Synthetic promotion and rollback |
+
+### Registered academic models
+
+| Model | Version | Alias |
+|---|---:|---|
+| SmartRecruit_AI_DummyBaseline | 1 | academic_baseline |
+| SmartRecruit_AI_RandomForest | 1 | academic_reference |
+
+Both models are registered for academic research only.
+
+### Scientific governance
+
+The Random Forest challenger improves Average Precision
+by 15.36 percent relative to the baseline, but its Brier
+Score deteriorates by 48.67 percent.
+
+The bootstrap confidence interval includes zero.
+
+- Scientific quality criteria satisfied: 2 of 4.
+- Academic promotion: REJECTED.
+- Academic reference recommendation: Dummy Baseline.
+- Production deployment: NO-GO.
+- Automatic promotion: disabled.
+- Human review: required.
+- Automated recruitment decisions: not authorized.
+
+### Controlled lifecycle demonstration
+
+A separate synthetic MLflow registry demonstrates:
+
+- Explicit manual promotion approval.
+- Version consistency validation.
+- Rejection of stale transitions.
+- Promotion from version 1 to version 2.
+- Rollback from version 2 to version 1.
+- Restoration of original synthetic predictions.
+- Traceable lifecycle events.
+
+Scientific model aliases remain unchanged.
+
+This demonstration does not implement production-grade
+authentication, authorization or atomic concurrent promotion.
+
+### Validation results
+
+| Suite | Passed | Failed | Skipped | Coverage |
+|---|---:|---:|---:|---:|
+| Model Registry | 336 | 0 | 0 | 100.00% |
+| Full project | 1219 | 0 | 1 | 62.16% |
+| Independent project | 1188 | 0 | 1 | 60.57% |
+| Docker Registry | 335 | 0 | 0 | Not measured |
+
+The four new registry modules cover 402 of 402 statements.
+
+Both independent CI suites contain 30 test files.
+
+Local validation and Docker registry validation passed.
+Remote execution of the updated workflow is pending
+at the time of this report.
+
+### Integrity and reproducibility
+
+An unintended MLflow tracking run created during testing
+was investigated and recovered through a validated
+SQLite recovery copy.
+
+The historical logical records were preserved, although
+the original pre-incident byte-level checksum was not
+restored.
+
+The recovered database remained unchanged throughout
+subsequent validation.
+
+Original scientific models and evaluation reports were
+not replaced by this extension.
+
+### Documentation and evidence
+
+- [Model Registry architecture](docs/mlops/model_registry.md)
+- [Validation report](docs/evidencias/mlops_maturity/06_model_registry/validacion.md)
+- [Validation summary](docs/evidencias/mlops_maturity/06_model_registry/validation_summary.json)
+- [Promotion assessment](docs/evidencias/mlops_maturity/06_model_registry/promotion_assessment.json)
+- [Synthetic lifecycle evidence](docs/evidencias/mlops_maturity/06_model_registry/lifecycle_validation.json)
+- [MLflow incident recovery](docs/evidencias/mlops_maturity/06_model_registry/incident_recovery.md)
+- [Evidence integrity manifest](docs/evidencias/mlops_maturity/06_model_registry/evidence_manifest.json)
+- [EDA notebook maintenance](docs/evidencias/mlops_maturity/04_eda/notebook_correction.json)

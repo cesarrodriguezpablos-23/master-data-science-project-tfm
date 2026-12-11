@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="7.461" timestamp="2026-12-11T01:34:02.830490+01:00" hostname="OPTHPVICTUS"><testcase classname="tests.test_registry_lifecycle_integration" name="test_real_synthetic_promotion_and_rollback" time="3.896" /></testsuite></testsuites>

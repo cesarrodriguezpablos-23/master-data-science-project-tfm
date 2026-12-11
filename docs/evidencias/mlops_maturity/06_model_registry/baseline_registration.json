@@ -1,0 +1,21 @@
+{
+  "registered_model": "SmartRecruit_AI_DummyBaseline",
+  "version": "1",
+  "status": "READY",
+  "alias": "academic_baseline",
+  "model_sha256": "f6e47a823f25edb952e19f74a94a897db258738361f5da247e6873030acd886f",
+  "training_source_run_id": "cbd4f8947d244ae9bfc1efc173e97193",
+  "evaluation_source_run_id": "b22e821812b74fa1b2c63dbb3e6335b6",
+  "registration_run_id": "c5fc816f422c4d74b9634cb2b04cfe21",
+  "logged_model_id": "m-46a577b6fd9c4e58afac069ffd455c8b",
+  "source_metrics_verified": 32,
+  "synthetic_prediction_parity": true,
+  "raw_data_logged": false,
+  "individual_predictions_logged": false,
+  "deployment_approved": false,
+  "deployment_decision": "NO-GO",
+  "production_promotion_allowed": false,
+  "isolated_registry": "mlartifacts/registry_maturity/ceda629085d64cbd8a89209b386b7f28",
+  "historical_runs_preserved": 59,
+  "total_finished_runs": 60
+}

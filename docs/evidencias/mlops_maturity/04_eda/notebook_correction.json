@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-11",
+  "reason": "Remove unused NumPy import detected by Ruff",
+  "notebook": "notebooks/01_smartrecruit_eda.ipynb",
+  "historical_execution_sha256": "a327b80bc018261d9e1d0ecdeb15309bf8ad23b638cf4b415c31333a795db357",
+  "git_baseline_sha256": "d820edcce6b6ea84eb91b44dd724e503e0cef7f0b5836864770f5348d1648821",
+  "updated_notebook_sha256": "759a00b61df0fbdf82035c9072c7ed9f112d02101c2d53949412e31e050e689d",
+  "historical_and_git_hashes_differ": true,
+  "hash_difference_cause_confirmed": false,
+  "modified_cells": 1,
+  "modified_cell_index": 3,
+  "removed_import": "import numpy as np",
+  "exact_structural_comparison": "PASS",
+  "outputs_preserved": true,
+  "execution_counts_preserved": true,
+  "metadata_preserved": true,
+  "scientific_outputs_changed": false,
+  "notebook_reexecuted_after_correction": false,
+  "original_execution_evidence_preserved": true,
+  "validation": "PASS"
+}

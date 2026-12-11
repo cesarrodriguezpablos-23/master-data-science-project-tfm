@@ -1,0 +1,90 @@
+{
+  "purpose": "synthetic_lifecycle_test",
+  "synthetic_only": true,
+  "model_name": "SmartRecruit_AI_SyntheticLifecycle",
+  "alias": "academic_demo",
+  "registered_versions": [
+    "1",
+    "2"
+  ],
+  "initial_version": "1",
+  "promoted_version": "2",
+  "restored_version": "1",
+  "initial_predictions": [
+    0,
+    0
+  ],
+  "promoted_predictions": [
+    1,
+    1
+  ],
+  "restored_predictions": [
+    0,
+    0
+  ],
+  "prediction_restoration_verified": true,
+  "unauthorized_promotion_blocked": true,
+  "stale_version_transition_blocked": true,
+  "invalid_rollback_direction_blocked": true,
+  "sqlite_integrity_verified": true,
+  "finished_runs": 2,
+  "promotion": {
+    "event_id": "d2db7acd47b544adb2e99e67ff0f5f16",
+    "timestamp_utc": "2026-12-11T00:05:43.077516+00:00",
+    "policy_version": "1.0.0",
+    "purpose": "synthetic_lifecycle_test",
+    "model_name": "SmartRecruit_AI_SyntheticLifecycle",
+    "alias": "academic_demo",
+    "action": "promote",
+    "previous_version": "1",
+    "target_version": "2",
+    "resolved_version": "2",
+    "reason": "Repeat controlled synthetic promotion",
+    "manual_approval": true,
+    "synthetic_only": true,
+    "transition_verified": true,
+    "original_registry_unchanged": true,
+    "automatic_promotion_allowed": false,
+    "production_promotion_allowed": false,
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO",
+    "automated_hiring_allowed": false
+  },
+  "rollback": {
+    "event_id": "b91756a1018e4cebb14459a0b9d1a447",
+    "timestamp_utc": "2026-12-11T00:05:43.161379+00:00",
+    "policy_version": "1.0.0",
+    "purpose": "synthetic_lifecycle_test",
+    "model_name": "SmartRecruit_AI_SyntheticLifecycle",
+    "alias": "academic_demo",
+    "action": "rollback",
+    "previous_version": "2",
+    "target_version": "1",
+    "resolved_version": "1",
+    "reason": "Restore previous synthetic reference",
+    "manual_approval": true,
+    "synthetic_only": true,
+    "transition_verified": true,
+    "original_registry_unchanged": true,
+    "automatic_promotion_allowed": false,
+    "production_promotion_allowed": false,
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO",
+    "automated_hiring_allowed": false
+  },
+  "audit_correction": {
+    "previous_attempt": "final_audit_failed",
+    "root_cause": "integer_string_alias_mismatch",
+    "correction": "normalize_alias_versions_to_string",
+    "existing_versions_reused": true,
+    "transitions_reexecuted": true,
+    "normalized_alias_audit_passed": true
+  },
+  "production_promotion_allowed": false,
+  "automatic_promotion_allowed": false,
+  "deployment_approved": false,
+  "deployment_decision": "NO-GO",
+  "automated_hiring_allowed": false,
+  "protected_artifacts_verified": 14,
+  "protected_artifacts_unchanged": true
+}

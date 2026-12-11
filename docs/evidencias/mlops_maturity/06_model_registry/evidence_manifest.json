@@ -1,0 +1,110 @@
+{
+  "algorithm": "SHA256",
+  "verified_files": 16,
+  "files": [
+    {
+      "file": "coverage-full.xml",
+      "source_sha256": "00041d2e194090a05acdfd3b051f14d8401c3a6055d74b9fe54d33d789a51811",
+      "published_sha256": "35353432498a225ca4e3666c26c21fb9e06c360e5f810e44d6bf833fa358fe49",
+      "privacy_replacements": 2,
+      "results_preserved": true
+    },
+    {
+      "file": "coverage-independent.xml",
+      "source_sha256": "2f5cb75e23e7727dd191fbd87d35544c17ebe39e8806b5dd3de1759575036e2f",
+      "published_sha256": "95d0b642099e56907df3599c442181593f11f1a1ae2c8eaa18af091e21cff43a",
+      "privacy_replacements": 2,
+      "results_preserved": true
+    },
+    {
+      "file": "coverage-registry-final.xml",
+      "source_sha256": "6a497bb39eb0864abc1545de97b452888aa7b62e220c751f94175eff8fb284a8",
+      "published_sha256": "9ffc2bbcf0bbc7fa124f6e9cfb3cf58eda4afd200b906b928f8eb06a22b3f6c3",
+      "privacy_replacements": 1,
+      "results_preserved": true
+    },
+    {
+      "file": "pytest-full.xml",
+      "source_sha256": "725d6768188d887d06243736f5130c3de562141588f07d18f9928bc7454e19a0",
+      "published_sha256": "ea0331d09cf338ff5ff0013e8842de91c707dc00f151497fa325361d86d2c410",
+      "privacy_replacements": 2,
+      "results_preserved": true
+    },
+    {
+      "file": "pytest-independent.xml",
+      "source_sha256": "59e5c73eb73d8a485bc5d165d31a8e7f14f2430abca7205057dc2a84825d4b92",
+      "published_sha256": "11815478433f7c768cebbd0cad4e0bddf2e9b7862edca3e5bf51d2dccc1357f7",
+      "privacy_replacements": 2,
+      "results_preserved": true
+    },
+    {
+      "file": "pytest-registry-final.xml",
+      "source_sha256": "272bf7f7c71ad0c401f0226fd85a1f8bf82d294972a51ed0a48033aa3f994d76",
+      "published_sha256": "272bf7f7c71ad0c401f0226fd85a1f8bf82d294972a51ed0a48033aa3f994d76",
+      "privacy_replacements": 0,
+      "results_preserved": true
+    },
+    {
+      "file": "pytest-docker-registry.xml",
+      "source_sha256": "17ccdbce75eaeb21c02dc178e2ce3cd444b2917a8a8bfd411591f860693c72e9",
+      "published_sha256": "17ccdbce75eaeb21c02dc178e2ce3cd444b2917a8a8bfd411591f860693c72e9",
+      "privacy_replacements": 0,
+      "results_preserved": true
+    },
+    {
+      "file": "pytest-lifecycle-integration.xml",
+      "source_sha256": "329a6522e4e67204fbe39e50ea30679c6b97d5bed8163592e32ef8250f80aa6f",
+      "published_sha256": "329a6522e4e67204fbe39e50ea30679c6b97d5bed8163592e32ef8250f80aa6f",
+      "privacy_replacements": 0,
+      "results_preserved": true
+    },
+    {
+      "file": "pytest-scientific-integration.xml",
+      "source_sha256": "6e460d228dc0892c1dd26db4401dd7903b026af8515af51d4017a9078fbc7a03",
+      "published_sha256": "6e460d228dc0892c1dd26db4401dd7903b026af8515af51d4017a9078fbc7a03",
+      "privacy_replacements": 0,
+      "results_preserved": true
+    },
+    {
+      "file": "baseline_registration.json",
+      "source_sha256": "6e12fff8aa1176d57a3cd14cc130309223f609eb75707a9572452e148b356f44",
+      "published_sha256": "6e12fff8aa1176d57a3cd14cc130309223f609eb75707a9572452e148b356f44",
+      "content_preserved": true
+    },
+    {
+      "file": "promotion_assessment.json",
+      "source_sha256": "76130e15d6a1c4b3c533d26fdc7bd4c622a026efb3dbbf9c64150723fb986bbf",
+      "published_sha256": "76130e15d6a1c4b3c533d26fdc7bd4c622a026efb3dbbf9c64150723fb986bbf",
+      "content_preserved": true
+    },
+    {
+      "file": "lifecycle_validation.json",
+      "source_sha256": "b642a7226f19ac0975a4c190f36b0408cf58d4d5101d2f1555365c90282cce4c",
+      "published_sha256": "b642a7226f19ac0975a4c190f36b0408cf58d4d5101d2f1555365c90282cce4c",
+      "content_preserved": true
+    },
+    {
+      "file": "recovery_preparation.json",
+      "source_sha256": "2dc19ca8b1de4c02d95c65783118afa1473e88b6c14129b9fb52e27fb62eca57",
+      "published_sha256": "2dc19ca8b1de4c02d95c65783118afa1473e88b6c14129b9fb52e27fb62eca57",
+      "content_preserved": true
+    },
+    {
+      "file": "recovery_validation.json",
+      "source_sha256": "da409e9de681920bb6e7a2df47328a2cd3c6410714aabbfb8d617b20ffbda911",
+      "published_sha256": "da409e9de681920bb6e7a2df47328a2cd3c6410714aabbfb8d617b20ffbda911",
+      "content_preserved": true
+    },
+    {
+      "file": "docker_validation.json",
+      "published_sha256": "82aee86f4d4567ad2578716b234a2e591c954cd8c2e1aca2e3aa1b55747a4289",
+      "source": "Docker inspection and runtime validation"
+    },
+    {
+      "file": "validation_summary.json",
+      "published_sha256": "ee470a7271284ba8ce3658f935bb605fff3e948ae2f728a300518af666f6957d"
+    }
+  ],
+  "integrity_validation": "PASS",
+  "comprehensive_privacy_certification": false
+}

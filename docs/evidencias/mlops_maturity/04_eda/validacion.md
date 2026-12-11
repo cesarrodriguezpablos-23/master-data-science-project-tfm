@@ -164,3 +164,32 @@ Local block validation: PASS.
 ## 13. Notebook fingerprint
 
 SHA256: a327b80bc018261d9e1d0ecdeb15309bf8ad23b638cf4b415c31333a795db357
+
+## Notebook maintenance correction
+
+Date: 2026-12-11.
+
+Global Ruff validation detected an unused NumPy import.
+Only that import was removed from code cell index 3.
+
+### Integrity and traceability
+
+- Historical execution SHA256: `a327b80bc018261d9e1d0ecdeb15309bf8ad23b638cf4b415c31333a795db357`
+- Git baseline SHA256: `d820edcce6b6ea84eb91b44dd724e503e0cef7f0b5836864770f5348d1648821`
+- Updated notebook SHA256: `759a00b61df0fbdf82035c9072c7ed9f112d02101c2d53949412e31e050e689d`
+
+The historical execution checksum and the Git baseline
+checksum differ. The exact cause has not been confirmed.
+
+An exact structural comparison against the Git baseline
+confirmed that the only change was removal of the unused
+NumPy import.
+
+All 36 cells, execution outputs, execution counts and
+metadata were preserved.
+
+The notebook was not re-executed after this correction.
+
+The original execution evidence is retained.
+
+See [notebook correction evidence](notebook_correction.json).

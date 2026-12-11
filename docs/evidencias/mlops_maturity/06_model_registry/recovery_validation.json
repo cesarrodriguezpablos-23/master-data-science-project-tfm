@@ -1,0 +1,30 @@
+{
+  "incident": "unintended_mlflow_test_run",
+  "root_cause": "unmocked_mlflow_log_metric",
+  "accidental_run_id": "fffaf3ca96174e2ab8057081876fac57",
+  "recovery_method": "transactional_copy_recovery",
+  "historical_expected_sha256": "cba891c6d0273415aca297d77562a280e3f63fbc83f1e58caf9a58c8a92b3d13",
+  "pre_recovery_sha256": "3dc1d1e8ca9a90e55ae79d9a0ce729c983f3b35198b865eb262455b741bc918d",
+  "recovered_sha256": "197b65a378dd7c50e3c813e40089317ef4cb3f790fc6b6f475fe06a7e2b58e28",
+  "historical_hash_restored": false,
+  "removed_records": {
+    "latest_metrics": 8,
+    "metrics": 24,
+    "runs": 1,
+    "tags": 4
+  },
+  "total_removed_records": 37,
+  "database_tables_verified": 71,
+  "unexpected_additions": 0,
+  "unexpected_deletions": 0,
+  "schema_unchanged": true,
+  "historical_runs_preserved": 59,
+  "registered_model_preserved": true,
+  "academic_alias_preserved": true,
+  "sqlite_integrity_verified": true,
+  "foreign_key_violations": 0,
+  "original_database_unchanged": true,
+  "backup_unchanged": true,
+  "recovery_copy_validated": true,
+  "original_database_replaced": false
+}

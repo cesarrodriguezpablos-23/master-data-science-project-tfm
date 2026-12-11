@@ -1,0 +1,79 @@
+{
+  "project": "SmartRecruit AI V2",
+  "block": "06 - Model Registry and Model Lifecycle",
+  "validation_date": "2026-12-11",
+  "branch": "feature/mlops-maturity",
+  "registry": {
+    "passed": 336,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "covered_statements": 402,
+    "total_statements": 402,
+    "coverage_pct": 100.0,
+    "execution_seconds": 18.9
+  },
+  "global": {
+    "passed": 1219,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 1,
+    "covered_statements": 2975,
+    "total_statements": 4786,
+    "coverage_pct": 62.16,
+    "execution_seconds": 63.39
+  },
+  "independent": {
+    "passed": 1188,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 1,
+    "covered_statements": 2899,
+    "total_statements": 4786,
+    "coverage_pct": 60.57,
+    "test_files": 30
+  },
+  "docker": {
+    "passed": 335,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "execution_seconds": 13.86
+  },
+  "skipped_test": {
+    "name": "test_linux_contention_error_mapping",
+    "reason": "Linux-specific lock error handling."
+  },
+  "scientific_governance": {
+    "registration_metrics_verified": 16,
+    "historical_baseline_metrics_verified": 32,
+    "scientific_checks_passed": 2,
+    "scientific_checks_total": 4,
+    "academic_promotion_decision": "REJECTED",
+    "deployment_decision": "NO-GO",
+    "production_promotion_allowed": false,
+    "automated_hiring_allowed": false,
+    "human_review_required": true
+  },
+  "quality_checks": {
+    "ruff": "PASS",
+    "pip_check": "PASS",
+    "compilation": "PASS",
+    "workflow_yaml": "PASS",
+    "scientific_integrity": "PASS"
+  },
+  "ci": {
+    "minimum_coverage_pct": 51,
+    "updated_jobs": 2,
+    "local_validation": "PASS",
+    "remote_validation": "PENDING"
+  },
+  "limitations": [
+    "Coverage measures statements, not exhaustive correctness.",
+    "Scientific integration requires local artifacts.",
+    "Docker local execution covers the 335 new independent tests.",
+    "Synthetic lifecycle is not production authorization.",
+    "Historical database byte-level hash was not restored.",
+    "Privacy checks are limited to defined patterns."
+  ]
+}

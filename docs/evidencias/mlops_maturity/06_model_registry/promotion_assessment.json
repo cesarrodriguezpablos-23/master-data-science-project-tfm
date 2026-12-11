@@ -1,0 +1,171 @@
+{
+  "policy_version": "1.0.0",
+  "purpose": "academic_research",
+  "baseline": {
+    "name": "SmartRecruit_AI_DummyBaseline",
+    "version": "1",
+    "alias": "academic_baseline",
+    "run_id": "c5fc816f422c4d74b9634cb2b04cfe21",
+    "model_sha256": "f6e47a823f25edb952e19f74a94a897db258738361f5da247e6873030acd886f"
+  },
+  "challenger": {
+    "name": "SmartRecruit_AI_RandomForest",
+    "version": "1",
+    "alias": "academic_reference",
+    "run_id": "b22e821812b74fa1b2c63dbb3e6335b6",
+    "model_sha256": "a34b785a29fbf41d091685d689a8b917f555400bd3969b53449d5a1ff3abdcd4"
+  },
+  "source_reports": {
+    "final_evaluation_sha256": "5e58b657baac662a19de0b6cb73e31dea4d55ffd2a73a89e915c76a1ef4bea2e",
+    "model_analysis_sha256": "75397df6976a39d612d0156faa973a205804537f29db4863700fdaf2c526c8cd",
+    "initial_model_results_sha256": "9fc29e169840183a31f7f175c82265809e5ca4c6398f1f25d2404dfcc48890da"
+  },
+  "historical_training_run_id": "cbd4f8947d244ae9bfc1efc173e97193",
+  "historical_evaluation_run_id": "b22e821812b74fa1b2c63dbb3e6335b6",
+  "registration_metrics_verified": 16,
+  "historical_baseline_metrics_verified": 32,
+  "comparison": {
+    "policy_version": "1.0.0",
+    "scientific_policy_version": "1.0.0",
+    "purpose": "academic_research",
+    "experiment": "B",
+    "evaluation_period": "2025",
+    "evaluation_partition": {
+      "rows": 860,
+      "positive_rate": 0.08372093023255814,
+      "threshold": 0.5
+    },
+    "baseline_model": "SmartRecruit_AI_DummyBaseline",
+    "challenger_model": "SmartRecruit_AI_RandomForest",
+    "comparison": {
+      "average_precision": {
+        "baseline": 0.08372093023255814,
+        "challenger": 0.09657757208882597,
+        "absolute_change": 0.012856641856267836,
+        "relative_change_pct": 15.356544439431028,
+        "preferred_direction": "higher",
+        "outcome": "improved"
+      },
+      "roc_auc": {
+        "baseline": 0.5,
+        "challenger": 0.5454385222786238,
+        "absolute_change": 0.04543852227862377,
+        "relative_change_pct": 9.087704455724754,
+        "preferred_direction": "higher",
+        "outcome": "improved"
+      },
+      "balanced_accuracy": {
+        "baseline": 0.5,
+        "challenger": 0.5104695431472082,
+        "absolute_change": 0.01046954314720816,
+        "relative_change_pct": 2.093908629441632,
+        "preferred_direction": "higher",
+        "outcome": "improved"
+      },
+      "accuracy": {
+        "baseline": 0.9162790697674419,
+        "challenger": 0.8313953488372093,
+        "absolute_change": -0.08488372093023255,
+        "relative_change_pct": -9.263959390862944,
+        "preferred_direction": "higher",
+        "outcome": "worse"
+      },
+      "precision": {
+        "baseline": 0.0,
+        "challenger": 0.0989010989010989,
+        "absolute_change": 0.0989010989010989,
+        "relative_change_pct": null,
+        "preferred_direction": "higher",
+        "outcome": "improved"
+      },
+      "recall": {
+        "baseline": 0.0,
+        "challenger": 0.125,
+        "absolute_change": 0.125,
+        "relative_change_pct": null,
+        "preferred_direction": "higher",
+        "outcome": "improved"
+      },
+      "f1": {
+        "baseline": 0.0,
+        "challenger": 0.11042944785276074,
+        "absolute_change": 0.11042944785276074,
+        "relative_change_pct": null,
+        "preferred_direction": "higher",
+        "outcome": "improved"
+      },
+      "brier_score": {
+        "baseline": 0.11499654186977029,
+        "challenger": 0.17096470983058099,
+        "absolute_change": 0.055968167960810694,
+        "relative_change_pct": 48.66943566372001,
+        "preferred_direction": "lower",
+        "outcome": "worse"
+      },
+      "log_loss": {
+        "baseline": 0.4069779775129481,
+        "challenger": 0.526632501788561,
+        "absolute_change": 0.1196545242756129,
+        "relative_change_pct": 29.400736867096466,
+        "preferred_direction": "lower",
+        "outcome": "worse"
+      }
+    },
+    "bootstrap_ap_improvement": {
+      "lower_95": -0.010938371982885718,
+      "upper_95": 0.06652446477535244,
+      "includes_zero": true
+    },
+    "scientific_checks": {
+      "average_precision_above_baseline": true,
+      "statistically_positive_improvement": false,
+      "roc_auc_above_random": true,
+      "brier_not_worse_than_baseline": false
+    },
+    "scientific_checks_passed": 2,
+    "scientific_checks_total": 4,
+    "scientific_gate_passed": false,
+    "failed_checks": [
+      "statistically_positive_improvement",
+      "brier_not_worse_than_baseline"
+    ],
+    "academic_promotion_eligible": false,
+    "academic_promotion_decision": "REJECTED",
+    "academic_reference_recommendation": "SmartRecruit_AI_DummyBaseline",
+    "automatic_promotion_allowed": false,
+    "deployment_approved": false,
+    "deployment_decision": "NO-GO",
+    "production_promotion_allowed": false,
+    "human_review_required": true,
+    "automated_hiring_allowed": false,
+    "registry_mutated": false
+  },
+  "aliases_before": {
+    "SmartRecruit_AI_DummyBaseline": {
+      "academic_baseline": "1"
+    },
+    "SmartRecruit_AI_RandomForest": {
+      "academic_reference": "1"
+    }
+  },
+  "aliases_after": {
+    "SmartRecruit_AI_DummyBaseline": {
+      "academic_baseline": "1"
+    },
+    "SmartRecruit_AI_RandomForest": {
+      "academic_reference": "1"
+    }
+  },
+  "aliases_unchanged": true,
+  "original_registry_unchanged": true,
+  "academic_promotion_decision": "REJECTED",
+  "promotion_executed": false,
+  "automatic_promotion_allowed": false,
+  "production_promotion_allowed": false,
+  "deployment_approved": false,
+  "deployment_decision": "NO-GO",
+  "human_review_required": true,
+  "automated_hiring_allowed": false,
+  "isolated_registry_unchanged": true,
+  "protected_artifacts_verified": 13
+}

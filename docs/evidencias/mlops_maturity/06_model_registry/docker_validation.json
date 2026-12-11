@@ -1,0 +1,21 @@
+{
+  "image": "sha256:8b6c830a2c0eef959d9bf24af9f1b74c050b72e58a996e1a0f0881393206d979",
+  "platform": "linux/amd64",
+  "configured_user": "smartrecruit",
+  "exit_code": 0,
+  "network_mode": "none",
+  "mount_count": 0,
+  "capabilities_dropped": [
+    "ALL"
+  ],
+  "no_new_privileges": true,
+  "gemini_credentials_present": false,
+  "google_credentials_present": false,
+  "tests_passed": 335,
+  "tests_failed": 0,
+  "tests_skipped": 0,
+  "execution_seconds": 13.86,
+  "artifact_isolation_audit": "PASS",
+  "runtime_uid_observed": 10001,
+  "raw_container_inspection_published": false
+}
