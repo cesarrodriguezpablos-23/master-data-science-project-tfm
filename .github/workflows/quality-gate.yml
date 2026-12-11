@@ -139,6 +139,7 @@ jobs:
             tests/test_alerts.py \
             tests/test_monitoring_robustness.py \
             tests/test_monitoring_pipeline.py \
+            tests/test_retraining.py \
             tests/test_orchestration_engine.py \
             tests/test_orchestration_integrity.py \
             tests/test_orchestration_locking.py \
@@ -295,6 +296,7 @@ jobs:
             tests/test_alerts.py \
             tests/test_monitoring_robustness.py \
             tests/test_monitoring_pipeline.py \
+            tests/test_retraining.py \
             tests/test_orchestration_engine.py \
             tests/test_orchestration_integrity.py \
             tests/test_orchestration_locking.py \

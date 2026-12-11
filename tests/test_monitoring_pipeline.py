@@ -1,4 +1,4 @@
-﻿"""Automated tests for the integrated monitoring pipeline."""
+"""Automated tests for the integrated monitoring pipeline."""
 
 import json
 import sys
@@ -17,6 +17,7 @@ EXPECTED_FILES = {
     "operational_metrics.json",
     "historical_drift.json",
     "alerts.json",
+    "retraining_assessment.json",
     "monitoring_summary.md",
 }
 
@@ -242,7 +243,8 @@ def test_pipeline_without_logs(isolated_pipeline):
     )
 
     assert result["data_complete"] is False
-    assert result["files_generated"] == 4
+    assert result["files_generated"] == 5
+    assert result["retraining_authorized"] is False
 
 
 def test_pipeline_healthy(isolated_pipeline):

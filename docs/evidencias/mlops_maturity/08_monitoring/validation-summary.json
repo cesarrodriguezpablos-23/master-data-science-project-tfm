@@ -1,0 +1,34 @@
+{
+  "block": "08_monitoring",
+  "validation": {
+    "test_files": 35,
+    "exit_code": 0,
+    "coverage_threshold": 63,
+    "database_unchanged": true,
+    "scientific_artifacts_unchanged": true,
+    "remote_ci_verified": false
+  },
+  "regression": {
+    "tests": 1296,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 1295,
+    "covered_lines": 3147,
+    "total_lines": 4836,
+    "coverage_percent": 65.0744
+  },
+  "retraining_policy": {
+    "version": "1.0.0",
+    "unit_tests_passed": 22,
+    "statement_coverage_percent": 100,
+    "integration_tests_passed": 123,
+    "existing_reports_validated": 12,
+    "incompatible_reports": 0,
+    "monitoring_reports_per_run": 5,
+    "automatic_retraining_allowed": false,
+    "automatic_promotion_allowed": false,
+    "human_review_required": true,
+    "deployment_decision": "NO-GO"
+  }
+}

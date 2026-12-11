@@ -17,6 +17,8 @@ from src.monitoring.historical_drift import (
     build_historical_report,
 )
 
+from src.monitoring.retraining import assess_retraining
+
 from src.monitoring.alerts import (
     AlertPolicy,
     build_alert_report,
@@ -304,6 +306,9 @@ def run_monitoring(
 
         report["synthetic_operational_data"] = synthetic
 
+    retraining = assess_retraining(alerts)
+    retraining["synthetic_operational_data"] = synthetic
+
     summary = build_markdown_summary(
         operational,
         historical,
@@ -361,6 +366,11 @@ def run_monitoring(
             alerts,
         )
 
+        write_json(
+            staging / "retraining_assessment.json",
+            retraining,
+        )
+
         atomic_write(
             staging / "monitoring_summary.md",
             summary,
@@ -383,7 +393,9 @@ def run_monitoring(
         "output_directory": str(
             output.relative_to(ROOT.resolve())
         ),
-        "files_generated": 4,
+        "files_generated": 5,
+        "retraining_primary_action": retraining["primary_action"],
+        "retraining_authorized": False,
         "operational_status": (
             alerts["operational"]["status"]
         ),

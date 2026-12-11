@@ -1,4 +1,4 @@
-﻿"""Tests for integrated academic orchestration tasks."""
+"""Tests for integrated academic orchestration tasks."""
 
 import json
 
@@ -41,7 +41,7 @@ def monitoring_report():
         "critical_count": 5,
         "warning_count": 1,
         "data_complete": True,
-        "files_generated": 4,
+        "files_generated": 5,
         "deployment_approved": False,
         "deployment_decision": "NO-GO",
     }
