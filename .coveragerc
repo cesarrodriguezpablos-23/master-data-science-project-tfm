@@ -1,0 +1,9 @@
+[run]
+patch = subprocess
+parallel = true
+source =
+    src
+    app
+
+[report]
+precision = 2

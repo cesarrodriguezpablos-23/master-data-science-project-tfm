@@ -2,3 +2,6 @@
 *.png binary
 *.jpg binary
 *.jpeg binary
+
+# Preserve reviewed security baseline bytes.
+/.secrets.baseline -text

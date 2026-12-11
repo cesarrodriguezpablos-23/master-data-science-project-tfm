@@ -1,0 +1,18 @@
+# Dedicated quality-validation image.
+# Extends the application image without changing its dependencies.
+ARG BASE_IMAGE=smartrecruit-ai:coverage-maturity
+FROM ${BASE_IMAGE}
+
+USER root
+
+COPY requirements-dev.txt /tmp/requirements-dev.txt
+
+RUN python -m pip install --no-cache-dir --no-deps -r /tmp/requirements-dev.txt \
+    && python -m pip check \
+    && rm /tmp/requirements-dev.txt
+
+USER smartrecruit
+
+HEALTHCHECK NONE
+
+CMD ["python", "-m", "pytest"]

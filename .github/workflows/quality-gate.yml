@@ -30,10 +30,12 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: "3.12.10"
           cache: pip
@@ -47,6 +49,60 @@ jobs:
           python -m pip install -r requirements-docker.txt
           python -m pip install -r requirements-dev.txt
           python -m pip check
+
+      - name: Install isolated security tooling
+        run: |
+          python -m venv "$RUNNER_TEMP/smartrecruit-security"
+          "$RUNNER_TEMP/smartrecruit-security/bin/python" -m pip install -r requirements-security.txt
+          "$RUNNER_TEMP/smartrecruit-security/bin/python" -m pip check
+
+      - name: Verify approved secret baseline
+        shell: bash
+        run: python scripts/check_baseline_integrity.py
+
+      - name: Detect repository secrets
+        shell: bash
+        run: |
+          SECURITY_PYTHON="$RUNNER_TEMP/smartrecruit-security/bin/python"
+          "$SECURITY_PYTHON" scripts/check_secrets.py
+
+      - name: Audit Python dependencies
+        run: |
+          mkdir -p ci-artifacts
+          SECURITY_PYTHON="$RUNNER_TEMP/smartrecruit-security/bin/python"
+          SITE_PACKAGES=$(python -c "import sysconfig; print(sysconfig.get_path('purelib'))")
+
+          status=0
+
+          "$SECURITY_PYTHON" -m pip_audit \
+            --path "$SITE_PACKAGES" \
+            --vulnerability-service pypi \
+            --format json \
+            --output ci-artifacts/audit-installed.json \
+            --progress-spinner off \
+            --strict || status=1
+
+          "$SECURITY_PYTHON" -m pip_audit \
+            -r requirements-lock.txt \
+            --no-deps \
+            --disable-pip \
+            --vulnerability-service pypi \
+            --format json \
+            --output ci-artifacts/audit-lock.json \
+            --progress-spinner off \
+            --strict || status=1
+
+          "$SECURITY_PYTHON" -m pip_audit \
+            -r requirements-docker.txt \
+            --no-deps \
+            --disable-pip \
+            --vulnerability-service pypi \
+            --format json \
+            --output ci-artifacts/audit-docker.json \
+            --progress-spinner off \
+            --strict || status=1
+
+          exit "$status"
 
       - name: Validate clean environment
         run: |
@@ -97,18 +153,23 @@ jobs:
             tests/test_champion_challenger.py \
             tests/test_promotion_policy.py \
             tests/test_registry_lifecycle.py \
+            tests/test_temporal_split.py \
+            tests/test_model_pipeline.py \
+            tests/test_training_metrics.py \
+            tests/test_training_smoke.py \
             tests/test_registry_lifecycle_integration.py \
             -q \
+            --cov-config=.coveragerc \
             --cov=src \
             --cov=app \
-            --cov-fail-under=51 \
+            --cov-fail-under=63 \
             --cov-report=term-missing \
             --cov-report=xml:ci-artifacts/coverage.xml \
             --junitxml=ci-artifacts/pytest-results.xml
 
       - name: Upload quality reports
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
           name: quality-gate-reports
           path: ci-artifacts/
@@ -123,10 +184,35 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
 
       - name: Build Docker image
         run: docker build -t smartrecruit-ai:ci .
+
+      - name: Build dedicated Docker test image
+        run: |
+          docker build \
+            -f Dockerfile.test \
+            --build-arg BASE_IMAGE=smartrecruit-ai:ci \
+            -t smartrecruit-ai:ci-test .
+
+      - name: Validate dedicated test environment
+        run: |
+          docker run --rm \
+            --network none \
+            --cap-drop ALL \
+            --security-opt no-new-privileges:true \
+            smartrecruit-ai:ci-test \
+            python -m pip check
+
+          docker run --rm \
+            --network none \
+            --cap-drop ALL \
+            --security-opt no-new-privileges:true \
+            smartrecruit-ai:ci-test \
+            python -c "import os, coverage, pytest_cov; assert os.getuid() == 10001; print('Dedicated test environment: PASS')"
 
       - name: Start container
         run: |
@@ -185,7 +271,15 @@ jobs:
 
       - name: Run independent tests inside Docker
         run: |
-          docker exec smartrecruit-ci python -m pytest \
+          docker create \
+            --name smartrecruit-ci-tests \
+            --network none \
+            --cap-drop ALL \
+            --security-opt no-new-privileges:true \
+            -e GEMINI_API_KEY= \
+            -e GOOGLE_API_KEY= \
+            smartrecruit-ai:ci-test \
+            python -m pytest \
             tests/test_paths.py \
             tests/test_cli.py \
             tests/test_frontend.py \
@@ -215,8 +309,23 @@ jobs:
             tests/test_champion_challenger.py \
             tests/test_promotion_policy.py \
             tests/test_registry_lifecycle.py \
+            tests/test_temporal_split.py \
+            tests/test_model_pipeline.py \
+            tests/test_training_metrics.py \
+            tests/test_training_smoke.py \
             tests/test_registry_lifecycle_integration.py \
-            -q
+            -q \
+            --cov-config=.coveragerc \
+            --cov=src \
+            --cov=app \
+            --cov-fail-under=63 \
+            --cov-report=term-missing \
+            --cov-report=xml:/tmp/docker-coverage.xml \
+            --junitxml=/tmp/docker-pytest-results.xml
+
+          docker start -a smartrecruit-ci-tests
+
+          test "$(docker inspect --format='{{.State.ExitCode}}' smartrecruit-ci-tests)" = "0"
 
       - name: Collect Docker evidence
         if: always()
@@ -226,9 +335,31 @@ jobs:
           docker logs smartrecruit-ci \
             > ci-artifacts/docker-logs.txt 2>&1 || true
 
+          if docker inspect smartrecruit-ci-tests >/dev/null 2>&1; then
+            docker logs smartrecruit-ci-tests \
+              > ci-artifacts/docker-test-logs.txt 2>&1 || true
+
+            docker inspect \
+              --format='{{.State.ExitCode}}' \
+              smartrecruit-ci-tests \
+              > ci-artifacts/docker-test-exit-code.txt
+
+            evidence_status=0
+
+            docker cp \
+              smartrecruit-ci-tests:/tmp/docker-coverage.xml \
+              ci-artifacts/docker-coverage.xml || evidence_status=1
+
+            docker cp \
+              smartrecruit-ci-tests:/tmp/docker-pytest-results.xml \
+              ci-artifacts/docker-pytest-results.xml || evidence_status=1
+
+            exit "$evidence_status"
+          fi
+
       - name: Upload Docker evidence
         if: always()
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         with:
           name: docker-validation-reports
           path: ci-artifacts/
@@ -237,4 +368,6 @@ jobs:
 
       - name: Clean up container
         if: always()
-        run: docker rm -f smartrecruit-ci || true
+        run: |
+          docker rm -f smartrecruit-ci-tests || true
+          docker rm -f smartrecruit-ci || true

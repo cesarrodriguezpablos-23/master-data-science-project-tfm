@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-12-11T01:09:15.209315+00:00",
+  "tool": "pip-audit",
+  "tool_version": "2.10.1",
+  "vulnerability_service": "pypi",
+  "audits": {
+    "local": {
+      "dependencies_inventoried": 196,
+      "dependencies_audited": 196,
+      "skipped_dependencies": [],
+      "vulnerable_packages": 0,
+      "vulnerability_count": 0,
+      "findings": [],
+      "exit_code": 0,
+      "report_sha256": "8ab1c9bc10c9a4a043d9aeeb7ea8c98a127e1cfc8aa7f03406ba934e260025f0",
+      "status": "NO_KNOWN_VULNERABILITIES_FOUND"
+    },
+    "lock": {
+      "dependencies_inventoried": 188,
+      "dependencies_audited": 188,
+      "skipped_dependencies": [],
+      "vulnerable_packages": 0,
+      "vulnerability_count": 0,
+      "findings": [],
+      "exit_code": 0,
+      "report_sha256": "dafa328935ba3861a466aad433bf8b7a6392ce5dd8751f5e321ae5c7d18c4417",
+      "status": "NO_KNOWN_VULNERABILITIES_FOUND"
+    },
+    "docker": {
+      "dependencies_inventoried": 186,
+      "dependencies_audited": 186,
+      "skipped_dependencies": [],
+      "vulnerable_packages": 0,
+      "vulnerability_count": 0,
+      "findings": [],
+      "exit_code": 0,
+      "report_sha256": "4854fe8aa959e08b08db03c35351cbec95628d4152bd8bc02b37767ef3a60774",
+      "status": "NO_KNOWN_VULNERABILITIES_FOUND"
+    }
+  },
+  "audit_execution_complete": true,
+  "total_findings_across_audits": 0,
+  "security_gate": "PASS"
+}

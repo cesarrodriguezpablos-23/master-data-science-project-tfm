@@ -1,0 +1,66 @@
+{
+  "validation": {
+    "windows_exit_code": 0,
+    "docker_exit_code": 0,
+    "test_files": 34,
+    "minimum_coverage": 63,
+    "database_unchanged": true,
+    "scientific_artifacts_unchanged": true
+  },
+  "regression": {
+    "windows": {
+      "tests": 1274,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 1,
+      "passed": 1273,
+      "covered_lines": 3097,
+      "total_lines": 4786,
+      "coverage_percent": 64.7096
+    },
+    "docker": {
+      "tests": 1274,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 3,
+      "passed": 1271,
+      "covered_lines": 3062,
+      "total_lines": 4786,
+      "coverage_percent": 63.9783
+    }
+  },
+  "docker_security": {
+    "original": {
+      "critical": 9,
+      "high": 69,
+      "medium": 72,
+      "low": 64,
+      "unclassified": 7,
+      "total": 221
+    },
+    "final": {
+      "critical": 0,
+      "high": 2,
+      "medium": 2,
+      "low": 28,
+      "unclassified": 0,
+      "total": 32
+    },
+    "reduction_percent": 85.52,
+    "scout_policies_met": 4,
+    "scout_policies_total": 7,
+    "all_vulnerabilities_resolved": false
+  },
+  "security_controls": {
+    "ruff": "PASS",
+    "pip_check": "PASS",
+    "baseline_integrity": "PASS",
+    "new_potential_secrets": 0,
+    "google_api_key_matches": 0,
+    "forbidden_repository_files": 0,
+    "yaml_files_validated": 4,
+    "invalid_yaml_files": 0
+  },
+  "remote_ci_verified": false,
+  "production_approved": false
+}

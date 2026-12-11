@@ -1,0 +1,17 @@
+{
+  "files": {
+    "secret_gate_effectiveness.json": {
+      "sha256": "bf03879a918e6638e6505031fe65cd2d1b27d1e3aea6e0d4095028ab4dd5e3c9",
+      "bytes": 995
+    },
+    "secret_review_summary.json": {
+      "sha256": "42ec8ce2ccb5ce78d1a8eca6139a18cec823b443e1b4046a9b9065cfb63a1799",
+      "bytes": 657
+    },
+    "secret_security_validation.json": {
+      "sha256": "99e825be8ac96151834706b406b19f6e1d902560554d00c06fa94bf57fc4ba16",
+      "bytes": 678
+    }
+  },
+  "evidence_count": 3
+}

@@ -1,0 +1,22 @@
+# SmartRecruit AI - Code ownership
+# Repository maintainer and security ownership.
+# Effective review enforcement requires GitHub rulesets.
+
+* @cesarrodriguezpablos-23
+/.github/ @cesarrodriguezpablos-23
+/.secrets.baseline @cesarrodriguezpablos-23
+/scripts/check_secrets.py @cesarrodriguezpablos-23
+/scripts/check_baseline_integrity.py @cesarrodriguezpablos-23
+/requirements*.txt @cesarrodriguezpablos-23
+/pyproject.toml @cesarrodriguezpablos-23
+/Dockerfile @cesarrodriguezpablos-23
+/docker-compose.yml @cesarrodriguezpablos-23
+/src/promotion_policy.py @cesarrodriguezpablos-23
+/src/model_quality_gate.py @cesarrodriguezpablos-23
+/src/model_registry.py @cesarrodriguezpablos-23
+/src/baseline_registry.py @cesarrodriguezpablos-23
+/src/champion_challenger.py @cesarrodriguezpablos-23
+/SECURITY.md @cesarrodriguezpablos-23
+/CONTRIBUTING.md @cesarrodriguezpablos-23
+/LICENSE @cesarrodriguezpablos-23
+/NOTICE.md @cesarrodriguezpablos-23

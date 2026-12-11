@@ -1,0 +1,29 @@
+{
+  "algorithm": "SHA256",
+  "verified_files": 4,
+  "files": [
+    {
+      "file": "audit-local.json",
+      "sha256": "8ab1c9bc10c9a4a043d9aeeb7ea8c98a127e1cfc8aa7f03406ba934e260025f0",
+      "bytes": 11261
+    },
+    {
+      "file": "audit-lock.json",
+      "sha256": "dafa328935ba3861a466aad433bf8b7a6392ce5dd8751f5e321ae5c7d18c4417",
+      "bytes": 10822
+    },
+    {
+      "file": "audit-docker.json",
+      "sha256": "4854fe8aa959e08b08db03c35351cbec95628d4152bd8bc02b37767ef3a60774",
+      "bytes": 10715
+    },
+    {
+      "file": "audit-summary.json",
+      "sha256": "b4758703cf1f62f8365f41d854bfe2fdc0741c9e99e908aebed9e855ad2812a3",
+      "bytes": 1396
+    }
+  ],
+  "integrity_validation": "PASS",
+  "privacy_pattern_validation": "PASS",
+  "comprehensive_privacy_certification": false
+}

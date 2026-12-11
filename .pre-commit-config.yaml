@@ -1,0 +1,49 @@
+# SmartRecruit AI V2 - Local quality and security gates.
+
+minimum_pre_commit_version: "4.7.0"
+
+default_language_version:
+  python: python3.12
+
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-quality
+        name: Ruff static code analysis
+        entry: ruff check src app tests scripts/check_secrets.py scripts/check_baseline_integrity.py
+        language: python
+        additional_dependencies:
+          - ruff==0.17.6
+        pass_filenames: false
+        always_run: true
+
+      - id: baseline-integrity
+        name: Approved secret baseline integrity
+        entry: python scripts/check_baseline_integrity.py
+        language: python
+        pass_filenames: false
+        always_run: true
+
+      - id: secret-security
+        name: Repository secret detection
+        entry: python scripts/check_secrets.py
+        language: python
+        additional_dependencies:
+          - detect-secrets==1.5.0
+        pass_filenames: false
+        always_run: true
+
+      - id: yaml-validation
+        name: YAML syntax validation
+        entry: python scripts/check_yaml.py
+        language: python
+        additional_dependencies:
+          - PyYAML==6.0.4
+        types: [yaml]
+
+      - id: git-whitespace
+        name: Git staged whitespace validation
+        entry: git diff --cached --check
+        language: system
+        pass_filenames: false
+        always_run: true
