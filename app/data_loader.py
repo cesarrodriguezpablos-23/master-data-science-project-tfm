@@ -13,6 +13,9 @@ ROOT = resolve_workspace()
 METRICS_DIR = ROOT / "reports" / "metrics"
 FIGURES_DIR = ROOT / "reports" / "figures"
 ASSETS_DIR = resolve_assets()
+BUNDLED_RESEARCH_DIR = ASSETS_DIR / "research"
+BUNDLED_METRICS_DIR = BUNDLED_RESEARCH_DIR / "metrics"
+BUNDLED_FIGURES_DIR = BUNDLED_RESEARCH_DIR / "figures"
 
 REQUIRED_REPORTS = (
     "eda_summary.json",
@@ -27,13 +30,27 @@ REQUIRED_REPORTS = (
 )
 
 
+def research_directories():
+    """Select a coherent research snapshot."""
+    has_workspace_reports = any(
+        (METRICS_DIR / name).is_file()
+        for name in REQUIRED_REPORTS
+    )
+
+    if has_workspace_reports:
+        return METRICS_DIR, FIGURES_DIR
+
+    return BUNDLED_METRICS_DIR, BUNDLED_FIGURES_DIR
+
+
 @st.cache_data(show_spinner=False)
 def load_report(filename: str) -> dict:
     """Load an approved aggregate JSON report."""
     if filename not in REQUIRED_REPORTS:
         raise ValueError(f"Unsupported report: {filename}")
 
-    path = METRICS_DIR / filename
+    metrics_dir, _ = research_directories()
+    path = metrics_dir / filename
 
     if not path.is_file():
         raise FileNotFoundError(f"Missing report: {path}")
@@ -60,7 +77,8 @@ def figure_path(filename: str) -> Path:
     if Path(filename).name != filename:
         raise ValueError("Invalid figure filename")
 
-    path = FIGURES_DIR / filename
+    _, figures_dir = research_directories()
+    path = figures_dir / filename
 
     if path.suffix.lower() != ".png" or not path.is_file():
         raise FileNotFoundError(f"Missing figure: {filename}")

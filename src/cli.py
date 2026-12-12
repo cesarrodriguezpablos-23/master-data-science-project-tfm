@@ -4,6 +4,7 @@ import argparse
 import os
 import subprocess
 import sys
+from pathlib import Path
 
 from src.paths import (
     PACKAGE_ROOT,
@@ -92,33 +93,62 @@ def dashboard():
         help="Run without opening a browser.",
     )
 
+    parser.add_argument(
+        "--public",
+        action="store_true",
+        help="Launch the standalone public research dashboard.",
+    )
+
     arguments = parser.parse_args()
 
     if not 1 <= arguments.port <= 65535:
         parser.error("Port must be between 1 and 65535.")
 
-    workspace = _workspace()
+    if arguments.public:
+        workspace = (
+            Path.home() / ".smartrecruit" / "public"
+        ).resolve()
 
-    dashboard_path = PACKAGE_ROOT / "app" / "dashboard.py"
+        if any(
+            part.lower() in {"site-packages", "dist-packages"}
+            for part in workspace.parts
+        ):
+            parser.error("Invalid public workspace.")
+
+        try:
+            workspace.mkdir(parents=True, exist_ok=True)
+        except OSError as error:
+            parser.error(f"Cannot create public workspace: {error}")
+
+        dashboard_path = (
+            PACKAGE_ROOT / "app" / "public_dashboard.py"
+        )
+    else:
+        workspace = _workspace()
+        dashboard_path = PACKAGE_ROOT / "app" / "dashboard.py"
 
     if not dashboard_path.is_file():
         parser.error("Bundled dashboard not found.")
 
-    return subprocess.call(
-        [
-            sys.executable,
-            "-P",
-            "-m",
-            "streamlit",
-            "run",
-            str(dashboard_path),
-            f"--server.port={arguments.port}",
-            f"--server.address={arguments.address}",
-            f"--server.headless={str(arguments.headless).lower()}",
-        ],
-        cwd=workspace,
-        env=_environment(workspace),
-    )
+    try:
+        return subprocess.call(
+            [
+                sys.executable,
+                "-P",
+                "-m",
+                "streamlit",
+                "run",
+                str(dashboard_path),
+                f"--server.port={arguments.port}",
+                f"--server.address={arguments.address}",
+                f"--server.headless={str(arguments.headless).lower()}",
+            ],
+            cwd=workspace,
+            env=_environment(workspace),
+        )
+    except KeyboardInterrupt:
+        return 130
+
 
 
 def monitor():

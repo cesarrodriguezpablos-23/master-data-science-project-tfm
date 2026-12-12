@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "smartrecruit-ai"
-version = "2.2.0"
+version = "2.3.0"
 description = "Academic AI-powered recruitment analytics platform with MLOps and LLMOps capabilities"
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
@@ -94,4 +94,8 @@ include = ["src", "src.*", "app", "app.*"]
 namespaces = true
 
 [tool.setuptools.package-data]
-app = ["assets/*.css"]
+app = [
+    "assets/*.css",
+    "assets/research/metrics/*.json",
+    "assets/research/figures/*.png",
+]

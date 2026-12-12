@@ -1771,3 +1771,73 @@ not production recruitment or autonomous hiring decisions.
 Release evidence:
 
 [Publication validation](docs/evidencias/mlops_maturity/10_training_lineage/release-publication.json)
+
+
+## SmartRecruit AI 2.3.0 - Public distribution
+
+### Release status
+
+Version 2.3.0 is prepared for public distribution.
+Publication verification is pending.
+
+### Python installation after publication
+
+Requires Python 3.12.
+
+    pip install smartrecruit-ai==2.3.0
+    smartrecruit --public
+
+The public dashboard uses an independent local workspace.
+The academic CLI remains available with SMARTRECRUIT_HOME.
+
+### Docker installation after publication
+
+    docker pull cesarrodriguezpablos/smartrecruit-ai:2.3.0
+    docker run --rm -p 127.0.0.1:8510:8510 --cap-drop ALL --security-opt no-new-privileges:true cesarrodriguezpablos/smartrecruit-ai:2.3.0
+
+Open http://localhost:8510 in your browser.
+
+### Public dashboard
+
+- Overview.
+- Data analysis.
+- Machine learning.
+- Interpretability.
+- Responsible AI.
+- Recruitment assistant.
+- Talent pool.
+
+The release candidate includes nine aggregate scientific
+reports and fifteen figures from the original research.
+
+These resources represent historical research results,
+not newly trained models or live evaluation results.
+
+Raw datasets, trained models, private databases and
+API credentials are excluded from public distribution.
+
+### Documentary evidence evaluation
+
+- Six synthetic development CVs.
+- Four additional synthetic holdout CVs.
+- Development F1-score: 100%.
+- Synthetic holdout F1-score: 95.83%.
+- Two false positives remain in the holdout.
+
+See [Documentary evaluation](docs/evaluacion_documental/README.md).
+
+### Research provenance and governance
+
+The scientific resources originate from research using
+the JTH dataset, licensed under CC BY-NC 4.0.
+
+Dataset source:
+https://doi.org/10.5281/zenodo.21390581
+
+See NOTICE.md for attribution and licensing conditions.
+
+Redistribution of derived scientific resources remains
+subject to applicable third-party rights.
+
+The scientific deployment decision remains NO-GO.
+No autonomous hiring or production recruitment is authorized.

@@ -80,8 +80,8 @@ def main():
         except (OSError, ValueError):
             st.title(page)
             st.warning(
-                "Los informes cientificos no se incluyen "
-                "en la distribucion publica."
+                "No se han podido cargar los informes "
+                "cientificos de investigacion."
             )
             st.info(
                 "Configure un espacio de trabajo autorizado "

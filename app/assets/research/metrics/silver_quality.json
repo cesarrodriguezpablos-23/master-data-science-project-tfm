@@ -1,0 +1,73 @@
+{
+    "layer": "silver",
+    "source_record": "21390581",
+    "missing_candidate_references": 0,
+    "missing_job_references": 0,
+    "tables": {
+        "candidates": {
+            "rows": 37554,
+            "columns": 11,
+            "null_primary_keys": 0,
+            "duplicate_primary_keys": 0,
+            "size_bytes": 1959254,
+            "missing_percent": {
+                "candidate_id": 0.0,
+                "create_date": 7.42,
+                "skills": 11.37,
+                "expertise_area": 7.95,
+                "job_category": 26.85,
+                "years_experience": 83.5,
+                "contract_type": 14.87,
+                "llm_years_of_work_experience": 0.0,
+                "llm_hard_skills": 12.05,
+                "llm_programming_languages": 29.76,
+                "llm_tools_technologies": 15.06
+            }
+        },
+        "jobs": {
+            "rows": 6011,
+            "columns": 11,
+            "null_primary_keys": 0,
+            "duplicate_primary_keys": 0,
+            "size_bytes": 202635,
+            "missing_percent": {
+                "job_id": 0.0,
+                "create_date": 0.0,
+                "job_category": 78.56,
+                "skills": 2.2,
+                "contract_type": 0.0,
+                "expertise_area": 30.58,
+                "years_experience": 88.87,
+                "llm_required_years_of_work_experience": 0.0,
+                "llm_hard_skills": 0.28,
+                "llm_programming_languages": 20.51,
+                "llm_tools_technologies": 4.69
+            }
+        },
+        "history": {
+            "rows": 42288,
+            "columns": 15,
+            "null_primary_keys": 0,
+            "duplicate_primary_keys": 0,
+            "size_bytes": 790957,
+            "missing_percent": {
+                "application_id": 0.0,
+                "candidate_id": 0.0,
+                "job_id": 0.0,
+                "spontaneous_application_date": 91.92,
+                "shortlist_date": 10.77,
+                "qualification_date": 42.69,
+                "resume_sent_to_company_date": 83.17,
+                "1st_interview_date": 93.35,
+                "2nd_interview_date": 98.05,
+                "3rd_interview_date": 99.46,
+                "4th_interview_date": 99.84,
+                "job_offer_proposed_date": 97.87,
+                "job_offer_accepted_date": 97.97,
+                "end_of_process_date": 73.87,
+                "last_stage_reached": 0.0
+            }
+        }
+    },
+    "repeated_candidate_job_pairs": 980
+}
