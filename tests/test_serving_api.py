@@ -592,3 +592,38 @@ def test_telemetry_disabled(
         assert response.status_code == 200
 
         assert response.json()["telemetry_enabled"] is False
+
+
+def test_prediction_endpoint_bounded_latency(client, sample):
+    from time import perf_counter
+
+    maximum_latency_ms = 500.0
+
+    warmup = client.post("/predict", json=sample)
+    assert warmup.status_code == 200
+
+    measurements = []
+
+    for _ in range(20):
+        started = perf_counter()
+
+        response = client.post("/predict", json=sample)
+
+        elapsed_ms = (perf_counter() - started) * 1000
+
+        assert response.status_code == 200
+        assert response.json()["governance"]["deployment_decision"] == "NO-GO"
+
+        measurements.append(elapsed_ms)
+
+    maximum = max(measurements)
+    average = sum(measurements) / len(measurements)
+
+    print(f"\nRequests measured: {len(measurements)}")
+    print(f"Average latency: {average:.2f} ms")
+    print(f"Maximum latency: {maximum:.2f} ms")
+    print(f"Latency threshold: {maximum_latency_ms:.2f} ms")
+
+    assert maximum < maximum_latency_ms, (
+        f"Endpoint latency exceeded: {maximum:.2f} ms"
+    )

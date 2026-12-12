@@ -44,6 +44,21 @@ else:
     from paths import resolve_workspace
 
 
+
+if __package__:
+    from .split_data import DATA_PATH
+    from .training_lineage import (
+        load_versioned_data,
+        record_training_run,
+    )
+else:
+    from split_data import DATA_PATH
+    from training_lineage import (
+        load_versioned_data,
+        record_training_run,
+    )
+
+
 ROOT = resolve_workspace()
 
 METRICS_DIR = ROOT / "reports" / "metrics"
@@ -73,9 +88,25 @@ PARAMETER_GRIDS = {
 }
 
 
-def main():
+def main(tracking=None):
 
-    df = load_data()
+    if tracking is not None:
+        metrics_dir = tracking["output_dir"] / "metrics"
+        models_dir = tracking["output_dir"] / "models"
+    else:
+        metrics_dir = METRICS_DIR
+        models_dir = MODELS_DIR
+
+    metrics_dir.mkdir(parents=True, exist_ok=True)
+    models_dir.mkdir(parents=True, exist_ok=True)
+
+
+    if tracking is not None:
+        df, manifest = load_versioned_data(
+            DATA_PATH, load_data
+        )
+    else:
+        df = load_data()
 
     train, validation, _ = temporal_split(
         df,
@@ -150,6 +181,46 @@ def main():
                 "validation": metrics,
             }
 
+
+            if tracking is not None:
+
+                trial_path = (
+                    models_dir
+                    / f"trial_{counter:03d}_{model_name}.joblib"
+                )
+
+                joblib.dump(pipeline, trial_path)
+
+                logged_metrics = {
+                    f"validation_{key}": float(value)
+                    for key, value in metrics.items()
+                    if isinstance(value, (int, float))
+                }
+
+                logged_metrics["training_seconds"] = float(
+                    duration
+                )
+
+                result["mlflow_run_id"] = record_training_run(
+                    tracking_uri=tracking["uri"],
+                    experiment_id=tracking["experiment_id"],
+                    run_name=f"tuning_{model_name}_{counter:03d}",
+                    manifest=manifest,
+                    parameters={
+                        "model": model_name,
+                        "experiment": "B",
+                        "trial": counter,
+                        "random_state": RANDOM_STATE,
+                        "validation_start": "2024-07-01",
+                        "training_rows": len(train),
+                        "validation_rows": len(validation),
+                        **params,
+                    },
+                    metrics=logged_metrics,
+                    model_path=trial_path,
+                    report=result,
+                )
+
             results.append(result)
 
             print(
@@ -167,7 +238,7 @@ def main():
                 best_result = result
 
         model_path = (
-            MODELS_DIR
+            models_dir
             / f"B_{model_name}_tuned.joblib"
         )
 
@@ -207,7 +278,7 @@ def main():
     }
 
     report_path = (
-        METRICS_DIR / "tuning_results.json"
+        metrics_dir / "tuning_results.json"
     )
 
     report_path.write_text(
@@ -250,7 +321,7 @@ def main():
     )
 
     print(f"\n[OK] Configuraciones evaluadas: {len(results)}")
-    print("[OK] Tres modelos optimizados")
+    print(f"[OK] Modelos optimizados: {len(PARAMETER_GRIDS)}")
     print("[OK] Informe JSON generado")
     print("[OK] Test 2025 no evaluado")
 

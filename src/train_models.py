@@ -55,6 +55,21 @@ else:
     from paths import resolve_workspace
 
 
+
+if __package__:
+    from .split_data import DATA_PATH
+    from .training_lineage import (
+        load_versioned_data,
+        record_training_run,
+    )
+else:
+    from split_data import DATA_PATH
+    from training_lineage import (
+        load_versioned_data,
+        record_training_run,
+    )
+
+
 ROOT = resolve_workspace()
 
 METRICS_DIR = ROOT / "reports" / "metrics"
@@ -175,17 +190,33 @@ def evaluate_model(pipeline, data):
     )
 
 
-def main():
+def main(tracking=None):
 
-    METRICS_DIR.mkdir(
+    if tracking is not None:
+        metrics_dir = tracking["output_dir"] / "metrics"
+        models_dir = tracking["output_dir"] / "models"
+    else:
+        metrics_dir = METRICS_DIR
+        models_dir = MODELS_DIR
+
+    metrics_dir.mkdir(parents=True, exist_ok=True)
+    models_dir.mkdir(parents=True, exist_ok=True)
+
+
+    metrics_dir.mkdir(
         parents=True, exist_ok=True
     )
 
-    MODELS_DIR.mkdir(
+    models_dir.mkdir(
         parents=True, exist_ok=True
     )
 
-    df = load_data()
+    if tracking is not None:
+        df, manifest = load_versioned_data(
+            DATA_PATH, load_data
+        )
+    else:
+        df = load_data()
 
     results = []
 
@@ -281,7 +312,7 @@ def main():
             )
 
             model_path = (
-                MODELS_DIR
+                models_dir
                 / f"{experiment}_{model_name}.joblib"
             )
 
@@ -302,6 +333,43 @@ def main():
                 "unseen_jobs_validation": unseen_metrics,
                 "model_file": model_path.name,
             }
+
+
+            if tracking is not None:
+
+                logged_metrics = {
+                    "training_seconds": float(duration)
+                }
+
+                for partition in (
+                    "train",
+                    "validation",
+                    "common_validation",
+                    "unseen_jobs_validation",
+                ):
+                    for key, value in result[partition].items():
+                        if isinstance(value, (int, float)):
+                            logged_metrics[
+                                f"{partition}_{key}"
+                            ] = float(value)
+
+                result["mlflow_run_id"] = record_training_run(
+                    tracking_uri=tracking["uri"],
+                    experiment_id=tracking["experiment_id"],
+                    run_name=f"initial_{experiment}_{model_name}",
+                    manifest=manifest,
+                    parameters={
+                        "model": model_name,
+                        "experiment": experiment,
+                        "validation_start": cutoff,
+                        "random_state": RANDOM_STATE,
+                        "training_rows": len(train),
+                        "validation_rows": len(validation),
+                    },
+                    metrics=logged_metrics,
+                    model_path=model_path,
+                    report=result,
+                )
 
             results.append(result)
 
@@ -345,7 +413,7 @@ def main():
     }
 
     report_path = (
-        METRICS_DIR
+        metrics_dir
         / "initial_model_results.json"
     )
 
@@ -401,7 +469,7 @@ def main():
         ranking.round(4).to_string(index=False)
     )
 
-    print("\n[OK] Ocho modelos entrenados")
+    print(f"\n[OK] Modelos entrenados: {len(results)}")
     print("[OK] Metricas calculadas")
     print("[OK] Modelos guardados localmente")
     print("[OK] Test 2025 no evaluado")

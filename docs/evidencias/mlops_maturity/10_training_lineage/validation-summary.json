@@ -1,0 +1,26 @@
+{
+  "project": "SmartRecruit AI",
+  "version": "2.2.0",
+  "maturity_block": 10,
+  "environment": "Windows Python 3.12.10",
+  "tests": {
+    "total": 1428,
+    "passed": 1427,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 1
+  },
+  "coverage": {
+    "covered_statements": 3451,
+    "total_statements": 5185,
+    "percentage": 66.56,
+    "minimum_required": 63
+  },
+  "historical_registry_unchanged": true,
+  "local_quality_gate": "PASS",
+  "remote_ci_verified": false,
+  "pypi_published": false,
+  "docker_hub_published": false,
+  "production_approved": false,
+  "governance": "NO-GO"
+}

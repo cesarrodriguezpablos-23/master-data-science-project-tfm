@@ -820,7 +820,7 @@ def test_complete_training_workflow(
 
     assert "EXPERIMENTO A" in output
     assert "EXPERIMENTO B" in output
-    assert "[OK] Ocho modelos entrenados" in output
+    assert "[OK] Modelos entrenados: 8" in output
     assert "[OK] Test 2025 no evaluado" in output
     assert "ENTRENAMIENTO INICIAL COMPLETADO" in output
 

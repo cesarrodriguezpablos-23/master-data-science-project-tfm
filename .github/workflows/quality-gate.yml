@@ -160,6 +160,7 @@ jobs:
             tests/test_model_pipeline.py \
             tests/test_training_metrics.py \
             tests/test_training_smoke.py \
+            tests/test_training_lineage.py tests/test_academic_aliases.py \
             tests/test_registry_lifecycle_integration.py \
             -q \
             --cov-config=.coveragerc \
@@ -319,6 +320,7 @@ jobs:
             tests/test_model_pipeline.py \
             tests/test_training_metrics.py \
             tests/test_training_smoke.py \
+            tests/test_training_lineage.py tests/test_academic_aliases.py \
             tests/test_registry_lifecycle_integration.py \
             -q \
             --cov-config=.coveragerc \
