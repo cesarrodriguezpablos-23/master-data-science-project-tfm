@@ -1,0 +1,377 @@
+{
+  "dataset": "SmartRecruit AI synthetic CV benchmark v1",
+  "annotation_method": "manual_reference_before_execution",
+  "requirements": [
+    "Python",
+    "SQL",
+    "AWS",
+    "PySpark",
+    "Docker",
+    "Airflow",
+    "Git",
+    "ETL",
+    "Kubernetes",
+    "Java"
+  ],
+  "documents": [
+    {
+      "id": "cv_01",
+      "filename": "cv_01.pdf",
+      "scenario": "Experiencia profesional explicita",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "PySpark": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Docker": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Airflow": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Kubernetes": {
+          "positive": false,
+          "pages": []
+        },
+        "Java": {
+          "positive": false,
+          "pages": []
+        }
+      }
+    },
+    {
+      "id": "cv_02",
+      "filename": "cv_02.pdf",
+      "scenario": "Competencias tecnicas enumeradas",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "PySpark": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Docker": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Airflow": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Kubernetes": {
+          "positive": false,
+          "pages": []
+        },
+        "Java": {
+          "positive": false,
+          "pages": []
+        }
+      }
+    },
+    {
+      "id": "cv_03",
+      "filename": "cv_03.pdf",
+      "scenario": "Negaciones e interes formativo",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": false,
+          "pages": []
+        },
+        "PySpark": {
+          "positive": false,
+          "pages": []
+        },
+        "Docker": {
+          "positive": false,
+          "pages": []
+        },
+        "Airflow": {
+          "positive": false,
+          "pages": []
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": false,
+          "pages": []
+        },
+        "Kubernetes": {
+          "positive": false,
+          "pages": []
+        },
+        "Java": {
+          "positive": false,
+          "pages": []
+        }
+      }
+    },
+    {
+      "id": "cv_04",
+      "filename": "cv_04.pdf",
+      "scenario": "Sinonimos y abreviaturas",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "PySpark": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Docker": {
+          "positive": false,
+          "pages": []
+        },
+        "Airflow": {
+          "positive": false,
+          "pages": []
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Kubernetes": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Java": {
+          "positive": false,
+          "pages": []
+        }
+      }
+    },
+    {
+      "id": "cv_05",
+      "filename": "cv_05.pdf",
+      "scenario": "Contextos ambiguos y mixtos",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": false,
+          "pages": []
+        },
+        "PySpark": {
+          "positive": false,
+          "pages": []
+        },
+        "Docker": {
+          "positive": false,
+          "pages": []
+        },
+        "Airflow": {
+          "positive": false,
+          "pages": []
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": false,
+          "pages": []
+        },
+        "Kubernetes": {
+          "positive": false,
+          "pages": []
+        },
+        "Java": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "cv_06",
+      "filename": "cv_06.pdf",
+      "scenario": "Evidencias distribuidas en varias paginas",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1,
+            3
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": true,
+          "pages": [
+            2
+          ]
+        },
+        "PySpark": {
+          "positive": true,
+          "pages": [
+            2
+          ]
+        },
+        "Docker": {
+          "positive": true,
+          "pages": [
+            3
+          ]
+        },
+        "Airflow": {
+          "positive": true,
+          "pages": [
+            3
+          ]
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": true,
+          "pages": [
+            2
+          ]
+        },
+        "Kubernetes": {
+          "positive": false,
+          "pages": []
+        },
+        "Java": {
+          "positive": false,
+          "pages": []
+        }
+      }
+    }
+  ]
+}

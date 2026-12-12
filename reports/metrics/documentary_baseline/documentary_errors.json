@@ -1,0 +1,114 @@
+[
+  {
+    "document": "cv_04",
+    "requirement": "AWS",
+    "expected": true,
+    "predicted": false,
+    "outcome": "FN",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_04",
+    "requirement": "ETL",
+    "expected": true,
+    "predicted": false,
+    "outcome": "FN",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_04",
+    "requirement": "Kubernetes",
+    "expected": true,
+    "predicted": false,
+    "outcome": "FN",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_05",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": false,
+    "outcome": "FN",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. SQL: conocimientos basicos. AWS era gestionado por otro departamento.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "AWS",
+    "expected": false,
+    "predicted": true,
+    "outcome": "FP",
+    "expected_pages": [],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "SQL: conocimientos basicos. AWS era gestionado por otro departamento. Docker figura en los requisitos de mi puesto",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "Docker",
+    "expected": false,
+    "predicted": true,
+    "outcome": "FP",
+    "expected_pages": [],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "AWS era gestionado por otro departamento. Docker figura en los requisitos de mi puesto pero nunca lo he utilizado.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "Airflow",
+    "expected": false,
+    "predicted": true,
+    "outcome": "FP",
+    "expected_pages": [],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 1,
+        "excerpt": "Java: competencia tecnica. Airflow: tecnologia que utiliza mi equipo, sin participacion personal.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  }
+]

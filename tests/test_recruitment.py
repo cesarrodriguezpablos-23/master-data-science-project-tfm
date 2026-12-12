@@ -36,6 +36,7 @@ def make_profile(matches):
                         "term": name,
                         "page": 1,
                         "excerpt": f"Proyecto de demostracion con {name}",
+                        "classification": "experiencia_documentada",
                     }
                 ] if index < matches else [],
             }

@@ -1,0 +1,708 @@
+[
+  {
+    "document": "validation_01",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "English professional experience Developed data pipelines using Python. Designed SQL queries for analytics.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_01",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Developed data pipelines using Python. Designed SQL queries for analytics. Deployed applications on Amazon Web Services.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_01",
+    "requirement": "AWS",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "Designed SQL queries for analytics. Deployed applications on Amazon Web Services. Built distributed workflows with PySpark.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_01",
+    "requirement": "PySpark",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "PySpark",
+        "page": 1,
+        "excerpt": "Deployed applications on Amazon Web Services. Built distributed workflows with PySpark. Implemented Docker containers.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_01",
+    "requirement": "Docker",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "Built distributed workflows with PySpark. Implemented Docker containers. Git and ETL.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_01",
+    "requirement": "Airflow",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_01",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Implemented Docker containers. Git and ETL. No experience with Java.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_01",
+    "requirement": "ETL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "ETL",
+        "page": 1,
+        "excerpt": "Implemented Docker containers. Git and ETL. No experience with Java.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_01",
+    "requirement": "Kubernetes",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_01",
+    "requirement": "Java",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Java",
+        "page": 1,
+        "excerpt": "Git and ETL. No experience with Java. Documento sintetico de validacion. Pagina 1",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "validation_02",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Procesamiento distribuido con Apache Spark. Competencias: Python y Git. Implementacion de servicios con Docker.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_02",
+    "requirement": "SQL",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_02",
+    "requirement": "AWS",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_02",
+    "requirement": "PySpark",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_02",
+    "requirement": "Docker",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "Competencias: Python y Git. Implementacion de servicios con Docker. Interes en aprender Airflow.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_02",
+    "requirement": "Airflow",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 1,
+        "excerpt": "Implementacion de servicios con Docker. Interes en aprender Airflow. Documento sintetico de validacion. Pagina 1",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "validation_02",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Procesamiento distribuido con Apache Spark. Competencias: Python y Git. Implementacion de servicios con Docker.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_02",
+    "requirement": "ETL",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_02",
+    "requirement": "Kubernetes",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_02",
+    "requirement": "Java",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_03",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Negaciones y experiencia de terceros Desarrollo de procesos con Python. SQL: conocimientos basicos.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_03",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Desarrollo de procesos con Python. SQL: conocimientos basicos. AWS: gestionado exclusivamente por mis companeros.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_03",
+    "requirement": "AWS",
+    "expected": false,
+    "predicted": true,
+    "outcome": "FP",
+    "expected_pages": [],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "SQL: conocimientos basicos. AWS: gestionado exclusivamente por mis companeros. Docker: nunca he usado esta tecnologia.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_03",
+    "requirement": "PySpark",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_03",
+    "requirement": "Docker",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "AWS: gestionado exclusivamente por mis companeros. Docker: nunca he usado esta tecnologia. Airflow: pendiente de aprender.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "validation_03",
+    "requirement": "Airflow",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 1,
+        "excerpt": "Docker: nunca he usado esta tecnologia. Airflow: pendiente de aprender. Implementacion de procesos ETL.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "validation_03",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Implementacion de procesos ETL. Competencias: Git. No he utilizado Kubernetes.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_03",
+    "requirement": "ETL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "ETL",
+        "page": 1,
+        "excerpt": "Airflow: pendiente de aprender. Implementacion de procesos ETL. Competencias: Git.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_03",
+    "requirement": "Kubernetes",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Kubernetes",
+        "page": 1,
+        "excerpt": "Competencias: Git. No he utilizado Kubernetes. Documento sintetico de validacion. Pagina 1",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "validation_03",
+    "requirement": "Java",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "validation_04",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Experiencia multipagina y contexto mixto Desarrollo de aplicaciones con Python. Competencias: SQL, Git y Docker.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. Competencias: SQL, Git y Docker. Implementacion de servicios en K8s.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "AWS",
+    "expected": false,
+    "predicted": true,
+    "outcome": "FP",
+    "expected_pages": [],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 2,
+        "excerpt": "Construccion de procesos ETL. AWS: no dispongo de experiencia. Desarrollo con Java.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "PySpark",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      2
+    ],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "PySpark",
+        "page": 2,
+        "excerpt": "Experiencia multipagina y contexto mixto Desarrollo de procesos con PySpark. Automatizacion de pipelines con Airflow.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "Docker",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. Competencias: SQL, Git y Docker. Implementacion de servicios en K8s.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "Airflow",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      2
+    ],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 2,
+        "excerpt": "Desarrollo de procesos con PySpark. Automatizacion de pipelines con Airflow. Construccion de procesos ETL.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. Competencias: SQL, Git y Docker. Implementacion de servicios en K8s.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "ETL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      2
+    ],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "ETL",
+        "page": 2,
+        "excerpt": "Automatizacion de pipelines con Airflow. Construccion de procesos ETL. AWS: no dispongo de experiencia.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "Kubernetes",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Kubernetes",
+        "page": 1,
+        "excerpt": "Competencias: SQL, Git y Docker. Implementacion de servicios en K8s. Documento sintetico de validacion. Pagina 1",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "Java",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      2
+    ],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "Java",
+        "page": 2,
+        "excerpt": "AWS: no dispongo de experiencia. Desarrollo con Java. Documento sintetico de validacion. Pagina 2",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  }
+]

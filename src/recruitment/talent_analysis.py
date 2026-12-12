@@ -42,6 +42,7 @@ def analyze_talent_pool(analysis, db_path=DB_PATH):
                     "term": item.requirement,
                     "page": item.page,
                     "excerpt": item.excerpt,
+                    "classification": item.classification,
                 })
 
             requirements.append({
@@ -50,7 +51,13 @@ def analyze_talent_pool(analysis, db_path=DB_PATH):
                 "source_quote": requirement["source_quote"],
                 "status": (
                     "referencias_localizadas"
-                    if references
+                    if any(
+                        ref["classification"] in (
+                            "experiencia_documentada",
+                            "competencia_declarada",
+                        )
+                        for ref in references
+                    )
                     else "pendiente_de_verificar"
                 ),
                 "references": references,
@@ -101,11 +108,29 @@ def filter_documentary_results(
         referenced = {
             item["requirement"]
             for item in profile["requirements"]
-            if item["references"]
+            if any(
+                ref.get("classification") in (
+                    "experiencia_documentada",
+                    "competencia_declarada",
+                )
+                for ref in item["references"]
+            )
+        }
+
+        contextualized = {
+            item["requirement"]
+            for item in profile["requirements"]
+            if any(
+                ref.get("classification") == "experiencia_documentada"
+                for ref in item["references"]
+            )
         }
 
         matched = selected.intersection(referenced)
-        pending = selected.difference(referenced)
+        confirmed = selected.intersection(contextualized)
+        pending = selected.difference(matched)
+        mentions_only = matched.difference(confirmed)
+        missing = selected.difference(referenced)
 
         coverage = (
             100 * len(matched) / len(selected)
@@ -121,6 +146,14 @@ def filter_documentary_results(
             "documentary_coverage": (
                 round(coverage, 2) if selected else None
             ),
+            "contextualized_coverage": (
+                round(100 * len(confirmed) / len(selected), 2)
+                if selected else None
+            ),
+            "contextualized_requirements": sorted(confirmed),
+            "contextualized_count": len(confirmed),
+            "mentions_only_requirements": sorted(mentions_only),
+            "missing_requirements": sorted(missing),
             "matched_requirements": sorted(matched),
             "pending_requirements": sorted(pending),
             "matched_count": len(matched),
@@ -136,6 +169,9 @@ def build_executive_summary(analysis, profile):
     matched = profile.get("matched_requirements", [])
     pending = profile.get("pending_requirements", [])
     coverage = profile.get("documentary_coverage")
+    contextual = profile.get("contextualized_coverage")
+    experienced = profile.get("contextualized_requirements", [])
+    declared = profile.get("mentions_only_requirements", [])
 
     paragraphs = [
         f"Perfil: {profile['display_name']}.",
@@ -146,35 +182,59 @@ def build_executive_summary(analysis, profile):
         paragraphs.append(
             f"El documento presenta una coincidencia "
             f"del {coverage:.1f}% con los requisitos "
-            f"seleccionados en la oferta."
+            f"seleccionados en la oferta, considerando "
+            f"competencias declaradas y referencias "
+            f"con contexto de experiencia."
+        )
+
+    if contextual is not None:
+        paragraphs.append(
+            f"Cobertura con contexto de experiencia: "
+            f"{contextual:.1f}%."
         )
 
     if matched:
         paragraphs.append(
-            "Se han localizado referencias relacionadas "
-            "con los siguientes requisitos: "
+            "Requisitos con referencias documentales: "
             + ", ".join(matched)
-            + ". Estas referencias justifican una revision "
-            "profesional mas detallada del perfil."
+            + "."
+        )
+
+    if experienced:
+        paragraphs.append(
+            "Requisitos asociados a actividades profesionales "
+            "descritas en el CV: "
+            + ", ".join(experienced)
+            + "."
+        )
+
+    if declared:
+        paragraphs.append(
+            "Competencias declaradas sin contexto de "
+            "experiencia localizado: "
+            + ", ".join(declared)
+            + ". Se recomienda verificar su nivel de dominio."
         )
 
     if pending:
         paragraphs.append(
             "Durante la entrevista se recomienda verificar: "
             + ", ".join(pending)
-            + "."
+            + ". Estos requisitos carecen de referencias "
+            "positivas o contienen menciones no acreditadas."
         )
     elif matched:
         paragraphs.append(
             "Todos los requisitos seleccionados cuentan "
-            "con alguna referencia documental."
+            "con alguna referencia documental positiva."
         )
 
     paragraphs.append(
         "Las referencias deben contrastarse con el CV "
         "original y la entrevista profesional. "
         "La coincidencia documental no acredita por si "
-        "sola conocimientos ni experiencia."
+        "sola conocimientos ni experiencia. "
+        "La clasificacion es orientativa y puede contener errores."
     )
 
     return "\n\n".join(paragraphs)

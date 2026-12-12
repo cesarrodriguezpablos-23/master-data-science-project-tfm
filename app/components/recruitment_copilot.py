@@ -11,6 +11,7 @@ from src.recruitment.pdf_reader import read_resume
 from src.recruitment.talent_pool import (
     register_candidate,
     list_documents,
+    load_document,
 )
 from src.recruitment.demo_data import seed_demo_database
 from src.recruitment.talent_analysis import (
@@ -41,6 +42,107 @@ def reset_results():
         "copilot_interview_profile",
     ]:
         st.session_state.pop(key, None)
+
+
+
+def render_documentary_evidence(profile):
+    """Show documentary references before executive summaries."""
+
+    st.markdown("### Evidencias documentales")
+
+    st.caption(
+        "Clasificacion orientativa. Las referencias "
+        "requieren validacion humana."
+    )
+
+    document = load_document(profile["document_id"])
+
+    pages = {
+        page.number: page.text
+        for page in document.pages
+    }
+
+    pending = []
+
+    for requirement in profile["requirements"]:
+
+        st.markdown("**" + requirement["requirement"] + "**")
+        st.caption("Prioridad: " + requirement["priority"])
+
+        references = requirement["references"]
+
+        confirmed = any(
+            ref.get("classification") in (
+                "experiencia_documentada",
+                "competencia_declarada",
+            )
+            for ref in references
+        )
+
+        if not confirmed:
+            pending.append(requirement["requirement"])
+
+        if not references:
+            st.warning("Sin evidencia localizada.")
+            continue
+
+        for reference in references:
+
+            st.text(reference["excerpt"])
+
+            st.caption(
+                f"Documento: {profile['filename']} | "
+                f"Pagina {reference['page']} | "
+                f"Termino: {reference['term']}"
+            )
+
+            if (
+                reference.get("classification")
+                == "experiencia_documentada"
+            ):
+                st.success(
+                    "Contexto de experiencia documentada"
+                )
+            elif (
+                reference.get("classification")
+                == "competencia_declarada"
+            ):
+                st.success(
+                    "Competencia declarada en el CV"
+                )
+            else:
+                st.warning(
+                    "Mencion no acreditada. "
+                    "Pendiente de verificar."
+                )
+
+            with st.expander(
+                f"Consultar pagina {reference['page']} del CV"
+            ):
+                st.text(
+                    pages.get(
+                        reference["page"],
+                        "Pagina no disponible.",
+                    )
+                )
+
+    st.markdown("### Requisitos pendientes de verificar")
+
+    if pending:
+        for requirement in pending:
+            st.write("-", requirement)
+
+        st.caption(
+            "Contrasta estos requisitos durante la entrevista."
+        )
+    else:
+        st.info(
+            "Todos los requisitos presentan competencias "
+            "declaradas o experiencias descritas. "
+            "La validacion profesional sigue siendo necesaria."
+        )
+
+    st.divider()
 
 
 def render():
@@ -395,11 +497,6 @@ def render():
                     if item["references"]
                 ]
 
-                pending = [
-                    item
-                    for item in profile["requirements"]
-                    if not item["references"]
-                ]
 
                 with st.container(border=True):
 
@@ -411,44 +508,7 @@ def render():
                         + profile["filename"]
                     )
 
-                    st.markdown("**Referencias localizadas**")
-
-                    if references:
-
-                        for item in references:
-
-                            with st.expander(
-                                item["requirement"]
-                            ):
-
-                                st.caption(
-                                    "Prioridad en la oferta: "
-                                    + item["priority"]
-                                )
-
-                                for reference in item["references"]:
-
-                                    st.caption(
-                                        f"Pagina {reference['page']} | "
-                                        f"Termino: {reference['term']}"
-                                    )
-
-                                    st.text(reference["excerpt"])
-
-                    else:
-
-                        st.caption(
-                            "No se localizaron referencias textuales."
-                        )
-
-                    if pending:
-
-                        with st.expander(
-                            "Aspectos pendientes de verificar"
-                        ):
-
-                            for item in pending:
-                                st.write("-", item["requirement"])
+                    render_documentary_evidence(profile)
 
     with tabs[1]:
 
@@ -585,6 +645,8 @@ def render():
                     st.subheader(profile["display_name"])
                     st.caption(profile["filename"])
 
+                    render_documentary_evidence(profile)
+
                     st.markdown("**Resumen ejecutivo del perfil**")
 
                     summary = build_executive_summary(
@@ -701,12 +763,34 @@ def render():
 
                     if coverage is not None:
 
-                        st.metric(
-                            "Coincidencia documental",
-                            f"{coverage:.1f}%",
-                        )
+                        col1, col2 = st.columns(2)
 
-                        st.progress(coverage / 100)
+                        with col1:
+                            st.metric(
+                                "Cobertura documental",
+                                f"{coverage:.1f}%",
+                            )
+                            st.progress(coverage / 100)
+                            st.caption(
+                                "Referencias textuales localizadas."
+                            )
+
+                        with col2:
+                            contextual = profile["contextualized_coverage"]
+
+                            st.metric(
+                                "Cobertura contextualizada",
+                                f"{contextual:.1f}%",
+                            )
+                            st.progress(contextual / 100)
+                            st.caption(
+                                "Referencias con contexto de experiencia."
+                            )
+
+                        st.caption(
+                            "Estos indicadores no constituyen "
+                            "una puntuacion de idoneidad profesional."
+                        )
 
                         st.caption(
                             f"{profile['matched_count']} de "
@@ -714,11 +798,10 @@ def render():
                             "requisitos con referencias"
                         )
 
-                        with st.expander(
-                            "Requisitos pendientes de verificar"
-                        ):
-                            for item in profile["pending_requirements"]:
-                                st.write("-", item)
+                        st.caption(
+                            "Los requisitos pendientes se muestran "
+                            "junto a las evidencias documentales."
+                        )
 
                     else:
                         st.info(
@@ -785,9 +868,19 @@ def render():
 
                     matrix[label] = {
                         item["requirement"]: (
-                            "Referencia localizada"
-                            if item["references"]
-                            else "Pendiente de verificar"
+                            "Si - Competencia localizada"
+                            if any(
+                                ref.get("classification") in (
+                                    "experiencia_documentada",
+                                    "competencia_declarada",
+                                )
+                                for ref in item["references"]
+                            )
+                            else (
+                                "Pendiente de verificar"
+                                if item["references"]
+                                else "Sin evidencia localizada"
+                            )
                         )
                         for item in profile["requirements"]
                     }
@@ -805,30 +898,7 @@ def render():
                     + profile["filename"]
                 ):
 
-                    for requirement in profile["requirements"]:
-
-                        st.markdown(
-                            "**" + requirement["requirement"] + "**"
-                        )
-
-                        st.caption(requirement["priority"])
-
-                        if requirement["references"]:
-
-                            for reference in requirement["references"]:
-
-                                st.caption(
-                                    f"Termino: {reference['term']} | "
-                                    f"Pagina: {reference['page']}"
-                                )
-
-                                st.text(reference["excerpt"])
-
-                        else:
-
-                            st.caption(
-                                "Sin referencias localizadas."
-                            )
+                    render_documentary_evidence(profile)
 
     with tabs[3]:
 

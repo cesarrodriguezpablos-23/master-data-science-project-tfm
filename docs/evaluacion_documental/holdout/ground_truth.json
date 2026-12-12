@@ -1,0 +1,252 @@
+{
+  "dataset": "SmartRecruit AI synthetic holdout v1",
+  "annotation_method": "manual_reference_before_execution",
+  "requirements": [
+    "Python",
+    "SQL",
+    "AWS",
+    "PySpark",
+    "Docker",
+    "Airflow",
+    "Git",
+    "ETL",
+    "Kubernetes",
+    "Java"
+  ],
+  "documents": [
+    {
+      "id": "validation_01",
+      "filename": "validation_01.pdf",
+      "scenario": "English professional experience",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "PySpark": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Docker": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Airflow": {
+          "positive": false,
+          "pages": []
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Kubernetes": {
+          "positive": false,
+          "pages": []
+        },
+        "Java": {
+          "positive": false,
+          "pages": []
+        }
+      }
+    },
+    {
+      "id": "validation_02",
+      "filename": "validation_02.pdf",
+      "scenario": "Tecnologias similares y limites de palabras",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": false,
+          "pages": []
+        },
+        "AWS": {
+          "positive": false,
+          "pages": []
+        },
+        "PySpark": {
+          "positive": false,
+          "pages": []
+        },
+        "Docker": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Airflow": {
+          "positive": false,
+          "pages": []
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": false,
+          "pages": []
+        },
+        "Kubernetes": {
+          "positive": false,
+          "pages": []
+        },
+        "Java": {
+          "positive": false,
+          "pages": []
+        }
+      }
+    },
+    {
+      "id": "validation_03",
+      "filename": "validation_03.pdf",
+      "scenario": "Negaciones y experiencia de terceros",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": false,
+          "pages": []
+        },
+        "PySpark": {
+          "positive": false,
+          "pages": []
+        },
+        "Docker": {
+          "positive": false,
+          "pages": []
+        },
+        "Airflow": {
+          "positive": false,
+          "pages": []
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Kubernetes": {
+          "positive": false,
+          "pages": []
+        },
+        "Java": {
+          "positive": false,
+          "pages": []
+        }
+      }
+    },
+    {
+      "id": "validation_04",
+      "filename": "validation_04.pdf",
+      "scenario": "Experiencia multipagina y contexto mixto",
+      "requirements": {
+        "Python": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "SQL": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "AWS": {
+          "positive": false,
+          "pages": []
+        },
+        "PySpark": {
+          "positive": true,
+          "pages": [
+            2
+          ]
+        },
+        "Docker": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Airflow": {
+          "positive": true,
+          "pages": [
+            2
+          ]
+        },
+        "Git": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "ETL": {
+          "positive": true,
+          "pages": [
+            2
+          ]
+        },
+        "Kubernetes": {
+          "positive": true,
+          "pages": [
+            1
+          ]
+        },
+        "Java": {
+          "positive": true,
+          "pages": [
+            2
+          ]
+        }
+      }
+    }
+  ]
+}

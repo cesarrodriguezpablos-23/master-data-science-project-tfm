@@ -1,0 +1,58 @@
+{
+  "documents": 4,
+  "evaluated_pairs": 40,
+  "confusion_matrix": {
+    "true_positives": 23,
+    "false_positives": 2,
+    "true_negatives": 15,
+    "false_negatives": 0
+  },
+  "precision": 0.92,
+  "recall": 1.0,
+  "f1": 0.9583333333333334,
+  "accuracy": 0.95,
+  "page_precision": 0.92,
+  "page_recall": 1.0,
+  "exact_page_match_on_true_positives": 1.0,
+  "filter_accuracy": 1.0,
+  "threshold": 70,
+  "search_mode": "contextual_terms_with_controlled_alias_expansion",
+  "results_by_document": [
+    {
+      "document": "validation_01",
+      "scenario": "English professional experience",
+      "expected_coverage": 70.0,
+      "predicted_coverage": 70.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    },
+    {
+      "document": "validation_02",
+      "scenario": "Tecnologias similares y limites de palabras",
+      "expected_coverage": 30.0,
+      "predicted_coverage": 30.0,
+      "expected_inclusion": false,
+      "actual_inclusion": false,
+      "correct_filter": true
+    },
+    {
+      "document": "validation_03",
+      "scenario": "Negaciones y experiencia de terceros",
+      "expected_coverage": 40.0,
+      "predicted_coverage": 50.0,
+      "expected_inclusion": false,
+      "actual_inclusion": false,
+      "correct_filter": true
+    },
+    {
+      "document": "validation_04",
+      "scenario": "Experiencia multipagina y contexto mixto",
+      "expected_coverage": 90.0,
+      "predicted_coverage": 100.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    }
+  ]
+}

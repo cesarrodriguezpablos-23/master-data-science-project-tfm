@@ -1,0 +1,40 @@
+[
+  {
+    "document": "validation_03",
+    "requirement": "AWS",
+    "expected": false,
+    "predicted": true,
+    "outcome": "FP",
+    "expected_pages": [],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "SQL: conocimientos basicos. AWS: gestionado exclusivamente por mis companeros. Docker: nunca he usado esta tecnologia.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "validation_04",
+    "requirement": "AWS",
+    "expected": false,
+    "predicted": true,
+    "outcome": "FP",
+    "expected_pages": [],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 2,
+        "excerpt": "Construccion de procesos ETL. AWS: no dispongo de experiencia. Desarrollo con Java.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "document": "cv_03",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": false,
+    "outcome": "FN",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. Competencias: SQL y Git. Sin experiencia en AWS.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_03",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": false,
+    "outcome": "FN",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. Competencias: SQL y Git. Sin experiencia en AWS.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1,
+      3
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Evidencias distribuidas en varias paginas Desarrollo de pipelines con Python. Competencias: SQL y Git.",
+        "classification": "experiencia_documentada"
+      },
+      {
+        "term": "Python",
+        "page": 3,
+        "excerpt": "Automatizacion de workflows con Airflow. Desarrollo de nuevos pipelines con Python. Sin experiencia en Kubernetes.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  }
+]

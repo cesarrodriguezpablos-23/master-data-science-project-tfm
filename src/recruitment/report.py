@@ -24,6 +24,24 @@ from src.recruitment.pdf_reader import ResumeDocument
 NAVY = colors.HexColor("#102238")
 TEAL = colors.HexColor("#0D9488")
 
+POSITIVE_CLASSIFICATIONS = {
+    "experiencia_documentada",
+    "competencia_declarada",
+}
+
+EVIDENCE_LABELS = {
+    "experiencia_documentada": "Contexto de experiencia documentada",
+    "competencia_declarada": "Competencia declarada en el CV",
+    "mencion_no_acreditada": "Mencion no acreditada",
+}
+
+
+def evidence_label(classification):
+    return EVIDENCE_LABELS.get(
+        classification,
+        "Clasificacion no disponible: requiere revision",
+    )
+
 
 def generate_report(
     vacancy: str,
@@ -117,6 +135,17 @@ def generate_report(
                         f"Pagina {item.page}: "
                         f"{item.excerpt}"
                     )
+
+                    add(
+                        f"Clasificacion: "
+                        f"{evidence_label(item.classification)}"
+                    )
+
+                if not any(
+                    item.classification in POSITIVE_CLASSIFICATIONS
+                    for item in matches
+                ):
+                    add("Pendiente de verificacion profesional.")
             else:
                 add(
                     "Sin mencion textual localizada. "
@@ -239,6 +268,22 @@ def generate_candidate_report(
 
         add(f"Cobertura documental: {coverage:.1f}%")
 
+        contextual = profile.get("contextualized_coverage")
+
+        if contextual is not None:
+            add(
+                f"Cobertura con contexto de experiencia: "
+                f"{contextual:.1f}%"
+            )
+
+        declared = profile.get("mentions_only_requirements", [])
+
+        if declared:
+            add(
+                "Competencias declaradas sin contexto "
+                "de experiencia: " + ", ".join(declared)
+            )
+
         add(
             f"Requisitos con referencias: "
             f"{profile['matched_count']} de "
@@ -250,8 +295,11 @@ def generate_candidate_report(
         add("No se han seleccionado criterios de cobertura.")
 
     add(
-        "Este porcentaje representa referencias textuales "
-        "localizadas, no una puntuacion de idoneidad profesional."
+        "La cobertura documental incluye competencias declaradas "
+        "y referencias con contexto de experiencia. "
+        "Las menciones no acreditadas no computan como positivas. "
+        "Estos porcentajes no constituyen una puntuacion "
+        "de idoneidad profesional."
     )
 
     add("04. Evidencias profesionales", "Heading1")
@@ -278,6 +326,19 @@ def generate_candidate_report(
 
                 add(reference["excerpt"])
 
+                add(
+                    "Clasificacion: "
+                    + evidence_label(
+                        reference.get("classification")
+                    )
+                )
+
+            if not any(
+                ref.get("classification") in POSITIVE_CLASSIFICATIONS
+                for ref in references
+            ):
+                add("Pendiente de verificacion profesional.")
+
         else:
 
             add(
@@ -290,7 +351,10 @@ def generate_candidate_report(
     pending = [
         item["requirement"]
         for item in profile["requirements"]
-        if not item.get("references")
+        if not any(
+            ref.get("classification") in POSITIVE_CLASSIFICATIONS
+            for ref in item.get("references", [])
+        )
     ]
 
     if pending:
@@ -302,7 +366,8 @@ def generate_candidate_report(
 
         add(
             "Todos los requisitos analizados cuentan "
-            "con alguna referencia documental."
+            "con alguna referencia documental positiva. "
+            "Su nivel de dominio debe verificarse."
         )
 
     story.append(PageBreak())
@@ -380,6 +445,12 @@ def generate_candidate_report(
     add(
         "El informe no constituye una recomendacion "
         "de contratacion ni una decision automatizada."
+    )
+
+    add(
+        "La clasificacion utiliza reglas heuristicas y puede "
+        "interpretar incorrectamente negaciones, sinonimos "
+        "o experiencias atribuidas a terceros."
     )
 
     add("Observaciones del responsable", "Heading2")

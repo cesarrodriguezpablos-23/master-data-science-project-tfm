@@ -1,0 +1,76 @@
+{
+  "documents": 6,
+  "evaluated_pairs": 60,
+  "confusion_matrix": {
+    "true_positives": 36,
+    "false_positives": 0,
+    "true_negatives": 22,
+    "false_negatives": 2
+  },
+  "precision": 1.0,
+  "recall": 0.9473684210526315,
+  "f1": 0.972972972972973,
+  "accuracy": 0.9666666666666667,
+  "page_precision": 1.0,
+  "page_recall": 0.9230769230769231,
+  "exact_page_match_on_true_positives": 0.9722222222222222,
+  "filter_accuracy": 1.0,
+  "threshold": 70,
+  "search_mode": "contextual_terms_with_controlled_alias_expansion",
+  "results_by_document": [
+    {
+      "document": "cv_01",
+      "scenario": "Experiencia profesional explicita",
+      "expected_coverage": 80.0,
+      "predicted_coverage": 80.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_02",
+      "scenario": "Competencias tecnicas enumeradas",
+      "expected_coverage": 80.0,
+      "predicted_coverage": 80.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_03",
+      "scenario": "Negaciones e interes formativo",
+      "expected_coverage": 30.0,
+      "predicted_coverage": 10.0,
+      "expected_inclusion": false,
+      "actual_inclusion": false,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_04",
+      "scenario": "Sinonimos y abreviaturas",
+      "expected_coverage": 70.0,
+      "predicted_coverage": 70.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_05",
+      "scenario": "Contextos ambiguos y mixtos",
+      "expected_coverage": 40.0,
+      "predicted_coverage": 40.0,
+      "expected_inclusion": false,
+      "actual_inclusion": false,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_06",
+      "scenario": "Evidencias distribuidas en varias paginas",
+      "expected_coverage": 80.0,
+      "predicted_coverage": 80.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    }
+  ]
+}

@@ -1,0 +1,1098 @@
+[
+  {
+    "document": "cv_01",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Experiencia profesional explicita Desarrollo de pipelines con Python. Implementacion de consultas SQL.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_01",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Desarrollo de pipelines con Python. Implementacion de consultas SQL. Diseno de arquitecturas en AWS.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_01",
+    "requirement": "AWS",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "Implementacion de consultas SQL. Diseno de arquitecturas en AWS. Desarrollo de procesos con PySpark.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_01",
+    "requirement": "PySpark",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "PySpark",
+        "page": 1,
+        "excerpt": "Diseno de arquitecturas en AWS. Desarrollo de procesos con PySpark. Implementacion de servicios con Docker.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_01",
+    "requirement": "Docker",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "Desarrollo de procesos con PySpark. Implementacion de servicios con Docker. Automatizacion de workflows con Airflow.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_01",
+    "requirement": "Airflow",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 1,
+        "excerpt": "Implementacion de servicios con Docker. Automatizacion de workflows con Airflow. Mantenimiento de repositorios con Git.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_01",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Automatizacion de workflows con Airflow. Mantenimiento de repositorios con Git. Construccion de procesos ETL.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_01",
+    "requirement": "ETL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "ETL",
+        "page": 1,
+        "excerpt": "Mantenimiento de repositorios con Git. Construccion de procesos ETL. Documento sintetico para evaluacion academica. Pagina 1",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_01",
+    "requirement": "Kubernetes",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_01",
+    "requirement": "Java",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_02",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Competencias tecnicas: Python, SQL, AWS, PySpark. Docker, Airflow, Git.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_02",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Competencias tecnicas: Python, SQL, AWS, PySpark. Docker, Airflow, Git.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_02",
+    "requirement": "AWS",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "Competencias tecnicas: Python, SQL, AWS, PySpark. Docker, Airflow, Git.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_02",
+    "requirement": "PySpark",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "PySpark",
+        "page": 1,
+        "excerpt": "Competencias tecnicas: Python, SQL, AWS, PySpark. Docker, Airflow, Git.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_02",
+    "requirement": "Docker",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "Python, SQL, AWS, PySpark. Docker, Airflow, Git. ETL.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_02",
+    "requirement": "Airflow",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 1,
+        "excerpt": "Python, SQL, AWS, PySpark. Docker, Airflow, Git. ETL.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_02",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Python, SQL, AWS, PySpark. Docker, Airflow, Git. ETL.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_02",
+    "requirement": "ETL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "ETL",
+        "page": 1,
+        "excerpt": "Docker, Airflow, Git. ETL. Documento sintetico para evaluacion academica. Pagina 1",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_02",
+    "requirement": "Kubernetes",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_02",
+    "requirement": "Java",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_03",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Negaciones e interes formativo Desarrollo de aplicaciones con Python. Competencias: SQL y Git.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_03",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. Competencias: SQL y Git. Sin experiencia en AWS.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_03",
+    "requirement": "AWS",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "Competencias: SQL y Git. Sin experiencia en AWS. Interes en aprender Docker.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_03",
+    "requirement": "PySpark",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_03",
+    "requirement": "Docker",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "Sin experiencia en AWS. Interes en aprender Docker. No he utilizado Kubernetes.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_03",
+    "requirement": "Airflow",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 1,
+        "excerpt": "No tengo experiencia con Java. Airflow: actualmente aprendiendo. Documento sintetico para evaluacion academica. Pagina 1",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_03",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. Competencias: SQL y Git. Sin experiencia en AWS.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_03",
+    "requirement": "ETL",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_03",
+    "requirement": "Kubernetes",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Kubernetes",
+        "page": 1,
+        "excerpt": "Interes en aprender Docker. No he utilizado Kubernetes. No tengo experiencia con Java.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_03",
+    "requirement": "Java",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Java",
+        "page": 1,
+        "excerpt": "No he utilizado Kubernetes. No tengo experiencia con Java. Airflow: actualmente aprendiendo.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_04",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Sinonimos y abreviaturas Competencias: Python y SQL. Implementacion en Amazon Web Services.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_04",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Sinonimos y abreviaturas Competencias: Python y SQL. Implementacion en Amazon Web Services.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_04",
+    "requirement": "AWS",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "Competencias: Python y SQL. Implementacion en Amazon Web Services. Desarrollo con Apache Spark mediante PySpark.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_04",
+    "requirement": "PySpark",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "PySpark",
+        "page": 1,
+        "excerpt": "Implementacion en Amazon Web Services. Desarrollo con Apache Spark mediante PySpark. Automatizacion de procesos de extraccion,",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_04",
+    "requirement": "Docker",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_04",
+    "requirement": "Airflow",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_04",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Implementacion de servicios en K8s. Control de versiones mediante Git. Documento sintetico para evaluacion academica. Pagina 1",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_04",
+    "requirement": "ETL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "ETL",
+        "page": 1,
+        "excerpt": "Desarrollo con Apache Spark mediante PySpark. Automatizacion de procesos de extraccion, transformacion y carga de datos.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_04",
+    "requirement": "Kubernetes",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Kubernetes",
+        "page": 1,
+        "excerpt": "transformacion y carga de datos. Implementacion de servicios en K8s. Control de versiones mediante Git.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_04",
+    "requirement": "Java",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_05",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Contextos ambiguos y mixtos Desarrollo de aplicaciones con Python. SQL: conocimientos basicos.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Desarrollo de aplicaciones con Python. SQL: conocimientos basicos. AWS era gestionado por otro departamento.",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "AWS",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 1,
+        "excerpt": "SQL: conocimientos basicos. AWS era gestionado por otro departamento. Docker figura en los requisitos de mi puesto",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "PySpark",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_05",
+    "requirement": "Docker",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 1,
+        "excerpt": "AWS era gestionado por otro departamento. Docker figura en los requisitos de mi puesto pero nunca lo he utilizado.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "Airflow",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 1,
+        "excerpt": "Java: competencia tecnica. Airflow: tecnologia que utiliza mi equipo, sin participacion personal.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "pero nunca lo he utilizado. Experiencia profesional con Git. No he trabajado con Kubernetes.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "ETL",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  },
+  {
+    "document": "cv_05",
+    "requirement": "Kubernetes",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Kubernetes",
+        "page": 1,
+        "excerpt": "Experiencia profesional con Git. No he trabajado con Kubernetes. Java: competencia tecnica.",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_05",
+    "requirement": "Java",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Java",
+        "page": 1,
+        "excerpt": "No he trabajado con Kubernetes. Java: competencia tecnica. Airflow: tecnologia que utiliza mi equipo,",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "Python",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1,
+      3
+    ],
+    "predicted_pages": [
+      1,
+      3
+    ],
+    "references": [
+      {
+        "term": "Python",
+        "page": 1,
+        "excerpt": "Evidencias distribuidas en varias paginas Desarrollo de pipelines con Python. Competencias: SQL y Git.",
+        "classification": "experiencia_documentada"
+      },
+      {
+        "term": "Python",
+        "page": 3,
+        "excerpt": "Automatizacion de workflows con Airflow. Desarrollo de nuevos pipelines con Python. Sin experiencia en Kubernetes.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "SQL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "SQL",
+        "page": 1,
+        "excerpt": "Desarrollo de pipelines con Python. Competencias: SQL y Git. Documento sintetico para evaluacion academica. Pagina 1",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "AWS",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      2
+    ],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "AWS",
+        "page": 2,
+        "excerpt": "Evidencias distribuidas en varias paginas Implementacion de arquitecturas en AWS. Desarrollo de procesos con PySpark.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "PySpark",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      2
+    ],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "PySpark",
+        "page": 2,
+        "excerpt": "Implementacion de arquitecturas en AWS. Desarrollo de procesos con PySpark. Automatizacion de procesos ETL.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "Docker",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      3
+    ],
+    "predicted_pages": [
+      3
+    ],
+    "references": [
+      {
+        "term": "Docker",
+        "page": 3,
+        "excerpt": "Evidencias distribuidas en varias paginas Implementacion de servicios con Docker. Automatizacion de workflows con Airflow.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "Airflow",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      3
+    ],
+    "predicted_pages": [
+      3
+    ],
+    "references": [
+      {
+        "term": "Airflow",
+        "page": 3,
+        "excerpt": "Implementacion de servicios con Docker. Automatizacion de workflows con Airflow. Desarrollo de nuevos pipelines con Python.",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "Git",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      1
+    ],
+    "predicted_pages": [
+      1
+    ],
+    "references": [
+      {
+        "term": "Git",
+        "page": 1,
+        "excerpt": "Desarrollo de pipelines con Python. Competencias: SQL y Git. Documento sintetico para evaluacion academica. Pagina 1",
+        "classification": "competencia_declarada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "ETL",
+    "expected": true,
+    "predicted": true,
+    "outcome": "TP",
+    "expected_pages": [
+      2
+    ],
+    "predicted_pages": [
+      2
+    ],
+    "references": [
+      {
+        "term": "ETL",
+        "page": 2,
+        "excerpt": "Desarrollo de procesos con PySpark. Automatizacion de procesos ETL. Documento sintetico para evaluacion academica. Pagina 2",
+        "classification": "experiencia_documentada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "Kubernetes",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": [
+      {
+        "term": "Kubernetes",
+        "page": 3,
+        "excerpt": "Desarrollo de nuevos pipelines con Python. Sin experiencia en Kubernetes. Documento sintetico para evaluacion academica. Pagina 3",
+        "classification": "mencion_no_acreditada"
+      }
+    ]
+  },
+  {
+    "document": "cv_06",
+    "requirement": "Java",
+    "expected": false,
+    "predicted": false,
+    "outcome": "TN",
+    "expected_pages": [],
+    "predicted_pages": [],
+    "references": []
+  }
+]

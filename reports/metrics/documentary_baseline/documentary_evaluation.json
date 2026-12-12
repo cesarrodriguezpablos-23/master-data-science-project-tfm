@@ -1,0 +1,76 @@
+{
+  "documents": 6,
+  "evaluated_pairs": 60,
+  "confusion_matrix": {
+    "true_positives": 34,
+    "false_positives": 3,
+    "true_negatives": 19,
+    "false_negatives": 4
+  },
+  "precision": 0.918918918918919,
+  "recall": 0.8947368421052632,
+  "f1": 0.9066666666666667,
+  "accuracy": 0.8833333333333333,
+  "page_precision": 0.9210526315789473,
+  "page_recall": 0.8974358974358975,
+  "exact_page_match_on_true_positives": 1.0,
+  "filter_accuracy": 0.8333333333333334,
+  "threshold": 70,
+  "search_mode": "literal_terms_without_alias_expansion",
+  "results_by_document": [
+    {
+      "document": "cv_01",
+      "scenario": "Experiencia profesional explicita",
+      "expected_coverage": 80.0,
+      "predicted_coverage": 80.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_02",
+      "scenario": "Competencias tecnicas enumeradas",
+      "expected_coverage": 80.0,
+      "predicted_coverage": 80.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_03",
+      "scenario": "Negaciones e interes formativo",
+      "expected_coverage": 30.0,
+      "predicted_coverage": 30.0,
+      "expected_inclusion": false,
+      "actual_inclusion": false,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_04",
+      "scenario": "Sinonimos y abreviaturas",
+      "expected_coverage": 70.0,
+      "predicted_coverage": 40.0,
+      "expected_inclusion": true,
+      "actual_inclusion": false,
+      "correct_filter": false
+    },
+    {
+      "document": "cv_05",
+      "scenario": "Contextos ambiguos y mixtos",
+      "expected_coverage": 40.0,
+      "predicted_coverage": 60.0,
+      "expected_inclusion": false,
+      "actual_inclusion": false,
+      "correct_filter": true
+    },
+    {
+      "document": "cv_06",
+      "scenario": "Evidencias distribuidas en varias paginas",
+      "expected_coverage": 80.0,
+      "predicted_coverage": 80.0,
+      "expected_inclusion": true,
+      "actual_inclusion": true,
+      "correct_filter": true
+    }
+  ]
+}
