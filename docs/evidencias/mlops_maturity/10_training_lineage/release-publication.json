@@ -1,0 +1,59 @@
+{
+  "project": "SmartRecruit AI",
+  "version": "2.2.0",
+  "author": "Cesar Rodriguez Pablos",
+  "date": "2026-12-12",
+  "source_base_commit": "d2f463a",
+  "pypi": {
+    "published": true,
+    "verified": true,
+    "url": "https://pypi.org/project/smartrecruit-ai/2.2.0/",
+    "wheel_sha256_match": true,
+    "sdist_sha256_match": true,
+    "twine_strict_check": "PASS",
+    "isolated_installation_without_dependencies": "PASS"
+  },
+  "docker_hub": {
+    "published": true,
+    "verified": true,
+    "repository": "cesarrodriguezpablos/smartrecruit-ai",
+    "tag": "2.2.0",
+    "digest": "sha256:b587e095b9a99b109ee5826f1761be4d57ca780e8d4f0ba15c0864835e0d6b2c",
+    "remote_digest_match": true,
+    "runtime_uid": 10001,
+    "application_files_audited": 84,
+    "private_data_files_detected": 0,
+    "trained_model_files_detected": 0,
+    "scientific_report_files_detected": 0,
+    "credential_pattern_matches": 0,
+    "application_audit": "PASS",
+    "pip_check": "PASS",
+    "dashboard_pages_passed": 7,
+    "dashboard_pages_total": 7,
+    "dashboard_errors_displayed": 0,
+    "container_health": "healthy",
+    "health_http_status": 200,
+    "dashboard_http_status": 200,
+    "public_dashboard_entrypoint": "app/public_dashboard.py"
+  },
+  "previous_quality_gate": {
+    "commit": "d2f463a",
+    "tests_passed": 1427,
+    "tests_skipped": 1,
+    "coverage_percent": 66.56,
+    "remote_ci_verified": true,
+    "github_actions_run": 48921281419
+  },
+  "governance": {
+    "deployment_decision": "NO-GO",
+    "production_approved": false,
+    "human_review_required": true
+  },
+  "limitations": [
+    "Public image excludes scientific datasets, models and reports.",
+    "Dashboard smoke tests validate initial rendering and navigation.",
+    "Live Gemini operations were not tested in the public image.",
+    "Application audit is not an exhaustive image security audit.",
+    "Previous coverage predates the public dashboard adaptation."
+  ]
+}

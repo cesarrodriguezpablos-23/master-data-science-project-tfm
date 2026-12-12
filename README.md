@@ -1717,3 +1717,57 @@ Detailed documentation and validation evidence:
 
 - [LLMOps documentation](docs/evidencias/mlops_maturity/09_llmops/validacion.md)
 - [Validation summary](docs/evidencias/mlops_maturity/09_llmops/validation-summary.json)
+
+## Public distribution - SmartRecruit AI 2.2.0
+
+SmartRecruit AI is available through two public distribution channels:
+
+- [PyPI](https://pypi.org/project/smartrecruit-ai/2.2.0/)
+- [Docker Hub](https://hub.docker.com/r/cesarrodriguezpablos/smartrecruit-ai)
+
+### Python installation
+
+Requires Python 3.12.
+
+```bash
+pip install smartrecruit-ai==2.2.0
+smartrecruit --help
+```
+
+The Python dashboard requires an authorized external workspace.
+
+### Docker installation
+
+```bash
+docker pull cesarrodriguezpablos/smartrecruit-ai:2.2.0
+docker run --rm -p 127.0.0.1:8510:8510 --cap-drop ALL --security-opt no-new-privileges:true cesarrodriguezpablos/smartrecruit-ai:2.2.0
+```
+
+Open http://localhost:8510 in your browser.
+
+### Release validation
+
+- PyPI wheel and source distribution SHA256 verified.
+- Docker Hub remote image digest verified.
+- Non-root container execution (UID 10001).
+- 84 application files audited.
+- Dependency consistency check passed.
+- Seven dashboard sections passed initial rendering tests.
+- Container health and HTTP endpoints validated.
+
+### Distribution limitations
+
+The public Docker image excludes scientific datasets,
+trained models, reports and API credentials.
+
+Scientific pages require authorized external resources.
+Live Gemini operations require additional configuration
+and were not tested in the public image.
+
+The scientific deployment decision remains NO-GO.
+This release is intended for academic research,
+not production recruitment or autonomous hiring decisions.
+
+Release evidence:
+
+[Publication validation](docs/evidencias/mlops_maturity/10_training_lineage/release-publication.json)
