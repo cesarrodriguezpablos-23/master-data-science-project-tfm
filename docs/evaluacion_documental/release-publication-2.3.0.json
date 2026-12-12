@@ -1,0 +1,51 @@
+{
+  "project": "SmartRecruit AI",
+  "version": "2.3.0",
+  "publication_date": "2026-12-12",
+  "source_commit": "88dc6ff",
+  "branch": "main",
+  "tag": "v2.3.0",
+  "github": {
+    "release": "https://github.com/cesarrodriguezpablos-23/master-data-science-project-tfm/releases/tag/v2.3.0",
+    "status": "published",
+    "latest": true,
+    "quality_gate": 34,
+    "quality_gate_status": "success",
+    "run_id": "49012278375"
+  },
+  "pypi": {
+    "url": "https://pypi.org/project/smartrecruit-ai/2.3.0/",
+    "status": "published",
+    "remote_hash_verification": "PASS",
+    "hash_algorithm": "SHA256",
+    "verified_artifacts": [
+      "smartrecruit_ai-2.3.0-py3-none-any.whl",
+      "smartrecruit_ai-2.3.0.tar.gz"
+    ],
+    "hash_reference": "https://pypi.org/pypi/smartrecruit-ai/2.3.0/json"
+  },
+  "docker": {
+    "image": "cesarrodriguezpablos/smartrecruit-ai:2.3.0",
+    "status": "published",
+    "digest": "sha256:9aa96b24b3d0f01300c48371f5d6ec8c51e1c2712deb761771750f6c0c19d2dd",
+    "remote_digest_verification": "PASS",
+    "platform": "linux/amd64",
+    "runtime_uid": 10001,
+    "healthcheck": "healthy",
+    "http_status": 200
+  },
+  "validation": {
+    "tests_passed": 1451,
+    "tests_failed": 0,
+    "tests_skipped": 1,
+    "warnings": 3,
+    "dashboard_sections": 7,
+    "scientific_reports": 9,
+    "scientific_figures": 15,
+    "synthetic_cvs": 10,
+    "documentary_holdout_f1": 0.9583
+  },
+  "intended_use": "academic_non_commercial",
+  "production_status": "NO-GO",
+  "automated_hiring_decisions": false
+}
