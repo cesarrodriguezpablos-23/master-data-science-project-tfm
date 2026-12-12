@@ -4,10 +4,16 @@ import json
 import logging
 import os
 import time
+from uuid import uuid4
 
 import httpx
 
 from google.genai import errors, types
+
+from src.recruitment.llm_telemetry import (
+    build_prompt_trace,
+    extract_usage,
+)
 
 from src.monitoring.event_store import (
     record_event,
@@ -78,6 +84,9 @@ def _log_event(
     error_code=None,
     error_type=None,
     fallback=False,
+    request_id=None,
+    request_sequence=None,
+    telemetry=None,
 ):
     event = {
         "event": "llm_request",
@@ -89,6 +98,10 @@ def _log_event(
         "error_code": error_code,
         "error_type": error_type,
         "fallback": fallback,
+        "request_id": request_id,
+        "request_sequence": request_sequence,
+        **build_prompt_trace(operation),
+        **(telemetry or extract_usage(None, model)),
     }
 
     level = (
@@ -144,12 +157,15 @@ def generate_content(
     ))
 
     last_error = None
+    request_id = uuid4().hex
+    request_sequence = 0
 
     for current_model in models:
 
         for attempt in range(1, max_attempts + 1):
 
             budget.consume()
+            request_sequence += 1
 
             started = time.perf_counter()
 
@@ -167,6 +183,11 @@ def generate_content(
                     status="success",
                     elapsed=time.perf_counter() - started,
                     fallback=current_model != primary,
+                    request_id=request_id,
+                    request_sequence=request_sequence,
+                    telemetry=extract_usage(
+                        response, current_model
+                    ),
                 )
 
                 return response
@@ -194,6 +215,8 @@ def generate_content(
                     error_code=code,
                     error_type=type(exc).__name__,
                     fallback=current_model != primary,
+                    request_id=request_id,
+                    request_sequence=request_sequence,
                 )
 
                 if code not in FALLBACK_CODES:

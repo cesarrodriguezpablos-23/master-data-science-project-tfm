@@ -1,0 +1,86 @@
+{
+  "block": "09_llmops",
+  "generated_at_utc": "2026-12-12T00:25:17.359162+00:00",
+  "tests": {
+    "tests": 1371,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "passed": 1370
+  },
+  "test_files": 37,
+  "coverage": {
+    "covered_lines": 3344,
+    "total_lines": 4991,
+    "percentage": 67.0,
+    "minimum_required": 63,
+    "new_modules": {
+      "recruitment/llm_evaluation.py": 100.0,
+      "recruitment/llm_telemetry.py": 100.0,
+      "recruitment/prompts.py": 100.0
+    }
+  },
+  "llmops_tests": {
+    "telemetry": 36,
+    "evaluation": 39,
+    "total": 75
+  },
+  "prompts": {
+    "analyze_job": {
+      "version": "1.0.0",
+      "characters": 2566,
+      "temperatures": [
+        0.1,
+        0.0
+      ],
+      "response_mime_type": "application/json",
+      "dynamic_feedback": true,
+      "fingerprint_verified": true,
+      "fingerprint_algorithm": "SHA256",
+      "fingerprint_source": "src/recruitment/prompts.py"
+    },
+    "generate_interview": {
+      "version": "1.0.0",
+      "characters": 2949,
+      "temperatures": [
+        0.2
+      ],
+      "response_mime_type": "application/json",
+      "dynamic_feedback": false,
+      "fingerprint_verified": true,
+      "fingerprint_algorithm": "SHA256",
+      "fingerprint_source": "src/recruitment/prompts.py"
+    },
+    "extract_job_description": {
+      "version": "1.0.0",
+      "characters": 821,
+      "temperatures": [
+        0.1
+      ],
+      "response_mime_type": "application/json",
+      "dynamic_feedback": false,
+      "fingerprint_verified": true,
+      "fingerprint_algorithm": "SHA256",
+      "fingerprint_source": "src/recruitment/prompts.py"
+    }
+  },
+  "monitoring_schema": "1.1.0",
+  "supported_event_schemas": [
+    "1.0.0",
+    "1.1.0"
+  ],
+  "security": {
+    "new_potential_secrets": 0,
+    "google_api_key_matches": 0,
+    "forbidden_repository_files": 0,
+    "verified_false_positives": 7,
+    "baseline_integrity": "PASS"
+  },
+  "mlflow_database_integrity": "PASS",
+  "scientific_results_preserved": true,
+  "synthetic_evaluation": true,
+  "live_provider_evaluation": false,
+  "human_review_required": true,
+  "deployment_decision": "NO-GO",
+  "remote_ci_verified": false
+}

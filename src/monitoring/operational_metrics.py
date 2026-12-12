@@ -54,7 +54,7 @@ def load_events(path, include_rotated=True):
                     if not isinstance(raw, dict):
                         raise ValueError("Invalid event.")
 
-                    if raw.get("schema_version") != "1.0.0":
+                    if raw.get("schema_version") not in {"1.0.0", "1.1.0"}:
                         raise ValueError("Invalid schema.")
 
                     if raw.get("event") != "llm_request":

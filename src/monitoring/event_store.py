@@ -1,8 +1,9 @@
-﻿"""Privacy-preserving operational event storage."""
+"""Privacy-preserving operational event storage."""
 
 import json
 import math
 import os
+import re
 
 from datetime import datetime, timezone
 from logging.handlers import RotatingFileHandler
@@ -42,6 +43,86 @@ ALLOWED_ERROR_TYPES = frozenset({
 })
 
 
+def _safe_identifier(value, pattern):
+    """Accept only identifiers with the expected format."""
+
+    if isinstance(value, str) and re.fullmatch(pattern, value):
+        return value
+
+    return None
+
+
+def _safe_count(value):
+    """Reject invalid numerical metadata."""
+
+    if type(value) is int and value >= 0:
+        return value
+
+    return None
+
+
+def _safe_cost(value):
+    """Accept finite non-negative cost estimates."""
+
+    if (
+        type(value) in {int, float}
+        and 0 <= value <= 1_000_000_000
+        and math.isfinite(value)
+    ):
+        return float(value)
+
+    return None
+
+
+def _sanitize_llm_metadata(event):
+    """Allow only explicitly defined LLM telemetry fields."""
+
+    fields = (
+        "input_tokens",
+        "output_tokens",
+        "thinking_tokens",
+        "cached_tokens",
+        "total_tokens",
+    )
+
+    result = {
+        field: _safe_count(event.get(field))
+        for field in fields
+    }
+
+    result["request_id"] = _safe_identifier(
+        event.get("request_id"),
+        r"[0-9a-f]{32}",
+    )
+
+    result["request_sequence"] = _safe_count(
+        event.get("request_sequence")
+    )
+
+    result["prompt_version"] = _safe_identifier(
+        event.get("prompt_version"),
+        r"[0-9]{1,4}[.][0-9]{1,4}[.][0-9]{1,4}",
+    )
+
+    result["base_prompt_sha256"] = _safe_identifier(
+        event.get("base_prompt_sha256"),
+        r"[0-9a-f]{64}",
+    )
+
+    result["usage_available"] = any(
+        result[field] is not None
+        for field in fields
+    )
+
+    result["estimated_cost_usd"] = (
+        _safe_cost(event.get("estimated_cost_usd"))
+        if result["usage_available"]
+        else None
+    )
+
+    return result
+
+
 def sanitize_event(event):
     """Build an event from explicitly allowed fields."""
 
@@ -73,7 +154,8 @@ def sanitize_event(event):
         error_code = None
 
     return {
-        "schema_version": "1.0.0",
+        "schema_version": "1.1.0",
+        **_sanitize_llm_metadata(event),
         "timestamp_utc": datetime.now(
             timezone.utc
         ).isoformat(),

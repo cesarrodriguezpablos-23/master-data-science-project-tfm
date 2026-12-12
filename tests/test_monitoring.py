@@ -1,4 +1,4 @@
-﻿"""Tests for privacy-preserving operational monitoring."""
+"""Tests for privacy-preserving operational monitoring."""
 
 import json
 
@@ -53,7 +53,7 @@ def test_valid_event(event):
 
     result = sanitize_event(event)
 
-    assert result["schema_version"] == "1.0.0"
+    assert result["schema_version"] == "1.1.0"
     assert result["event"] == "llm_request"
     assert result["operation"] == "analyze_job"
     assert result["latency_ms"] == 1250.45

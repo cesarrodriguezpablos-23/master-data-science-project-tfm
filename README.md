@@ -1692,3 +1692,28 @@ not replaced by this extension.
 - [MLflow incident recovery](docs/evidencias/mlops_maturity/06_model_registry/incident_recovery.md)
 - [Evidence integrity manifest](docs/evidencias/mlops_maturity/06_model_registry/evidence_manifest.json)
 - [EDA notebook maintenance](docs/evidencias/mlops_maturity/04_eda/notebook_correction.json)
+
+## Advanced LLMOps maturity
+
+SmartRecruit AI includes versioned prompts, structured
+LLM telemetry, configurable token cost estimation and
+deterministic generative quality evaluation.
+
+| Capability | Implementation |
+|---|---|
+| Prompt versioning | Semantic versions and SHA256 |
+| Request tracing | Request IDs, retries and fallback |
+| Usage monitoring | Token counts and estimated costs |
+| Event compatibility | Schemas 1.0.0 and 1.1.0 |
+| Generative evaluation | Six deterministic controls |
+| Automated testing | 75 new LLMOps tests |
+| Global local coverage | 67.00% |
+| New LLMOps module coverage | 100% |
+
+Evaluation uses synthetic fixtures and does not authorize
+automated hiring decisions or production deployment.
+
+Detailed documentation and validation evidence:
+
+- [LLMOps documentation](docs/evidencias/mlops_maturity/09_llmops/validacion.md)
+- [Validation summary](docs/evidencias/mlops_maturity/09_llmops/validation-summary.json)
